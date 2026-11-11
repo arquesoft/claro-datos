@@ -1,0 +1,858 @@
+{
+ "client": "claro-datos",
+ "connection": "CLRDTQA",
+ "dialect": "SQLSVR",
+ "fingerprint": [
+  "{1B5710D7-4FC1-4909-99D7-043A2BE73581}",
+  "{5C9CE742-862D-4d83-B191-B11DE5037FCF}",
+  "{6C89D118-0EB1-437c-8502-72F141CEADA5}",
+  "{6F4E64D8-0379-4e31-AC67-1BDA1AF24DA0}",
+  "{723616B8-604C-42f3-91FB-9726CE1D8CFF}",
+  "{91427FF2-0989-4f8c-B3AD-61585B432162}",
+  "{C7309B00-4080-44d7-A813-96649DDFB0F2}",
+  "{C9F5A05A-6AD6-4e88-AAF1-19D3118C9D19}",
+  "{F9847272-A5B8-4558-9285-A30347B0F83C}"
+ ],
+ "groups": {
+  "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}": {
+   "folder": "Claro Datos",
+   "name": "Claro Datos",
+   "notes": "<Group Type=\"NORMAL\" Notes=\"\"/>",
+   "type": "NORMAL"
+  },
+  "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}": {
+   "folder": "Arquesoft",
+   "name": "Arquesoft",
+   "notes": "<Group Type=\"NORMAL\" Notes=\"\"/>",
+   "type": "NORMAL"
+  },
+  "{20BE4F9A-57CE-4ab3-A1BA-FF91AD8829C1}": {
+   "folder": "PruebaSuperapp",
+   "name": "PruebaSuperapp",
+   "notes": "<Group Type=\"NORMAL\" Notes=\"\"/>",
+   "type": "NORMAL"
+  },
+  "{2BA827C7-987D-4657-83D6-55FAC06DAC59}": {
+   "folder": "Speed test",
+   "name": "Speed test",
+   "notes": "<Group Type=\"PROJBROWSER\" Notes=\"\"/>",
+   "type": "PROJBROWSER"
+  },
+  "{7EF9DD2C-1410-4e8b-B8A5-96A14FB5B0FA}": {
+   "folder": "CLRDT - Templates",
+   "name": "CLRDT - Templates",
+   "notes": "<Group Type=\"NORMAL\" Notes=\"\"/>",
+   "type": "NORMAL"
+  },
+  "{AD7D06DA-C908-489f-8652-403FE8CC5F37}": {
+   "folder": "Arquesoft-PB Old",
+   "name": "Arquesoft-PB Old",
+   "notes": "<Group Type=\"NORMAL\" Notes=\"\"/>",
+   "type": "NORMAL"
+  },
+  "{BF0248B2-A841-4063-B21F-291F65443446}": {
+   "folder": "Arquesoft Admin",
+   "name": "Arquesoft Admin",
+   "notes": "<Group Type=\"NORMAL\" Notes=\"\"/>",
+   "type": "NORMAL"
+  },
+  "{C36FED12-7AEB-4f0a-8052-D93163BE5697}": {
+   "folder": "Arquesoft - Project browser",
+   "name": "Arquesoft - Project browser",
+   "notes": "<Group Type=\"PROJBROWSER\" Notes=\"\"/>",
+   "type": "PROJBROWSER"
+  },
+  "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}": {
+   "folder": "Claro Datos - Project Browser",
+   "name": "Claro Datos - Project Browser",
+   "notes": "<Group Type=\"PROJBROWSER\" Notes=\"\"/>",
+   "type": "PROJBROWSER"
+  },
+  "{F85AC1FF-92D3-459b-B8A0-844DCEDA72D2}": {
+   "folder": "Claro Datos - Diagrama",
+   "name": "Claro Datos - Diagrama",
+   "notes": "<Group Type=\"DIAGRAM\" Notes=\"\"/>",
+   "type": "DIAGRAM"
+  }
+ },
+ "hash_mode": "utf16le",
+ "last_pull": "2026-11-11T21:51:52",
+ "last_push": null,
+ "scripts": {
+  "{0233F2FB-FAD5-4736-ABEA-8F92769458A0}": {
+   "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
+   "hash": "B8388B14203B38297305D3772AB72D36093B837A2C3D7C700BA03E7811C150D9",
+   "lang": "JScript",
+   "name": "Estructurar jobs por jerarquia cs",
+   "notes": "<Script Name=\"Estructurar jobs por jerarquia cs\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft-PB Old/Estructurar jobs por jerarquia cs.js",
+   "sha": "3C4A2CB54CB79CFF90E5691AA2305DCBC0D90849D39059E51707DE9DF646D59E"
+  },
+  "{065E8C1E-06F3-40f8-86A9-E4E34C966B93}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "59FBB792048950F3D4ABA2B452C60A4BEA2B6AE8B08A2DA4A02B10FAB3540D09",
+   "lang": "JScript",
+   "name": "Mover PackagingComponent de acuerdo a tag value",
+   "notes": "<Script Name=\"Mover PackagingComponent de acuerdo a tag value\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/Mover PackagingComponent de acuerdo a tag value.js",
+   "sha": "6BDE91BB5B2C43300BCB294945A9101014808A7DE58522FA144C395A6A2F9545"
+  },
+  "{0ACC7F4D-4DF8-432c-A735-5C74374ABDBB}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "67F258325FDAEE74E6BEA8326FEAA7AB2D1F345AFF845E3897F58AF2837CED55",
+   "lang": "JScript",
+   "name": "Unit test",
+   "notes": "<Script Name=\"Unit test\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Unit test.js",
+   "sha": "45408080A723A9AC7805B784134E0A401F44443F0FE37A888E02303EC2194C13"
+  },
+  "{158D07A9-3EF4-4b9b-BCF3-DECC5301F464}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "BD33B3C35EFCFBAF466C146CB440AD18121B65E8024AA1F8F43AC83273C99BBC",
+   "lang": "JScript",
+   "name": "Arquesoft-constantes",
+   "notes": "<Script Name=\"Arquesoft-constantes\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Arquesoft-constantes.js",
+   "sha": "54BD772994D75B958342BC79675364BF3302B57CFA7ACE145DC8BAAD40223AAA"
+  },
+  "{15E0CA8D-64DE-488b-B94E-FCE0764E011E}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "EA71CAD67F131433ABC1903F6A0558083B1162931794AE3D14F6AF01B91C1FD3",
+   "lang": "JScript",
+   "name": "DAT_Revisor Validación Documento Presentación Comité",
+   "notes": "<Script Name=\"DAT_Revisor Validación Documento Presentación Comité\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Revisor Validación Documento Presentación Comité.js",
+   "sha": "5F376B4DBE1D14C81CEE77CC2A672BBF3FE3554A6FC1027DDB98E1FDF696BB05"
+  },
+  "{15F78A42-62B5-4333-8D91-BC434012FEEE}": {
+   "group": "{F85AC1FF-92D3-459b-B8A0-844DCEDA72D2}",
+   "hash": "AC99DCF9AD6F0AA1CAE231603DF0C3DE38150C08A539C3901B8BAF8E8826BB9B",
+   "lang": "JScript",
+   "name": "DAT - Generar Mapa Fuente-Destino (sin excel)",
+   "notes": "<Script Name=\"DAT - Generar Mapa Fuente-Destino (sin excel)\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Diagrama/DAT - Generar Mapa Fuente-Destino (sin excel).js",
+   "sha": "60603D38554F3220EBD7F92DC88E7B0D24A4360F8A19B374462AAB2B3E621A27"
+  },
+  "{174531AE-CE1A-4d09-9298-A4B7225BD077}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "6DE4C0F0B4AEF186065BBF05BE493E56C353CC69B4D25065193C6A012DEE88CE",
+   "lang": "JScript",
+   "name": "DAT_LiderTecnico Solicitar revisión Documentación a Lider Claro",
+   "notes": "<Script Name=\"DAT_LiderTecnico Solicitar revisión Documentación a Lider Claro\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderTecnico Solicitar revisión Documentación a Lider Claro.js",
+   "sha": "F46B78C9A62C0C2D0D352043E1A93417DC1AEC7E5E7EC561D0AFDF72B215AFC4"
+  },
+  "{1A5105B4-235E-4d16-98BA-024D3D8B9FC2}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "4EF6DF46E510B26A170AAF0E75456B9DFE2F3FC3FB9CBFA4240809E0B9B290E0",
+   "lang": "JScript",
+   "name": "DAT_LiderTecnico Validación Documento Presentación Comité",
+   "notes": "<Script Name=\"DAT_LiderTecnico Validación Documento Presentación Comité\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderTecnico Validación Documento Presentación Comité.js",
+   "sha": "71C1F67CA69EEF62487E1C297FB1176C8C97861C73F0CB1EE4ABAB4A5596F21A"
+  },
+  "{1D10AABE-0FC6-4407-A4D7-C9BB1C96C641}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "590326173F653C9D47C84EC94D4C53DDB96A05755FBD1D29E440B56A2C009938",
+   "lang": "JScript",
+   "name": "DAT_LiderControl Solicitar asignación de Líder Técnico",
+   "notes": "<Script Name=\"DAT_LiderControl Solicitar asignación de Líder Técnico\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderControl Solicitar asignación de Líder Técnico.js",
+   "sha": "775FEBC62D827F5DE17D670398762E3FA9B4EA0CDFBA1063F37905C6AD2EC75C"
+  },
+  "{1DE9C22F-2492-4d20-92EB-B63328160582}": {
+   "group": "{BF0248B2-A841-4063-B21F-291F65443446}",
+   "hash": "18D76BB5CA1276EADB24E3F42CA07E9A723FD8185DCD651CEDE9D2D57102DDA2",
+   "lang": "JScript",
+   "name": "Actualizar descripcion de Códigos de Servicio",
+   "notes": "<Script Name=\"Actualizar descripcion de Códigos de Servicio\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft Admin/Actualizar descripcion de Códigos de Servicio.js",
+   "sha": "D71307240A76147A09252C2B5978B2F1D6D13423D4E6B7CACF8AA1A3D8FDF32B"
+  },
+  "{1DFC6647-FA05-4770-A96E-13C69BAB642B}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "D0102CD8267D36CE81A11CD3369E0D4CDDB8DE3E96CE3EB1E49C18769AD53EF2",
+   "lang": "JScript",
+   "name": "Estandarizar procesos",
+   "notes": "<Script Name=\"Estandarizar procesos\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/Estandarizar procesos.js",
+   "sha": "4C82A66D513A5AFC582ACFA23637717EB911E1578BABDBC8CDFF6586969928B6"
+  },
+  "{1F8730C3-BA17-4eff-9AC4-278B65706F7E}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "D653BAC9C21830193C60EB482235E5E8698688DE216BCB6A035AB86C63E2371F",
+   "lang": "JScript",
+   "name": "Validación de Presentación Comité",
+   "notes": "<Script Name=\"Validación de Presentación Comité\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación de Presentación Comité.js",
+   "sha": "C34072C81424B1531FBA3A4D7A60E8680E1CE5EF53345F858A97A58F3842C609"
+  },
+  "{205F1A8F-B650-4fa7-A47F-9C041050F773}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "47A267FC10748E359D32FD9B98429669297A96FA1E0F7B74E4BE974ED9A57856",
+   "lang": "JScript",
+   "name": "DAT_LiderClaro Aprobar Documentación",
+   "notes": "<Script Name=\"DAT_LiderClaro Aprobar Documentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderClaro Aprobar Documentación.js",
+   "sha": "ED94A90FBB5095E2BDCA8BF3CB7F50CC91CD932EFF1F93151C61868A5E189143"
+  },
+  "{26A9CC26-3D1F-4b2d-98E1-D21E085AAC0F}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "4002AB1A224F33840A813AC68EF5DC0BA7A59F531EAFCA6E4507BA17562578AA",
+   "lang": "JScript",
+   "name": "Validación-MT-Lib",
+   "notes": "<Script Name=\"Validación-MT-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-MT-Lib.js",
+   "sha": "C36027C71446615749771F7F57F5CD59A3CE271564408145E98DC20A436ECE39"
+  },
+  "{29F561B7-EC86-4bf6-87C4-210035192280}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "097E6B0B1A4379F192143E9A607E4ADA6CCCB6A20A7F7B553A6B3ADACC209F39",
+   "lang": "JScript",
+   "name": "Validación de Documentación para Operaciones",
+   "notes": "<Script Name=\"Validación de Documentación para Operaciones\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación de Documentación para Operaciones.js",
+   "sha": "CE5722660BD0D8A06FC5115AEA6DFD019D471DC8ED26086ADA95ACE903DB366B"
+  },
+  "{2CB631A5-905E-4b48-90FE-AFA8532F3B9E}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "88FD528ABDE89737B0D32F847BFE9FAB123B15E47F041AE880FB1D0A7B0D3563",
+   "lang": "JScript",
+   "name": "DAT_Operaciones Notificar PAP exitoso",
+   "notes": "<Script Name=\"DAT_Operaciones Notificar PAP exitoso\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Operaciones Notificar PAP exitoso.js",
+   "sha": "1522B39849B559651FB150556DB4664175F90274773131F19962AA36867AFFBB"
+  },
+  "{2F7099EC-46CD-44e5-8A84-4621546CF3E6}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "24BCB733BEC96D1CBCF236A89D6F70022DD6909CC9D1D3AFD050AAF0B6EE49F3",
+   "lang": "JScript",
+   "name": "Validación-AYD-Lib",
+   "notes": "<Script Name=\"Validación-AYD-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-AYD-Lib.js",
+   "sha": "CAD6790FDD1DD8BC6A360FE911764723A60908267D404045537A187D1274F29E"
+  },
+  "{304DAA2C-59EC-44b7-8D0B-384072EEE2B0}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "A1680DF251AE16DDD1C29F959D76F58274DEE9F4FD2B9F35CA023754D12EA84B",
+   "lang": "JScript",
+   "name": "DAT_LiderControl Crear nueva versión de código de servicio",
+   "notes": "<Script Name=\"DAT_LiderControl Crear nueva versión de código de servicio\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderControl Crear nueva versión de código de servicio.js",
+   "sha": "B6749095D20E25C59AEC3E5CA2B3C830ACECD85D1A882AEE43F7C6B947A38326"
+  },
+  "{30A03B31-2E83-467c-8495-027078002B27}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "0A0A2F70BFF0D710E96B482D73D9996ACCC45300F6727C734B988B8DAB9254C6",
+   "lang": "JScript",
+   "name": "DAT_Operaciones Rechazar Manual Técnico",
+   "notes": "<Script Name=\"DAT_Operaciones Rechazar Manual Técnico\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Operaciones Rechazar Manual Técnico.js",
+   "sha": "1938C149D4EBF8CD0B0A7D6C719538458953522C3F7263BD88FB73B6003279BC"
+  },
+  "{31AEB1D8-BF32-42a1-BB2E-8A686D854E08}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "C15F1025BD6281F1311F282C3443AC0165808662E351359F2A857FBA9453A8DF",
+   "lang": "JScript",
+   "name": "DAT_LiderControl Crear nueva épica",
+   "notes": "<Script Name=\"DAT_LiderControl Crear nueva épica\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderControl Crear nueva épica.js",
+   "sha": "4690542798C49DF524E242467B16AC483B8E78DE70DCC2C106FAAC7A0177003A"
+  },
+  "{376F30AD-E07D-42d9-B5BA-18E8D1DA3D40}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "ACFEE49CA3B075555EBCE99DDEA9489FC06445B1EECD0A670C1AA743F1F8BEE6",
+   "lang": "JScript",
+   "name": "Corregir es nuevo",
+   "notes": "<Script Name=\"Corregir es nuevo\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/Corregir es nuevo.js",
+   "sha": "89F46B58E11B65BFA1F37937196AF89D5B46AD56EC5B9551CA582C1323274F38"
+  },
+  "{3FE020F9-7210-4bbb-8A28-8A3F69F62EDA}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "15102EA6E5ECAEDB2C934BF3BF5C48418DD65B35BE87471065993A72EBACC660",
+   "lang": "JScript",
+   "name": "DAT_Operaciones Validación Automática Manual Técnico",
+   "notes": "<Script Name=\"DAT_Operaciones Validación Automática Manual Técnico\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Operaciones Validación Automática Manual Técnico.js",
+   "sha": "7A7EADBCE655824A06884ED7FC7149F69F4E250F4E0DC2D017E3C885FB495ED4"
+  },
+  "{407E47B6-FA70-4cff-96F6-A30150AB4D40}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "C6076358FA0003BC01904723885C4E694A79A17845027C4CAA613277163DF2B6",
+   "lang": "JScript",
+   "name": "DAT_Revisor Devolver Presentación",
+   "notes": "<Script Name=\"DAT_Revisor Devolver Presentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Revisor Devolver Presentación.js",
+   "sha": "453A8B954A01BA133698DFBA866311D2E4F7C0207D8F83831B95B084FF55F902"
+  },
+  "{44FDC10F-804F-4991-9338-BC9605E91A6F}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "581370E9C5586A35ACE681D4155A4CFAB98408D8DFAEBA1750DC1A35E3484A90",
+   "lang": "JScript",
+   "name": "Validación-Diagramas-Lib",
+   "notes": "<Script Name=\"Validación-Diagramas-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-Diagramas-Lib.js",
+   "sha": "FB329000228CC5A24C264C57139DE8BF854FC86FC18BF1C04AB61A2B5CB4B921"
+  },
+  "{4534173F-B2B4-46f2-B347-422656F9527F}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "EA8BB8A1BC6E3DDD59C306D67D7923F04DD85F12283DDDE024CBD7DCA86727C5",
+   "lang": "JScript",
+   "name": "DAT_Operaciones Rechazar Documentación",
+   "notes": "<Script Name=\"DAT_Operaciones Rechazar Documentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Operaciones Rechazar Documentación.js",
+   "sha": "40155B25863E1407A774F72CCCF290AD3EE3E9E929ABB562F49218B1FB8C76C1"
+  },
+  "{4C606081-0A26-4312-8CB4-ED382A1C5A7C}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "0B579D6AF1486A4C275B42A0F5D981F06F2F5F59ACEACF49EA2AA1EB07274755",
+   "lang": "JScript",
+   "name": "DAT_LiderControl Cerrar Épica",
+   "notes": "<Script Name=\"DAT_LiderControl Cerrar Épica\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderControl Cerrar Épica.js",
+   "sha": "C9953F12F14E6808D39CCC200A3E024300F40063717703B1EE903F7961945692"
+  },
+  "{54FE247A-D1B4-4c3f-B2FC-1979BB9BD739}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "6706F952CC8D29F1493669DB7537FD05E073F1A302A4CF373EAB20E1B123319F",
+   "lang": "JScript",
+   "name": "Importar elemento archivo con tags y columns masivamente",
+   "notes": "<Script Name=\"Importar elemento archivo con tags y columns masivamente\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/Importar elemento archivo con tags y columns masivamente.js",
+   "sha": "60805C8B6A8B6BCF07A8616B155145D84FF22E4DAA7A3359C07EB6B1A8877A60"
+  },
+  "{5786591D-DD45-4087-9D3C-12DF13E774B1}": {
+   "group": "{20BE4F9A-57CE-4ab3-A1BA-FF91AD8829C1}",
+   "hash": "C2AA385D54D2B2332726158F32A0F3A54D49D56B15E5DC6EA8ED176CDA118F78",
+   "lang": "JScript",
+   "name": "JSSUperApp",
+   "notes": "<Script Name=\"JSSUperApp\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "PruebaSuperapp/JSSUperApp.js",
+   "sha": "A90DEF77C52CBBBE844967528F9458C89F038D9244B2F08C962F491E9D6F143A"
+  },
+  "{58D82720-2D86-4a80-9E2C-722F4409FC9F}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "E22026808905BAB06BCC8FD17CF0022032B14D09552B477AFFBCFC87EF78EA5F",
+   "lang": "JScript",
+   "name": "Validación-Comunes-Lib",
+   "notes": "<Script Name=\"Validación-Comunes-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-Comunes-Lib.js",
+   "sha": "0170CD4A41C9561E214A95307B67594834BD2AFCC7AC8EF710FD118AD5C7EAA6"
+  },
+  "{590BFFEA-0D30-4b42-B337-E82E037D4F22}": {
+   "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
+   "hash": "7C8438E8C1CE87C1EB6E5C8637A0C8BF5D9C76416090255B2437D60E65A14FB6",
+   "lang": "JScript",
+   "name": "Corregir es nuevo",
+   "notes": "<Script Name=\"Corregir es nuevo\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft-PB Old/Corregir es nuevo.js",
+   "sha": "BC63ED894421E3DDDEA1867F5942426A6DEFA72B0439239B802DC723F128010C"
+  },
+  "{5A02B99E-61B7-4172-A6EE-F9DC340105B3}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "D70853BB3C49A0EBEE1215935A83B129B05B71320C3713618AE42328F0AB5AF2",
+   "lang": "JScript",
+   "name": "DAT_LiderClaro Rechazar para presentación Comité",
+   "notes": "<Script Name=\"DAT_LiderClaro Rechazar para presentación Comité\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderClaro Rechazar para presentación Comité.js",
+   "sha": "D470C92677FADAFDF415F4DE5A315D7F8655E829CBF37497CF24867AB14D244E"
+  },
+  "{6C65984E-07C3-41de-8F49-889E5B8224B1}": {
+   "group": "{C36FED12-7AEB-4f0a-8052-D93163BE5697}",
+   "hash": "AC07EB17B132FBAB8111D247CB86C4ED813196E0EABC8180284A1B88E6CA6900",
+   "lang": "JScript",
+   "name": "Reparador de Propiedades de Tablas (PDATA2 y t_xref)",
+   "notes": "<Script Name=\"Reparador de Propiedades de Tablas (PDATA2 y t_xref)\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft - Project browser/Reparador de Propiedades de Tablas (PDATA2 y t_xref).js",
+   "sha": "75E6A8E0C673DBCDFA78B75A7F9A4675D129BB291AB58B2AE045D30B7E8C5D4A"
+  },
+  "{6CA3BA47-4035-4085-89EE-7854A8A230A1}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "EF0CC84E48F60B8A66CAACC676ACB42638C4126FDAAABA064FD54270B2BE8D68",
+   "lang": "JScript",
+   "name": "Validación de Documentación",
+   "notes": "<Script Name=\"Validación de Documentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación de Documentación.js",
+   "sha": "F6C29F47CFCAC8B418CDFF6399ECE3A203901C81DB89F17F003A4A8F1E34C033"
+  },
+  "{6E49CE3D-3D1B-430b-9A48-9138F4E17B3B}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "D558F394AABD9321205B673A2B90C44AA9BF910F37817AE94DD84B55CF50B96C",
+   "lang": "JScript",
+   "name": "DAT_LiderClaro Notificar Asignación a Líder Técnico",
+   "notes": "<Script Name=\"DAT_LiderClaro Notificar Asignación a Líder Técnico\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderClaro Notificar Asignación a Líder Técnico.js",
+   "sha": "C19CCB2BBC60738F563234D367B4A1F4DD17362A9CDBEF10D7B211B231E07FEA"
+  },
+  "{760A9023-84EC-4800-AD77-B6E9BED3F572}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "825FB0FC6506697DCD9D87008FA74AEC9F7A5DB31ECB63A6A0A670F0EAD5B749",
+   "lang": "JScript",
+   "name": "DAT_LiderArquitectura Aprobar solución completa",
+   "notes": "<Script Name=\"DAT_LiderArquitectura Aprobar solución completa\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderArquitectura Aprobar solución completa.js",
+   "sha": "BEA3E61EB9B61830103E24A56A7C60787B9151438A22C65DC85C11A41B631BF3"
+  },
+  "{7636DBB7-C036-47a5-832E-829A0592D892}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "D0D79F88D287352BC9CA1DDACD251DB8DF24D00D25D53FF4562476A38E8A0DC5",
+   "lang": "JScript",
+   "name": "DAT_Revisor Rechazar Presentación",
+   "notes": "<Script Name=\"DAT_Revisor Rechazar Presentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Revisor Rechazar Presentación.js",
+   "sha": "91C4965BCC703981FC9381AE64FED9B1B575BFCB5A6EFA333CB7779B6F96D657"
+  },
+  "{78974581-377B-4cef-A28C-B56104B39281}": {
+   "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
+   "hash": "5F169682B6B2E1D49B96FFF5A6660E4BAC947592477B9B6F94A53ACD503CE995",
+   "lang": "JScript",
+   "name": "Estandarizar bases de datos desde ingeniería inversa",
+   "notes": "<Script Name=\"Estandarizar bases de datos desde ingeniería inversa\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft-PB Old/Estandarizar bases de datos desde ingeniería inversa.js",
+   "sha": "171AA7E01935A6A43F4222658B4391F1A61469DBAAFB487EEDC2F5A1840066BC"
+  },
+  "{79DDBC59-5A93-4094-BF2F-3CA5DC877ECA}": {
+   "group": "{F85AC1FF-92D3-459b-B8A0-844DCEDA72D2}",
+   "hash": "3C0C92637BAB4DA2D4088F673345985BA06D9D3867CD80488F163521D96A8C62",
+   "lang": "VBScript",
+   "name": "Generar Linaje Cobranza",
+   "notes": "<Script Name=\"Generar Linaje Cobranza\" Type=\"Internal\" Language=\"VBScript\"/>",
+   "path": "Claro Datos - Diagrama/Generar Linaje Cobranza.vbs",
+   "sha": "433617B463F7E82D0F4F467F3B860D84F3F1D051201760AFDA4E91C33560C9F4"
+  },
+  "{7B0D4680-1623-4088-A933-515DCC2886F8}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "47261D06473075D85FBE7FC801E41F49DF2D2B548A3F2F6FB4355CC887646182",
+   "lang": "JScript",
+   "name": "DAT_Arquitecto Devolver Documentación Completa",
+   "notes": "<Script Name=\"DAT_Arquitecto Devolver Documentación Completa\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Arquitecto Devolver Documentación Completa.js",
+   "sha": "2234853D5DDE0EB1E223FF4F337A7A60A6D234EF0DB937ABA663BD664F1CC441"
+  },
+  "{81C0368B-2E80-4cd4-B4AA-4BB973F74B58}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "581370E9C5586A35ACE681D4155A4CFAB98408D8DFAEBA1750DC1A35E3484A90",
+   "lang": "JScript",
+   "name": "Validación-Estándares-Lib",
+   "notes": "<Script Name=\"Validación-Estándares-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-Estándares-Lib.js",
+   "sha": "FB329000228CC5A24C264C57139DE8BF854FC86FC18BF1C04AB61A2B5CB4B921"
+  },
+  "{81DCA7DD-B56E-41a1-9622-2B1F8C8A9EC7}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "739D27A51C456DCE646A6327CF889C6A607802992418C90451514DF8A5544271",
+   "lang": "JScript",
+   "name": "Validación-ANS-Lib",
+   "notes": "<Script Name=\"Validación-ANS-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-ANS-Lib.js",
+   "sha": "92B10D255A5DEC8387B6142F0CF57DB44C7CCBD2644ACF1222025E233B423CB0"
+  },
+  "{877F48A2-027B-4632-94DF-DABA1AE7E449}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "CFD64D43C3EA2C3B55DBEA155069A686053CF51E47C7081FB1117713814706C7",
+   "lang": "JScript",
+   "name": "Validación de Documentación para Arquitectura",
+   "notes": "<Script Name=\"Validación de Documentación para Arquitectura\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación de Documentación para Arquitectura.js",
+   "sha": "EE6E97E1E553B0B14742771F4086D90A07DE651D913B3D2179DDDD694118307C"
+  },
+  "{87A5C5CA-DC77-49ed-B0D5-FA276E5D38E5}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "49135E9535329B55F291E81CF6FE747EC48805F21ED346968859BB177536BC84",
+   "lang": "JScript",
+   "name": "DAT_LiderTecnico Configurar Consecutivo ANS",
+   "notes": "<Script Name=\"DAT_LiderTecnico Configurar Consecutivo ANS\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderTecnico Configurar Consecutivo ANS.js",
+   "sha": "F745ED938F5AA88426C021F8E863BE2F45AD90D22804C0C0E00B74065FEB2506"
+  },
+  "{88E66961-CCFF-420d-B153-BE73C21384A3}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "3DA353AF378EFA6191EF9079C0BC4DA4FD622768D55894C3CB155A8424838731",
+   "lang": "JScript",
+   "name": "Validación-MFD-Lib",
+   "notes": "<Script Name=\"Validación-MFD-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-MFD-Lib.js",
+   "sha": "5A1784C34E02CF2162508BF9AE2FB628B971D5878D0FA0074FB9902DF7CB1E38"
+  },
+  "{8BC4929F-D2C0-4da3-8B8D-68A854514EEA}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "66280E262706A8FC8B49B210B78251C116E6B34A9D220A04AB07E5855FA75AAD",
+   "lang": "JScript",
+   "name": "ejecutar sql controlado",
+   "notes": "<Script Name=\"ejecutar sql controlado\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/ejecutar sql controlado.js",
+   "sha": "B78BA8294B8D4851E055CD50C48D77424EDBE28AE434C256AB6358C25FB23C26"
+  },
+  "{8C65E062-179C-4cdc-93C2-C7D8EE2A23E0}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "4AC7599363BC78BFBB76FE39169860A23C1B8DA6074754CCD482E631D7814992",
+   "lang": "JScript",
+   "name": "Corregir estados",
+   "notes": "<Script Name=\"Corregir estados\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/Corregir estados.js",
+   "sha": "345501186BB8A868D488456A30BA18EE79551C5F3DDB9585089239D2D1B86B0C"
+  },
+  "{91BDA0EC-3816-4470-9A6D-92A9A4A2F5C6}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "F94F5DFA942BD7297D876A4B1DE3AB6832EDA080306DCF92EB56BFF292AF15A4",
+   "lang": "JScript",
+   "name": "DAT_LiderTecnico Solicitar Revisión Presentación a Líder Claro",
+   "notes": "<Script Name=\"DAT_LiderTecnico Solicitar Revisión Presentación a Líder Claro\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderTecnico Solicitar Revisión Presentación a Líder Claro.js",
+   "sha": "EE7A1A11CDDD43E513F340407D73DBDA3FC25C16A3B73DF17EA729AC0D2BF1C5"
+  },
+  "{91DEC5DC-8CBA-46aa-A534-C43DED8C104C}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "71752CCBB4C7CCB63FDB25C70CDB38E1B58104045B843CC5EA70E80553432B89",
+   "lang": "JScript",
+   "name": "Actualizar descripcion de Códigos de Servicio",
+   "notes": "<Script Name=\"Actualizar descripcion de Códigos de Servicio\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/Actualizar descripcion de Códigos de Servicio.js",
+   "sha": "B00F418B501D7B31929C72BF1C3DDA3ADA69A46335B1E11204D784C429EA6F38"
+  },
+  "{93F606D9-902F-43cd-B199-AF241079F06F}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "CBE3C87D9654BC03C7FCB88AA6A361EF18DCE3C191CE9140DE57BAE4A0ED1C5F",
+   "lang": "JScript",
+   "name": "DAT_LiderArquitectura Validación Automática Documentación",
+   "notes": "<Script Name=\"DAT_LiderArquitectura Validación Automática Documentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderArquitectura Validación Automática Documentación.js",
+   "sha": "5D047BF9456D36214C18C9246F5D0E955E22406EDE448F6CE86FAC804BBFF60E"
+  },
+  "{983A7C51-4B07-4080-856E-AC834F2242AD}": {
+   "group": "{BF0248B2-A841-4063-B21F-291F65443446}",
+   "hash": "2A5B5F1A65A8904A8F6EFD9AE1C86FB38760BD59CC86AA33BE714033715A2BAA",
+   "lang": "JScript",
+   "name": "Ajustar tipo de diagrama a MDG",
+   "notes": "<Script Name=\"Ajustar tipo de diagrama a MDG\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft Admin/Ajustar tipo de diagrama a MDG.js",
+   "sha": "F6BAC98FE8B610E0E22F298F4B2F1782D71BA00C512E57C090F2E2C3FDF0EC03"
+  },
+  "{99DB800C-A57E-4441-A5A6-D05A5FFBF613}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "BAB87059246BE3EC31AA0F8F28CF0FA5C8DBBEA7934D5D810562742F5C242ECD",
+   "lang": "JScript",
+   "name": "DAT_LiderClaro Validación Documento Presentación Comité",
+   "notes": "<Script Name=\"DAT_LiderClaro Validación Documento Presentación Comité\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderClaro Validación Documento Presentación Comité.js",
+   "sha": "804620F3C357FEB414F706483C402E68CB9E47B32AF1FD9784D39B667BF3A59B"
+  },
+  "{9C42DD86-AE85-43ad-A170-8C9A68781CCE}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "49140AC88B1D98D297935E40A097ABDC6A947FE89D6697B2373D55C9BA64AD18",
+   "lang": "JScript",
+   "name": "DAT_LiderControl Crear nuevo código de servicio",
+   "notes": "<Script Name=\"DAT_LiderControl Crear nuevo código de servicio\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderControl Crear nuevo código de servicio.js",
+   "sha": "020946108EB8A2204C56381E8900DED3F8176530F145FFA60C066E0FCBBFFC86"
+  },
+  "{9DCA01B5-D836-48c1-AEE9-B7B423F4AAF9}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "029B8EACD7683C0DA31F8C0A568E4AF877AEA0292792A4AD099FFAF58840C8CB",
+   "lang": "JScript",
+   "name": "DAT - Crear tabla linaje (sin word)",
+   "notes": "<Script Name=\"DAT - Crear tabla linaje (sin word)\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT - Crear tabla linaje (sin word).js",
+   "sha": "F1A268F2BFB73C53D32D55C1CD460BB29347313027E86691FC560D78AFCA0988"
+  },
+  "{9E47F0D9-B100-40eb-959E-44241C91F8EA}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "DD6D1E847AB1F223DDB00FF8EF4534BB3BFA4D22F8FF2B06980D2157CC024A45",
+   "lang": "JScript",
+   "name": "DAT_LiderTecnico Validación Automática Documentación",
+   "notes": "<Script Name=\"DAT_LiderTecnico Validación Automática Documentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderTecnico Validación Automática Documentación.js",
+   "sha": "4E4E91CF2B8A03C11E1E00531E058B8C2F45E2204F04C23FA2CF4FF7E9487434"
+  },
+  "{A471C5CC-0636-4038-8AC5-7F149F4F07A6}": {
+   "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
+   "hash": "0410CF0AA08ACFC5F8819FA20E56513C479EEF08B62D8A8187B498123E241AA0",
+   "lang": "JScript",
+   "name": "Migrar Códigos de Servicio",
+   "notes": "<Script Name=\"Migrar Códigos de Servicio\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft-PB Old/Migrar Códigos de Servicio.js",
+   "sha": "9D558568890199B35FB1B49E03C39F6003411071843C55B87E5BB698C9622EAA"
+  },
+  "{A755FFD2-F2B8-4598-84C5-8E519E10BC6F}": {
+   "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
+   "hash": "35963471936B4508F111FC3A834EFC74ED5B0ECEFF91D3C96EE9DE7433E3E0BC",
+   "lang": "JScript",
+   "name": "Organizar Códigos de servicio",
+   "notes": "<Script Name=\"Organizar Códigos de servicio\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft-PB Old/Organizar Códigos de servicio.js",
+   "sha": "8E25B7FE22AF7839B96B6D0C849132A5B88E898DF56569005FAC94A93B1698EF"
+  },
+  "{A8A4ABD5-2002-430e-9FEC-38E8F499EA85}": {
+   "group": "{7EF9DD2C-1410-4e8b-B8A5-96A14FB5B0FA}",
+   "hash": "77CB6BD2EA86ACA81E54E002CEAABB29FC18BF4BB40BFEA7D2BE93B7EBF5D371",
+   "lang": "JScript",
+   "name": "CLRDT - Logo fábricas",
+   "notes": "<Script Name=\"CLRDT - Logo fábricas\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "CLRDT - Templates/CLRDT - Logo fábricas.js",
+   "sha": "D3452F3F542E46BF345F46FB4BFFB0E1492C2B374AD6AE4216D0EE264EDF8191"
+  },
+  "{AB658019-22EB-485b-843E-249309D7A153}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "7E9FFF02E8087F26508FB7B274BB3C7A332512592B9BCF13A9408D62E54B40A7",
+   "lang": "JScript",
+   "name": "DAT_LiderControl Notificar asignación a Líder Técnico",
+   "notes": "<Script Name=\"DAT_LiderControl Notificar asignación a Líder Técnico\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderControl Notificar asignación a Líder Técnico.js",
+   "sha": "FF10BDBF846DFD6E0857E8481310DC53D3A898AE8CAD11125178F276C2E12A29"
+  },
+  "{AC93F782-F7A7-4ca1-B60E-BAB785934016}": {
+   "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
+   "hash": "66095800ED3222451675C9A6730A8A4746BB91CA062121A164194F5BD1BA6841",
+   "lang": "JScript",
+   "name": "Agregar columnas a tabla fuente",
+   "notes": "<Script Name=\"Agregar columnas a tabla fuente\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft-PB Old/Agregar columnas a tabla fuente.js",
+   "sha": "D6615DACB730005E0D587A75EC39C4D1321BF48BE8DF7FC98F53FAADEE87911D"
+  },
+  "{AD527006-076C-4671-8B67-578ACCF29573}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "2F017D6E0DBA7AA36FF341864F3A4F9784DC74CCF6DE39E68C513C164272F822",
+   "lang": "JScript",
+   "name": "DAT_Operaciones Aprobar Manual Técnico",
+   "notes": "<Script Name=\"DAT_Operaciones Aprobar Manual Técnico\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Operaciones Aprobar Manual Técnico.js",
+   "sha": "88FC8E3E6EC8AE6279DE59145C5E711E939BB0A032920BB8C98C4E549601962F"
+  },
+  "{AF4F9DD5-0342-4a77-8940-FBA65A50082B}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "ED0514B92A0843E69E29CB14F8763B02B8CACA1645575CAFE45C526F99B05C72",
+   "lang": "JScript",
+   "name": "DAT_LiderClaro Rechazar Documentación",
+   "notes": "<Script Name=\"DAT_LiderClaro Rechazar Documentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderClaro Rechazar Documentación.js",
+   "sha": "7656C4AAAEC3C33F6AEE3D79709A23413FD39675CAFFBC692BE2707FA6470183"
+  },
+  "{B42D0903-7FD3-4b9b-A159-DB6246A18B5E}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "6E0A300ECF64163D08F0C59026FF0C48F357780DCE627ADBEEB51234A49F9C75",
+   "lang": "JScript",
+   "name": "DAT_LiderTecnico Solicitar revisión correcciones Manual Tecnico",
+   "notes": "<Script Name=\"DAT_LiderTecnico Solicitar revisión correcciones Manual Tecnico\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderTecnico Solicitar revisión correcciones Manual Tecnico.js",
+   "sha": "F73EE8C424E39FE611F8B5507CD6EDA4152A7768A8C9998B2A77536C6B2A6A3E"
+  },
+  "{B6B546D2-E6F3-4897-83FE-9E9A6ACF147D}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "4287720B1500E6EEF6323B82F9CE9D6E02F840944A1B335251E78A6C91D46994",
+   "lang": "JScript",
+   "name": "DAT_Arquitecto Validación Automática Documentación",
+   "notes": "<Script Name=\"DAT_Arquitecto Validación Automática Documentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Arquitecto Validación Automática Documentación.js",
+   "sha": "F549CF22C33DAA760887B0DBBA8918C33F9207CF93F746589589888D07DD650F"
+  },
+  "{B9272E6B-208E-4622-BC43-D5E066720DFD}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "581370E9C5586A35ACE681D4155A4CFAB98408D8DFAEBA1750DC1A35E3484A90",
+   "lang": "JScript",
+   "name": "Validación-Objetos-Lib",
+   "notes": "<Script Name=\"Validación-Objetos-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-Objetos-Lib.js",
+   "sha": "FB329000228CC5A24C264C57139DE8BF854FC86FC18BF1C04AB61A2B5CB4B921"
+  },
+  "{BC40C2BF-5A1E-4111-B6D0-7FC55AA8C180}": {
+   "group": "{C36FED12-7AEB-4f0a-8052-D93163BE5697}",
+   "hash": "664C12D7F7368C0E035622E46A82DB702FF7DECA0BAE950B6CEF7C2302E06493",
+   "lang": "JScript",
+   "name": "unit test lockservice",
+   "notes": "<Script Name=\"unit test lockservice\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft - Project browser/unit test lockservice.js",
+   "sha": "29E730000E3ADB5E10D607779900F915E9604BEA94EA25FAB5A6190EB4B86577"
+  },
+  "{BD526516-4DC1-4516-B382-5415FF5F6448}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "D28FDAFCD900248A806B3CC623070B3B16B0EB99F961405F7D1DBF3D66A22B0D",
+   "lang": "JScript",
+   "name": "Validación-Lib",
+   "notes": "<Script Name=\"Validación-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-Lib.js",
+   "sha": "A42BBBCCD0598357D966CE753D48729BB6436C453544F897349B48362A9CD5D0"
+  },
+  "{BD6EA616-D4D2-4c51-B665-F10DDA869E41}": {
+   "group": "{2BA827C7-987D-4657-83D6-55FAC06DAC59}",
+   "hash": "05A48844884AE36E305945E2543E6F92ED9C2E3AB378708A05BCD35E7B305DA4",
+   "lang": "JScript",
+   "name": "speed test",
+   "notes": "<Script Name=\"speed test\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Speed test/speed test.js",
+   "sha": "2A5E9720AD725133DBA6CA4826020068BB83F13BB51FF2885DF9A124D07AA28B"
+  },
+  "{BF24F5A6-B080-4ef2-8CFA-E0EC3DCA3C08}": {
+   "group": "{BF0248B2-A841-4063-B21F-291F65443446}",
+   "hash": "29FE1164A6D94B45BCEF9A01BF38A38E025EEA5E1B7DD0D2F2A81FD839554651",
+   "lang": "JScript",
+   "name": "Creacion paquetes cascaron para reestructuracion del repositorio",
+   "notes": "<Script Name=\"Creacion paquetes cascaron para reestructuracion del repositorio\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft Admin/Creacion paquetes cascaron para reestructuracion del repositorio.js",
+   "sha": "4CF4534B5635E6027DF97316A70B5B4C5E648FAB5F14404F301CBA32E12B1ED5"
+  },
+  "{C0EB6C41-6734-4aa9-9E29-163F84F2232D}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "003458E39C3DF48153841CD2BADD063910315460921699818F13B6BA226FA638",
+   "lang": "JScript",
+   "name": "DAT_LiderClaro Validación Automática Documentación",
+   "notes": "<Script Name=\"DAT_LiderClaro Validación Automática Documentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderClaro Validación Automática Documentación.js",
+   "sha": "D8B2EC30C5EC6B511CAB2FB044ACF0F7D355670C84343D612CDF0807CA39E437"
+  },
+  "{C7439D23-8915-4c41-B6E0-676A2891759E}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "5A25ABC89021A6068BE5614947324D17C3AB3DD735AB459B6C5D9E7964E8BAC7",
+   "lang": "JScript",
+   "name": "DAT_LiderControl Crear nueva fase",
+   "notes": "<Script Name=\"DAT_LiderControl Crear nueva fase\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderControl Crear nueva fase.js",
+   "sha": "D1DB4502306090963167D2C10719D80A56DC3F4925625874D5B1D4CA7E5C01C8"
+  },
+  "{C80CE727-B478-4f4b-8C84-2459252B32D9}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "18070CC42A30782679A41BFCC9912F45F5A966666FCBC6E3E617802F280140D3",
+   "lang": "JScript",
+   "name": "DAT_LiderClaro Integrar objetos al catálogo",
+   "notes": "<Script Name=\"DAT_LiderClaro Integrar objetos al catálogo\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderClaro Integrar objetos al catálogo.js",
+   "sha": "3B16759A40323A6157E2B8237DADE696B1C75BF1C1B6F4842C15229E014C6E11"
+  },
+  "{C93DE0A4-6C0C-4ab2-B1A7-27FB44770269}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "22504BE1E9CEDA0D8AC48E54CC6F33DF105EBE04B5C8B787F853450802D2ABE4",
+   "lang": "JScript",
+   "name": "Mover objetos de acuerdo a tag value",
+   "notes": "<Script Name=\"Mover objetos de acuerdo a tag value\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/Mover objetos de acuerdo a tag value.js",
+   "sha": "5DB06F7BE7750A7E79B7E8412DF6D45DF59B57AEE31CE65BB17E9F81AEC849A0"
+  },
+  "{D2575740-7777-4ef1-AEDA-585181E8F511}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "A93FF42E3B665AF0B7765D4C39A98F6780A8E68D761C76C9C738FF2D36FC09A1",
+   "lang": "JScript",
+   "name": "Validación-PPT-Lib",
+   "notes": "<Script Name=\"Validación-PPT-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-PPT-Lib.js",
+   "sha": "A13020849F9A38B227E312EF18AB1D921EDCAC1D091EB2A9A23206C954166416"
+  },
+  "{D480EB21-4102-42f4-9192-D961B4BFEAFF}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "A515A9ACC3BC3A174A69F3D1A37B1D7514A2CF154718BEBECA58DC60EAE3C18B",
+   "lang": "JScript",
+   "name": "DAT - Crear tabla linaje",
+   "notes": "<Script Name=\"DAT - Crear tabla linaje\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT - Crear tabla linaje.js",
+   "sha": "F01D516BE1A318A49736E8EB2B281586F3CB655205A42A56AE3413AF02686ECC"
+  },
+  "{D58A2DA4-13DF-461d-B934-28FF8F231DE6}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "D026839471C159362035D07DC29DBAF8A794EDD628FDEDFD3DD1DBC3585AE80C",
+   "lang": "JScript",
+   "name": "DAT_LiderClaro Aprobar para presentación Comité",
+   "notes": "<Script Name=\"DAT_LiderClaro Aprobar para presentación Comité\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderClaro Aprobar para presentación Comité.js",
+   "sha": "50E0B084926E1CEF6B00F185B140EFBD94857E599D1F41DFD7BCE61B232E9945"
+  },
+  "{DE82C511-695B-46b4-9CEB-FA5294C0A5B7}": {
+   "group": "{BF0248B2-A841-4063-B21F-291F65443446}",
+   "hash": "2071D124B8A926BE63079B8023455A0629BA27A707604582D0D628FC777B7D7F",
+   "lang": "JScript",
+   "name": "Arquesoft - Admin - Fix lock",
+   "notes": "<Script Name=\"Arquesoft - Admin - Fix lock\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft Admin/Arquesoft - Admin - Fix lock.js",
+   "sha": "CB799DE0D2D7B8DECF111028AFA9E498DD96C7D32C7E9D39F9517C93C05A4B26"
+  },
+  "{E56FBC08-644F-4bc8-935C-0840F56D8B5F}": {
+   "group": "{BF0248B2-A841-4063-B21F-291F65443446}",
+   "hash": "99567BA7A32DD7B7E62778784234062C9C3C0E03467CC2D8F80159538C453404",
+   "lang": "JScript",
+   "name": "corregir estados CS",
+   "notes": "<Script Name=\"corregir estados CS\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft Admin/corregir estados CS.js",
+   "sha": "71829F31D4033A7BB390DC87C54C4A45E52FC56FFBB3D17402DF4E0BCB792F47"
+  },
+  "{E6782AA4-BD5D-43a6-B6FB-7F21DCE17634}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "077BDFE4411C448EEAD2E3452AA16913153D5BBCCC111540CEE2F42E370D1A12",
+   "lang": "JScript",
+   "name": "DAT_LiderControl Cerrar Proyecto",
+   "notes": "<Script Name=\"DAT_LiderControl Cerrar Proyecto\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_LiderControl Cerrar Proyecto.js",
+   "sha": "24B6EDE3DC47F09B1107ED3EC2FA3405AC5A6392A92C626702F63ACB7E5D1C6E"
+  },
+  "{EDCC4313-4239-4977-BCC5-59543A220570}": {
+   "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
+   "hash": "35C1613459ADE745E239CDAAA90EBA56B3723B0C8F22CA54EFF70494E6DED3C8",
+   "lang": "JScript",
+   "name": "Agregar columnas a tabla",
+   "notes": "<Script Name=\"Agregar columnas a tabla\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft-PB Old/Agregar columnas a tabla.js",
+   "sha": "63041D1F9D69A5A6E731D00FAC537F1386D437278E65F34DB9EB320ACDA1103F"
+  },
+  "{EDD5EB37-5B29-4a6f-AC93-37E60169E25C}": {
+   "group": "{F85AC1FF-92D3-459b-B8A0-844DCEDA72D2}",
+   "hash": "BA7FD0F1A9991E7848B83D33812CF36589162DF8089F8474D236B2BE4DAB0CBE",
+   "lang": "JScript",
+   "name": "DAT - Generar Mapa Fuente-Destino",
+   "notes": "<Script Name=\"DAT - Generar Mapa Fuente-Destino\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Diagrama/DAT - Generar Mapa Fuente-Destino.js",
+   "sha": "D51FF02DCE1A5E438C801DF4A6C814E0BD825519B2F871BE3DCD0294ECC691CB"
+  },
+  "{F05935AA-E2D7-442e-B47B-5CF4D6CBBCE4}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "61511DBD3F17057B3F988A3AD667BAEE89D6B31F9B4FEF4824B2C73028D2C62C",
+   "lang": "JScript",
+   "name": "DAT_Revisor Aprobar Presentación",
+   "notes": "<Script Name=\"DAT_Revisor Aprobar Presentación\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Revisor Aprobar Presentación.js",
+   "sha": "CB0AABA84E4C16C3C7850FAC0AC8B11301E39B1ED2DCF8092E6D0B8A289772D0"
+  },
+  "{F0F23164-2E8C-4715-A202-C62B760B3DEB}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "EAADB0CA5AEC4231620ABC24B6A23FD08DCE0241D080770C3973A19BE0787AF8",
+   "lang": "JScript",
+   "name": "Datos-Lib",
+   "notes": "<Script Name=\"Datos-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Datos-Lib.js",
+   "sha": "3C33809134CF4395AE40EFA94C0152684565B6F949CBF0088D135BEDB536D78B"
+  },
+  "{F54B3E7F-7891-4543-BCA1-84DEE9B0244C}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "A01191702063A8688820A84807A9A723D9885198214175DA712B718553D0EAE4",
+   "lang": "JScript",
+   "name": "DAT_Operaciones Marcar implementación no exitosa",
+   "notes": "<Script Name=\"DAT_Operaciones Marcar implementación no exitosa\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Operaciones Marcar implementación no exitosa.js",
+   "sha": "3A2BD4802C0218FD5DBD1589956B8626751A9A6D498F7437883FA83F78BE8AB8"
+  },
+  "{F7707415-ABB5-43c3-B9A4-2D6BE14E2BCE}": {
+   "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
+   "hash": "1B1D0AF2513BE06BC6F5C11C5A189379798BC6DCF05D6E245B5335776D31E584",
+   "lang": "JScript",
+   "name": "DAT_Arquitecto Aprobar Documentación Completa",
+   "notes": "<Script Name=\"DAT_Arquitecto Aprobar Documentación Completa\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos - Project Browser/DAT_Arquitecto Aprobar Documentación Completa.js",
+   "sha": "EB1F5A9CB0FDFA6823FC16744279A97393C5405CA7DA2B12DA2F66263D4E33D3"
+  },
+  "{FDD1BDC1-FEDC-4dac-9B61-6175382F2B66}": {
+   "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
+   "hash": "581370E9C5586A35ACE681D4155A4CFAB98408D8DFAEBA1750DC1A35E3484A90",
+   "lang": "JScript",
+   "name": "Validación-LinkedDocument-Lib",
+   "notes": "<Script Name=\"Validación-LinkedDocument-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Claro Datos/Validación-LinkedDocument-Lib.js",
+   "sha": "FB329000228CC5A24C264C57139DE8BF854FC86FC18BF1C04AB61A2B5CB4B921"
+  },
+  "{FF34579B-6A99-43a3-9098-ED73531DC4A8}": {
+   "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",
+   "hash": "4CFED55EE904C9D4CCA2BEC9B5B3EEF7EA507DD2A752E17BEF43878B77923120",
+   "lang": "JScript",
+   "name": "Arquesoft-Lib",
+   "notes": "<Script Name=\"Arquesoft-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
+   "path": "Arquesoft/Arquesoft-Lib.js",
+   "sha": "D5B43870F27DADBAD6932ED341A2F615E06ED8D52D19AE500201D3FFA6C806B6"
+  }
+ },
+ "tool_version": "1"
+}
