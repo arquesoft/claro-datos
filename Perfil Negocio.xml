@@ -1,0 +1,171 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="8B115468D5" name="Claro Negocio" version="1.0" notes="Claro Negocio"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Actividad" metatype="Actividad" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="BPMN2.0::Activity" baseStereotypes="BPMN2.0::Activity">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAFJ3KFwNdC+U6wIAAKIhAAAHABEAc3RyLmRhdFVUDQAHEcZf
+aRHGX2kRxl9p7VdRa9swEL7XDPofTPrSwjbSPexhpQ8jG2UwNih7H07spYbU
+CXE6BqO/en9g30m5SE0kJfUElukwsU+27tN3391JpKFbymlJJWV0B6uimn7T
+Cb2gAa1oQfcYF7BKmtKazmhELzFT3y/wdFnyPKfLDVIOjIIaoE1wlxXPaIh7
+AzsHeoXVhjtob45EWYIhM2cURpvvIb09EmkBpAL2agfhWCYl/YJOK7xhf/HW
+T+Ov78Yzs/yyrf4DRPMDqDyrwdecZmqNG8yebzT7g6gzeq+yw9xZzyFWOn+E
+M9gqtIZnrVBO6Rv8rundQbxThSjcB/TQgt8Sbyq8kUzX0Zi6kX2c5enKgF2J
+NqdDnqZmbK9b+k5ciRVUYaZX+A1VbDN8W8M27CbAmAPjStXAPbDMt0opq2N0
+fQ/p9XXDrN7Rwx/LficdjmmqVlgrBeyofj5pdgmmOtYJfEpUVqWyXWw9a3y7
+wzvbyxW9zHPFrO/8Y12mKnc5vHXlZEplthZQxUTOs5gNr2Nma1Zf6KPFyNcR
+7N1gxLj7Ve/z2q/2Q31+PJK7b1yYPtSx8uKK5Or1e/v8P8BvimrmXDGOWxuD
+wefTjPQ+O6bPiOEGFf5KZeAa1pg+qTFntAFyAftie71GxDX89b7Ou7LZmfd3
+aLkeiHeGOfC4O2KzGrVmZY/DHLvWfpSk9rxiW1aPtTejEF93FvrSQZzD9LLI
+rGJlMcSxa+1T7CBeL5b2dgeJ7WfuzsZzPuF0d6ZWI5pVrBoJcexa+/T6U7OK
+pb3dn36+7iz0pYNSPOE0q1hZDHHsWvsUO0hfbVn5O0hssXwRuHPiOuf+/yd8
+WnblvEyr5oRVrJoLcexa+9T6XVjF0t6MQnzdWehLB6V3YgqrWFkMcexa+xQ7
+iNeLpb3dQWL7mbuz8ZxPODlN2mbDp3QMVrFqJMSxa+3T60/p0Las/P3p5+vO
+Ql86KMUTTvLYllVfOkjH2TbKUFz/yiqW9nYHiW3+E/JT3/8CUEsBAhcLFAAA
+AAgAUncoXA10L5TrAgAAoiEAAAcACQAAAAAAAAAAAACAAAAAAHN0ci5kYXRV
+VAUABxHGX2lQSwUGAAAAAAEAAQA+AAAAIQMAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Activity">
+						<Property name="_tagGroupings" value="Relación Actores=Relaciones;Relación Aplicaciones=Relaciones;Documentos=Documentación Proceso;Controles=Documentación Proceso;Riesgos=Documentación Proceso;Orden=Visual;"/>
+						<Property name="_tagGroups" value="Relaciones,Documentación Proceso,Visual"/>
+						<Property name="isReadOnly" value="false"/>
+						<Property name="isSingleExecution" value=""/>
+						<Property name="parameterName" value=""/>
+						<Property name="postcondition" value=""/>
+						<Property name="precondition" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Controles" type="" description="" unit="" values="" default=""/>
+					<Tag name="Documentos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Orden" type="" description="" unit="" values="" default=""/>
+					<Tag name="Relación Actores" type="" description="" unit="" values="" default=""/>
+					<Tag name="Relación Aplicaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Riesgos" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Actor" metatype="Actor" notes="" cx="0" cy="0" bgcolor="12517374" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessActor" baseStereotypes="ArchiMate3::ArchiMate_BusinessActor">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Dirección área" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerencia" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Área" metatype="Área" notes="" cx="0" cy="0" bgcolor="10943994" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessCollaboration" baseStereotypes="ArchiMate3::ArchiMate_BusinessCollaboration">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Control" metatype="Control" notes="" cx="110" cy="44" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Feature">
+						<Property name="isStatic" value="false"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Nombre Control" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Documento" metatype="Documento" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Artifact">
+						<Property name="fileName" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Nombre Documento" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="URL Documento" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Objeto de Negocio" metatype="Objeto de Negocio" notes="" cx="0" cy="0" bgcolor="9828083" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessObject" baseStereotypes="ArchiMate3::ArchiMate_BusinessObject">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Proceso" metatype="Proceso" notes="" cx="105" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAAAAAwP//wP//wP//wP//wP//
+wP//wP//AAAAwMDAwMDAwMDAwMDAwMDAwMDAAAAAwP//wP//wP//wP//wP//
+wP//wP//wP//wP//AAAAwMDAwMDAwMDAwMDAwMDAAAAAwP//wP//wP//wP//
+AAAAwP//wP//wP//wP//AAAAwMDAwMDAwMDAwMDAwMDAAAAAwP//wP//wP//
+wP//AAAAAAAAwP//wP//wP//AAAAwMDAwMDAwMDAwMDAwMDAAAAAwP//AAAA
+AAAAAAAAAAAAwP//AAAAwP//wP//AAAAwMDAwMDAwMDAwMDAwMDAAAAAwP//
+AAAAwP//wP//wP//wP//wP//AAAAwP//AAAAwMDAwMDAwMDAwMDAwMDAAAAA
+wP//AAAAAAAAAAAAAAAAwP//AAAAwP//wP//AAAAwMDAwMDAwMDAwMDAwMDA
+AAAAwP//wP//wP//wP//AAAAAAAAwP//wP//wP//AAAAwMDAwMDAwMDAwMDA
+wMDAAAAAwP//wP//wP//wP//AAAAwP//wP//wP//wP//AAAAwMDAwMDAwMDA
+wMDAwMDAAAAAwP//wP//wP//wP//wP//wP//wP//wP//wP//AAAAwMDAwMDA
+wMDAwMDAwMDAwMDAAAAAwP//wP//wP//wP//wP//wP//wP//AAAAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAHyiiVvncyFtJQEAALgCAAAHABEAc3RyLmRhdFVUDQAHYoQ4
+aWKEOGlihDhpfZHNSsRAEITrGsF3CLuXFVTM4vqDeJBFRBAFX0CiietCMlny
+cxLf3W8mmSRGkTCd7umqorqn0odi7ZQqVE62ldGn9rWnQBW3td65y/jeVBAL
+lVpoqRXnEI7NVi6LdE51oKuO/Qy2QS0hS2HX8E5A2hMRx/9lHz0/7L4YfoKT
+Rq9E73WhGa6s3w2VoWodtGrW1aAU/KNh8JhzW1JPNSLmGjT8RoZtjblt1+8t
+APUCLsPjBlyoa86MHVivNbGk8soBGnazSY+r6TfO0YBJ6W/pxKAzKvsq6Q+W
+oZdPWDuU7IvWII2beN7j5lTDfF9/TDjecPhrxvu+GzrltR50w1s/6UiPutUd
+2RqUra2Pws1f8T+mNjDbjV90+z518VJno3eY+mujPd9QSwECFwsUAAAACAB8
+oolb53MhbSUBAAC4AgAABwAJAAAAAAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAH
+YoQ4aVBLBQYAAAAAAQABAD4AAABbAQAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="PackagingComponent"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="1. Objetivo" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="2. Alcance" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="3. Políticas" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="4. Normas" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Proceso de Negocio" metatype="Proceso de Negocio" notes="" cx="0" cy="0" bgcolor="11534333" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessProcess" baseStereotypes="ArchiMate3::ArchiMate_BusinessProcess">
+				<AppliesTo>
+					<Apply type="Activity">
+						<Property name="isReadOnly" value="false"/>
+						<Property name="isSingleExecution" value=""/>
+						<Property name="parameterName" value=""/>
+						<Property name="postcondition" value=""/>
+						<Property name="precondition" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Riesgo" metatype="Riesgo" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Risk"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Nombre Riesgo" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Servicio de Negocio" metatype="Servicio de Negocio" notes="" cx="0" cy="0" bgcolor="10682364" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0" generalizes="ArchiMate3::ArchiMate_BusinessService" baseStereotypes="ArchiMate3::ArchiMate_BusinessService">
+				<AppliesTo>
+					<Apply type="Activity">
+						<Property name="isReadOnly" value="false"/>
+						<Property name="isSingleExecution" value=""/>
+						<Property name="parameterName" value=""/>
+						<Property name="postcondition" value=""/>
+						<Property name="precondition" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+	</Content>
+</UMLProfile>

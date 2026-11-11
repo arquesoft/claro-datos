@@ -1,0 +1,436 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="A4B139193A" name="Claro Aplicaciones" version="1.0" notes="Claro Aplicaciones"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Application Interface" metatype="Application Interface" notes="" cx="0" cy="0" bgcolor="16776073" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Interface">
+						<Property name="_tagGroupings" value="Estado del Servicio=Atributos Principales interface;Tipo de Servicio Interface=Atributos Principales interface;Documentacion de Servicio=Atributos Principales interface;Ruta Documentación=Atributos Principales interface;Nombre del Proyecto=Solicitud de Negocio;Creado en Iteracion=Solicitud de Negocio;Frente de trabajo=Solicitud de Negocio;Direccion de Consumo=Datos Operativos;Direccion de Consumo Interno=Datos Operativos;Protoloco de Comunicacion=Datos Operativos;Area TI Responsable del Servicio=Responsables;Responsable de TI Servicio=Responsables;Arquitecto Solución=Responsables;Descripción Impacto=Impactos Operativos;Fecha Reporte Impacto=Impactos Operativos;Impacto Componente=Impactos Operativos;Prefijo Interface=Identificación;Id Servicio=Identificación;Sistema Origen=Atributos del Proyecto;Sistema Destino=Atributos del Proyecto;Número TMF=Atributos TMF;Versión TMF=Atributos TMF;Tipo TMF=Atributos TMF;Nombre del Proyecto TMF=Atributos TMF;Revisión TMF=Atributos TMF;Cumplimiento=Atributos TMF;Fecha Entrega PAP=Implementación;"/>
+						<Property name="_tagGroups" value="Atributos Principales interface,Solicitud de Negocio,Datos Operativos,Responsables,Impactos Operativos,Identificación,Atributos del Proyecto,Atributos TMF,Implementación"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Area TI Responsable del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Creado en Iteracion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cumplimiento" type="" description="" unit="" values="" default=""/>
+					<Tag name="Descripción Impacto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Direccion de Consumo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Direccion de Consumo Interno" type="" description="" unit="" values="" default=""/>
+					<Tag name="Documentacion de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Entrega PAP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Reporte Impacto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Frente de trabajo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Impacto Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Número TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Interface" type="" description="" unit="" values="" default=""/>
+					<Tag name="Protoloco de Comunicacion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Responsable de TI Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Revisión TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Sistema Destino" type="" description="" unit="" values="" default=""/>
+					<Tag name="Sistema Origen" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Servicio Interface" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Versión TMF" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Camel Flow" notes="" cx="0" cy="0" bgcolor="16777120" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="_tagGroupings" value="Id Camel Flow=Identificación;Prefijo Camel Flow=Identificación;Estado Camel Flow=Atributos Principales;Tipo Camel Flow=Atributos Principales;Ruta Documentación=Documentación;Brief=Solicitud de Negocio;Nombre del Proyecto=Solicitud de Negocio;Nombre del Programa=Solicitud de Negocio;Area de Negocio Responsable=Responsables;Gerente Proyecto=Responsables;Líder de Solución=Responsables;Arquitecto Solución=Responsables;Area TI Responsable Camel Flow=Responsables;Responsable de TI Camel Flow=Responsables;"/>
+						<Property name="_tagGroups" value="Identificación,Atributos Principales,Documentación,Solicitud de Negocio,Responsables"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Area de Negocio Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Area TI Responsable Camel Flow" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Brief" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Camel Flow" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerente Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Camel Flow" type="" description="" unit="" values="" default=""/>
+					<Tag name="Líder de Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Programa" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Camel Flow" type="" description="" unit="" values="" default=""/>
+					<Tag name="Responsable de TI Camel Flow" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Camel Flow" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Capa" metatype="Capa" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Cloud" metatype="Cloud" notes="" cx="0" cy="0" bgcolor="16776876" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Administración Cloud" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proveedor Cloud" type="" description="" unit="" values="" default=""/>
+					<Tag name="Suscripción Cloud" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Componente" metatype="Componente" notes="" cx="0" cy="0" bgcolor="16777152" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="_tagGroupings" value="ID=Identificador;Prefijo Componente=Identificador;Secuencia=Identificador;Componente Administrado por IT=Gestión del Componente de TI;Tipo de Componente=Gestión del Componente de TI;Fecha Última Actualización=Gestión del Componente de TI;Aplicación Crítica=Gestión del Componente de TI;Segmento Componente=Gestión del Componente de TI;Estado del Componente=Gestión del Componente de TI;Propiedad del Componente=Gestión del Componente de TI;Clase Componente=Gestión del Componente de TI;Responsable=Gestión del Componente de TI;Derechos Patrimoniales=Gestión del Componente de TI;Estado Revision=Gestión del Componente de TI;Observaciones=Gestión del Componente de TI;Nombre Gerencia Negocio=Gerencia de Negocio;Rol Gerencia Negocio=Gerencia de Negocio;Persona a Cargo Gerencia Negocio=Gerencia de Negocio;Nombre Gerencia IT=Gerencia de TI;Rol Gerencia IT=Gerencia de TI;Persona a Cargo Gerencia IT=Gerencia de TI;Lider de Desarrollo=Gerencia de TI;Nombre Coordinación IT=Soporte de TI;Nombre Persona a Cargo IT=Soporte de TI;Fábrica o Proveedor=Soporte de TI;Soporte Hasta=Soporte de TI;Rol Soporte IT=Soporte de TI;Fabricante Aplicación=Soporte de TI;Estado To Be=Arquitectura To Be;Relación con Inspira To Be=Arquitectura To Be;Relación con Legados To Be=Arquitectura To Be;Definición To Be=Arquitectura To Be;Dominio Legado=Dominio Legado;Tipo Infraestructura=Información Técnica del Componente de TI;Modelo Cloud=Información Técnica del Componente de TI;Tipo Aplicación=Información Técnica del Componente de TI;Versión Aplicación=Información Técnica del Componente de TI;Sistema Operativo=Información Técnica del Componente de TI;Tiene Diagrama de Solución=Información Técnica del Componente de TI;Nube de despliegue=Información Técnica del Componente de TI;Se Modifica en Convivencia=Arquitectura Convivencia;Incluida en Procesos=Procesos;Proceso Componente=Procesos;Proyecto To Be=Estrategia de Implementacion;Fecha Estrategia Implementacion=Estrategia de Implementacion;Estrategia 5R=Estrategia de Implementacion;Justificacion=Estrategia de Implementacion;Proyectos Iniciativas=Estrategia de Implementacion;Proceso Principal de Negocio=Negocio;Segmento de Negocio=Negocio;Proceso de Circulo de Valor=Negocio;Costo Licencias Anuales=TCO;Costo Operacional Anual=TCO;Total TCO=TCO;Etapa 1=Ciclo de Vida;Etapa 2=Ciclo de Vida;Etapa 3=Ciclo de Vida;Etapa 4=Ciclo de Vida;Etapa 5=Ciclo de Vida;Etapa 6=Ciclo de Vida;Etapa 7=Ciclo de Vida;Grado de uso=Inventario AMX;Tecnologia=Inventario AMX;Modalidad=Inventario AMX;Perfil del usuario=Inventario AMX;Usuarios potenciales=Inventario AMX;Fecha de implantación=Inventario AMX;Web Services=Inventario AMX;APIs=Inventario AMX;Aplicaciones con las que se integra=Inventario AMX;Servidor de aplicaciones=Inventario AMX;Base de datos=Inventario AMX;Plataforma o lenguaje de programacion=Inventario AMX;Direccion ON=Inventario AMX;Email ON=Inventario AMX;Direccion OT=Inventario AMX;Email OT=Inventario AMX;Gerencia ON=Inventario AMX;Puesto ON=Inventario AMX;Puesto OT=Inventario AMX;Gerencia OT=Inventario AMX;Grado de obsolescencia=Estado Obsolescencia;Criterio Obsolescencia 1=Estado Obsolescencia;Criterio Obsolescencia 2=Estado Obsolescencia;Criterio Obsolescencia 3=Estado Obsolescencia;"/>
+						<Property name="_tagGroups" value="Identificador,Gestión del Componente de TI,Gerencia de Negocio,Gerencia de TI,Soporte de TI,Arquitectura To Be,Dominio Legado,Información Técnica del Componente de TI,Arquitectura Convivencia,Procesos,Estrategia de Implementacion,Negocio,TCO,Ciclo de Vida,Inventario AMX,Estado Obsolescencia"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="APIs" type="" description="" unit="" values="" default=""/>
+					<Tag name="Aplicaciones con las que se integra" type="" description="" unit="" values="" default=""/>
+					<Tag name="Base de datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Clase Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Costo Licencias Anuales" type="" description="" unit="" values="" default=""/>
+					<Tag name="Costo Operacional Anual" type="" description="" unit="" values="" default=""/>
+					<Tag name="Criterio Obsolescencia 1" type="" description="" unit="" values="" default=""/>
+					<Tag name="Criterio Obsolescencia 2" type="" description="" unit="" values="" default=""/>
+					<Tag name="Criterio Obsolescencia 3" type="" description="" unit="" values="" default=""/>
+					<Tag name="Definición To Be" type="" description="" unit="" values="" default=""/>
+					<Tag name="Derechos Patrimoniales" type="" description="" unit="" values="" default=""/>
+					<Tag name="Direccion ON" type="" description="" unit="" values="" default=""/>
+					<Tag name="Direccion OT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Legado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Email ON" type="" description="" unit="" values="" default=""/>
+					<Tag name="Email OT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Revision" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estrategia 5R" type="" description="" unit="" values="" default=""/>
+					<Tag name="Etapa 1" type="" description="" unit="" values="" default=""/>
+					<Tag name="Etapa 2" type="" description="" unit="" values="" default=""/>
+					<Tag name="Etapa 3" type="" description="" unit="" values="" default=""/>
+					<Tag name="Etapa 4" type="" description="" unit="" values="" default=""/>
+					<Tag name="Etapa 5" type="" description="" unit="" values="" default=""/>
+					<Tag name="Etapa 6" type="" description="" unit="" values="" default=""/>
+					<Tag name="Etapa 7" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fabricante Aplicación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha de implantación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Estrategia Implementacion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerencia ON" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerencia OT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Grado de obsolescencia" type="" description="" unit="" values="" default=""/>
+					<Tag name="Grado de uso" type="" description="" unit="" values="" default=""/>
+					<Tag name="Incluida en Procesos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Justificacion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Lider de Desarrollo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Modalidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nube de despliegue" type="" description="" unit="" values="" default=""/>
+					<Tag name="Observaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Perfil del usuario" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persona a Cargo Gerencia Negocio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Plataforma o lenguaje de programacion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proceso Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proceso de Circulo de Valor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proceso Principal de Negocio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Propiedad del Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proveedor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proyecto To Be" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proyectos Iniciativas" type="" description="" unit="" values="" default=""/>
+					<Tag name="Puesto ON" type="" description="" unit="" values="" default=""/>
+					<Tag name="Puesto OT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Relación con Inspira To Be" type="" description="" unit="" values="" default=""/>
+					<Tag name="Relación con Legados To Be" type="" description="" unit="" values="" default=""/>
+					<Tag name="Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Rol Soporte IT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Se Modifica en Convivencia" type="" description="" unit="" values="" default=""/>
+					<Tag name="Segmento Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Segmento de Negocio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servidor de aplicaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tecnologia" type="" description="" unit="" values="" default=""/>
+					<Tag name="Total TCO" type="" description="" unit="" values="" default=""/>
+					<Tag name="Usuarios potenciales" type="" description="" unit="" values="" default=""/>
+					<Tag name="Web Services" type="" description="" unit="" values="" default=""/>
+					<Tag name="Aplicación Crítica" type="" description="" unit="" values="" default=""/>
+					<Tag name="Componente Administrado por IT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado To Be" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fábrica o Proveedor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Última Actualización" type="" description="" unit="" values="" default=""/>
+					<Tag name="ID" type="" description="" unit="" values="" default=""/>
+					<Tag name="Modelo Cloud" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre Coordinación IT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre Gerencia Negocio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre Gerencia IT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre Persona a Cargo IT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persona a Cargo Gerencia IT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Rol Gerencia Negocio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Rol Gerencia IT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Secuencia" type="" description="" unit="" values="" default=""/>
+					<Tag name="Sistema Operativo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Soporte Hasta" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tiene Diagrama de Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Aplicación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Infraestructura" type="" description="" unit="" values="" default=""/>
+					<Tag name="Versión Aplicación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Componente Referencia" metatype="Componente Referencia" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Conector" notes="" cx="0" cy="0" bgcolor="16777120" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="_tagGroupings" value="Id Conector=Identificación;Prefijo Conector=Identificación;Estado del Conector=Atributos Principales;Tipo de Conector=Atributos Principales;Tipo de Acceso=Atributos Principales;Brief=Solicitud de Negocio;Nombre del Proyecto=Solicitud de Negocio;Nombre del Programa=Solicitud de Negocio;Ruta Documentación=Documentación;Area de Negocio Responsable=Responsables;Gerente Proyecto=Responsables;Líder de Solución=Responsables;Arquitecto Solución=Responsables;Area TI Responsable del Conector=Responsables;Responsable de TI Conector=Responsables;"/>
+						<Property name="_tagGroups" value="Identificación,Atributos Principales,Solicitud de Negocio,Documentación,Responsables"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Area de Negocio Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Area TI Responsable del Conector" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Brief" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Conector" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerente Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Conector" type="" description="" unit="" values="" default=""/>
+					<Tag name="Líder de Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Programa" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Conector" type="" description="" unit="" values="" default=""/>
+					<Tag name="Responsable de TI Conector" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Acceso" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Conector" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Evento" metatype="Evento" notes="" cx="0" cy="0" bgcolor="16776871" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAA09PTwMDAwMDAwMDAwMDAwMDAwMDAwMDAAAAA///A///A///A///A
+///A///A///AAQEB09PTwMDAwMDAwMDAwMDAwMDAAAAA///A///A///A///A
+///A///A///A///A///AAQEBwMDAwMDAwMDAwMDAwMDAAAAA///A///A///A
+///A///A///A///A///A///AAQEBwMDAwMDAwMDAwMDAwMDAAAAA///AAAAA
+AAAAAAAAAAAAAAAAAAAA/v6////AAQEBwMDAwMDAwMDAwMDAwMDAAAAA///A
+///AAAAA///A///A///A///AAQEB/v6/AQEBwMDAwMDAwMDAwMDAwMDAAAAA
+///A///A///AAAAA///A///A///AAQEB/v6/AQEBwMDAwMDAwMDAwMDAwMDA
+AAAA///A///AAAAA///A///A///A///AAQEB/v6/AQEBwMDAwMDAwMDAwMDA
+wMDAAAAA///AAAAAAAAAAAAAAAAAAAAAAAAA/v6////AAQEBwMDAwMDAwMDA
+wMDAwMDAAAAA///A///A///A///A///A///A///A///A///AAQEBwMDAwMDA
+wMDAwMDAwMDAAAAA///A///A///A///A///A///A///A///A///AAQEBwMDA
+wMDAwMDAwMDAwMDAwMDAAAAA///A///A///A///A///A///A///AAQEB09PT
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAAAAAAAAAAAAAAAAAAAAAAAAAAAAA09PT
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAMyCW1eiaXoTCgEAAI4CAAAHABEAc3RyLmRhdFVUDQAHruM7
+Za7jO2Wu4ztljZJLS8NAFIXPtoL/IdhNhCyaSnwgrsSti+Be2iY1QpKWNlZK
+8b/73Zmklb6QYWbunfnOmedShUaaK1egiuhTtTa61IV6KsnXmulLDWXtqCe4
+K40ZXSgjX5A9Oj5oy0rv6EqcPvDy/LNe9Ko32vSAL/7J91gtg2qgx/C5pmQ5
+UYbG62rmKsZ2miVZ48iSMmHfpdt7qFi31AjdUIlutlGia9RBq0/d+WvWSHGa
+4BVq4FjfxvT70fBPb17eybcVfiu3pxlO9zBRu2J35/YCu/mEeXM+TZhDfMbj
+4Qgx4gbsLN7hzu0hgrTISIs7VRefXuHwFHP8jWj0TWT/y/6OvVPI2/S379Qn
+61Q/1F9QSwECFwsUAAAACADMgltXoml6EwoBAACOAgAABwAJAAAAAAAAAAAA
+AIAAAAAAc3RyLmRhdFVUBQAHruM7ZVBLBQYAAAAAAQABAD4AAABAAQAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Arquitecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="HLS" type="" description="" unit="" values="" default=""/>
+					<Tag name="MessageBroker" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Módulo" metatype="Módulo" notes="" cx="0" cy="0" bgcolor="16776575" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="_tagGroupings" value="ID_Robot=Propiedades Bot (Solo para bots);Direccion perteneciente=Propiedades Bot (Solo para bots);Gerencia=Propiedades Bot (Solo para bots);Bot Owner =Propiedades Bot (Solo para bots);Estado bot=Propiedades Bot (Solo para bots);Size bot=Propiedades Bot (Solo para bots);Gerencia Oper=Propiedades Dominio;"/>
+						<Property name="_tagGroups" value="Propiedades Bot (Solo para bots),Propiedades Dominio"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Bot Owner " type="" description="" unit="" values="" default=""/>
+					<Tag name="Direccion perteneciente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado bot" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerencia" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerencia Oper" type="" description="" unit="" values="" default=""/>
+					<Tag name="ID_Robot" type="" description="" unit="" values="" default=""/>
+					<Tag name="Size bot" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Objeto de Datos" notes="" cx="0" cy="0" bgcolor="16776868" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0" generalizes="ArchiMate3::ArchiMate_DataObject" baseStereotypes="ArchiMate3::ArchiMate_DataObject">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Operación Camel Flow" notes="" cx="0" cy="0" bgcolor="16777120" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ProvidedInterface">
+						<Property name="_tagGroupings" value="Id Camel Flow=Identificación;Prefijo Camel Flow=Identificación;Id Camel Flow-Operación=Identificación;Estado Camel Flow=Atributos Principales;Fecha Actualización=Atributos Principales;Método HTTP=Atributos Principales;Contexto=URL;URL Ambiente Dev=URL;URL Ambiente QA=URL;URL Producción=URL;URL UAT=URL;"/>
+						<Property name="_tagGroups" value="Identificación,Atributos Principales,URL"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Contexto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Camel Flow" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Actualización" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Camel Flow" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Camel Flow-Operación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Método HTTP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Camel Flow" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Ambiente Dev" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Ambiente QA" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Producción" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL UAT" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Operacion Interface" metatype="Operacion Interface" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ProvidedInterface">
+						<Property name="_tagGroupings" value="Estado del Servicio=Atributos Principales;Publicado=Atributos Principales;Tipo de Comunicacion=Atributos Principales;Id Servicio-Operación=Identificación;Id Servicio=Identificación;Prefijo Interface=Identificación;Estado de Refinamiento Proveedor=Atributos del Proyecto;Entregable=Atributos del Proyecto;Frente de Trabajo=Atributos del Proyecto;Pendiente Interno=Atributos del Proyecto;Responsable Interno=Atributos del Proyecto;HU INT=Atributos del Proyecto;Funcionalidad=Atributos del Proyecto;Sprint=Atributos del Proyecto;Fecha Estimada de Entrega=Atributos del Proyecto;Estado Pendiente=Atributos del Proyecto;INT Reconocida=Atributos del Proyecto;HU Creada y Priorizada=Atributos del Proyecto;HI Creada y Priorizada=Atributos del Proyecto;Detalle en Azure=Atributos del Proyecto;HU Refinada=Atributos del Proyecto;HI Refinada=Atributos del Proyecto;Arquitectura HI=Atributos del Proyecto;Documentacion Completa=Atributos del Proyecto;Estado de Refinamiento Claro=Atributos del Proyecto;Endpoint SIT=Atributos del Proyecto;Endpoint UAT=Atributos del Proyecto;Endpoint Produccion=Atributos del Proyecto;Fecha Sesion Contexto SF=Atributos del Proyecto;Pruebas Integracion=Atributos del Proyecto;Documentacion HI=Atributos del Proyecto;Solicitud de Publicacion=Atributos del Proyecto;Entregada a Operacion=Atributos del Proyecto;Iteracion=Atributos del Proyecto;Fase=Atributos del Proyecto;Proyecto=Atributos del Proyecto;"/>
+						<Property name="_tagGroups" value="Atributos Principales,Identificación,Atributos del Proyecto"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Arquitectura HI" type="" description="" unit="" values="" default=""/>
+					<Tag name="Detalle en Azure" type="" description="" unit="" values="" default=""/>
+					<Tag name="Documentacion Completa" type="" description="" unit="" values="" default=""/>
+					<Tag name="Documentacion HI" type="" description="" unit="" values="" default=""/>
+					<Tag name="Endpoint Produccion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Endpoint SIT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Endpoint UAT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entregable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entregada a Operacion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado de Refinamiento Claro" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado de Refinamiento Proveedor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Pendiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fase" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Estimada de Entrega" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Sesion Contexto SF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Frente de Trabajo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Funcionalidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="HI Creada y Priorizada" type="" description="" unit="" values="" default=""/>
+					<Tag name="HI Refinada" type="" description="" unit="" values="" default=""/>
+					<Tag name="HU Creada y Priorizada" type="" description="" unit="" values="" default=""/>
+					<Tag name="HU INT" type="" description="" unit="" values="" default=""/>
+					<Tag name="HU Refinada" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Servicio-Operación" type="" description="" unit="" values="" default=""/>
+					<Tag name="INT Reconocida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Iteracion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Pendiente Interno" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Interface" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Pruebas Integracion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Publicado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Responsable Interno" type="" description="" unit="" values="" default=""/>
+					<Tag name="Solicitud de Publicacion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Sprint" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Comunicacion" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Queue Consumidor" metatype="Queue Consumidor" notes="" cx="0" cy="0" bgcolor="16776335" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="RequiredInterface"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Interfaz de Integración-Evento" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Queue Productor" metatype="Queue Productor" notes="" cx="0" cy="0" bgcolor="16776605" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ProvidedInterface"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Interfaz de Integración-Evento" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Suite de Aplicaciones" metatype="Suite de Aplicaciones" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Topic Publicador" metatype="Topic Publicador" notes="" cx="0" cy="0" bgcolor="16776871" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ProvidedInterface"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Interfaz de Integración-Evento" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Topic Subscriptor" metatype="Topic Subscriptor" notes="" cx="0" cy="0" bgcolor="16776605" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="RequiredInterface"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Interfaz de Integración-Evento" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Web Front" metatype="Web Front" notes="" cx="0" cy="0" bgcolor="16776605" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0" generalizes="ArchiMate3::ArchiMate_ApplicationInterface" baseStereotypes="ArchiMate3::ArchiMate_ApplicationInterface">
+				<AppliesTo>
+					<Apply type="Interface">
+						<Property name="_tagGroupings" value="Id Web Front=Identificación;Prefijo Web Front=Identificación;Estado del Web Front=Atributos Pincipales;Tipo de Web Front=Atributos Pincipales;Clase Componente=Atributos Pincipales;Responsable=Atributos Pincipales;Estado del Componente=Atributos Pincipales;Brief=Solicitud de Negocio;Historia de Usuario=Solicitud de Negocio;Nombre del Proyecto=Solicitud de Negocio;Ruta Documentación=Documentación;Dominio Despliegue=Dominio de Negocio;Namespace Web Front=Dominio de Negocio;Dominio Tecnico=Dominio de Negocio;Descripción Deuda Técnica=Implementación;Estado Entrega=Implementación;Fecha Entrega PAP=Implementación;Area de Negocio Responsable=Responsables;Area TI Responsable del Servicio=Responsables;Arquitecto Solución=Responsables;Gerente Proyecto=Responsables;Líder de Solución=Responsables;Responsable de TI Servicio=Responsables;Recomendación de Capacidad=Capacidad;Recomendación de Operatividad=Capacidad;TPS Aprox=Capacidad;Descripción Impacto=Impactos Operativos;Fecha Reporte Impacto=Impactos Operativos;Impacto Componente=Impactos Operativos;"/>
+						<Property name="_tagGroups" value="Identificación,Atributos Pincipales,Solicitud de Negocio,Documentación,Dominio de Negocio,Implementación,Responsables,Capacidad,Impactos Operativos"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Area de Negocio Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Area TI Responsable del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Brief" type="" description="" unit="" values="" default=""/>
+					<Tag name="Clase Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Descripción Deuda Técnica" type="" description="" unit="" values="" default=""/>
+					<Tag name="Descripción Impacto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Deuda Técnica" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Despliegue" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Tecnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Web Front" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Entrega" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Entrega PAP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Reporte Impacto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerente Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Historia de Usuario" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Web Front" type="" description="" unit="" values="" default=""/>
+					<Tag name="Impacto Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Líder de Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Namespace Web Front" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Web Front" type="" description="" unit="" values="" default=""/>
+					<Tag name="Recomendación de Capacidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Recomendación de Operatividad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Responsable de TI Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Web Front" type="" description="" unit="" values="" default=""/>
+					<Tag name="TPS Aprox" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+	</Content>
+</UMLProfile>

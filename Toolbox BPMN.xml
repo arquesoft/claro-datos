@@ -1,0 +1,39 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="3CA6A8C1A3" name="MDG Claro_BPMN" version="1.0" alias="BPMN" notes="Alias=BPMN;"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Claro BPMN" notes="" cx="282" cy="153" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="BPMN2.0::BusinessProcess(UML::Activity)" type="" description="" unit="" values="" default="Proceso BPMN"/>
+					<Tag name="BPMN2.0::EndEvent(UML::Event)" type="" description="" unit="" values="" default="Evento de fin"/>
+					<Tag name="BPMN2.0::Gateway(UML::Decision)" type="" description="" unit="" values="" default="Compuerta"/>
+					<Tag name="BPMN2.0::IntermediateEvent(UML::Event)" type="" description="" unit="" values="" default="Evento intermedio"/>
+					<Tag name="BPMN2.0::Lane(UML::ActivityPartition)" type="" description="" unit="" values="" default="Lane"/>
+					<Tag name="BPMN2.0::Pool(UML::ActivityPartition)" type="" description="" unit="" values="" default="Pool"/>
+					<Tag name="BPMN2.0::StartEvent(UML::Event)" type="" description="" unit="" values="" default="Evento de inicio"/>
+					<Tag name="BPMN2.0::TextAnnotation(UML::Note)" type="" description="" unit="" values="" default="Anotación"/>
+					<Tag name="Claro Negocio::Actividad(UML::Activity)" type="" description="" unit="" values="" default="Actividad"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Claro Negocio" notes="" cx="311" cy="101" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Claro Negocio::Actor(UML::Class)" type="" description="" unit="" values="" default="Actor"/>
+					<Tag name="Claro Negocio::Control(UML::Feature)" type="" description="" unit="" values="" default="Control"/>
+					<Tag name="Claro Negocio::Documento(UML::Artifact)" type="" description="" unit="" values="" default="Documento"/>
+					<Tag name="Claro Negocio::Proceso(UML::PackagingComponent)" type="" description="" unit="" values="" default="Procedimiento"/>
+					<Tag name="Claro Negocio::Riesgo(UML::Risk)" type="" description="" unit="" values="" default="Riesgo"/>
+				</TaggedValues>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+	</Content>
+</UMLProfile>

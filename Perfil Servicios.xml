@@ -1,0 +1,142 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="F8B7BFC4B3" name="Claro Servicios" version="1.0" notes="Claro Servicios"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Operación" metatype="Operación" notes="" cx="0" cy="0" bgcolor="16776518" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ProvidedInterface">
+						<Property name="_tagGroupings" value="Id Servicio-Operación=Identificación;Prefijo Servicio=Identificación;Id Servicio=Identificación;Fecha Actualización=Atributos Principales;Estado del Servicio=Atributos Principales;Método HTTP=Atributos Principales;Id Backends=Atributos Principales;Id Servicio-Operación a Reutilizar=Atributos Principales;Contexto=URL;URL Ambiente QA=URL;URL Ambiente Dev=URL;URL UAT=URL;URL Producción=URL;Aplicación Provee Servicio=Traza Aplicaciones;Aplicaciones Consume Servicio=Traza Aplicaciones;"/>
+						<Property name="_tagGroups" value="Identificación,Atributos Principales,URL,Traza Aplicaciones"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Aplicación Provee Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Aplicaciones Consume Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Contexto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Actualización" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Backends" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Servicio-Operación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Servicio-Operación a Reutilizar" type="" description="" unit="" values="" default=""/>
+					<Tag name="Método HTTP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Ambiente Dev" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Ambiente QA" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Producción" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL UAT" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Servicio" metatype="Servicio" notes="" cx="0" cy="0" bgcolor="16776797" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="_tagGroupings" value="Prefijo Servicio=Identificación;Id Servicio=Identificación;Estado del Servicio=Atributos Principales;Tipo de Servicio=Atributos Principales;Brief=Solicitud de Negocio;Nombre del Programa=Solicitud de Negocio;Nombre del Proyecto=Solicitud de Negocio;Historia de Usuario=Solicitud de Negocio;Creado en Iteracion=Solicitud de Negocio;Frente de trabajo=Solicitud de Negocio;Ruta Documentación=Documentación;Modelo del Servicio=Dominio de Negocio;Entidad Agregadora de Negocio (ABE SID)=Dominio de Negocio;Entidad de Negocio (BE SID)=Dominio de Negocio;Dominio eTOM=Dominio de Negocio;Dominio Despliegue eTOM=Dominio de Negocio;Procesos de Negocio=Dominio de Negocio;Segmento de Negocio=Dominio de Negocio;Dominio Tecnico=Dominio de Negocio;Cluster Capa Media=Dominio de Negocio;Namespace Prod=Dominio de Negocio;Protocolo de Comunicación=Datos Operativos;Tipo de Servicio (P2P)=Datos Operativos;Excepción Servicio=Datos Operativos;Resultado de Normalización=Datos Operativos;Fecha Ajustes=Implementación;Fecha Entrega PAP=Implementación;Fecha Actualización=Implementación;Estado Entrega=Implementación;Deuda Técnica=Implementación;Descripción Deuda Técnica=Implementación;Fecha Inicial=Implementación;URL Ambiente QA=URL;URL Ambiente Dev=URL;URL UAT=URL;URL Producción=URL;Aplicación Provee Servicio=Traza Aplicaciones;Aplicaciones Consume Servicios=Traza Aplicaciones;Area TI Responsable del Servicio=Responsables;Responsable de TI Servicio=Responsables;Area de Negocio Responsable=Responsables;Arquitecto Solución=Responsables;Líder de Solución=Responsables;Gerente Proyecto=Responsables;TPS Aprox=Capacidad;Recomendación de Capacidad=Capacidad;Recomendación de Operatividad=Capacidad;Impacto Componente=Impactos Operativos;Descripción Impacto=Impactos Operativos;Fecha Reporte Impacto=Impactos Operativos;Número TMF=Atributos TMF;Tipo TMF=Atributos TMF;Versión TMF=Atributos TMF;Nombre del Proyecto TMF=Atributos TMF;Revisión TMF=Atributos TMF;Cumplimiento=Atributos TMF;"/>
+						<Property name="_tagGroups" value="Identificación,Atributos Principales,Solicitud de Negocio,Documentación,Dominio de Negocio,Datos Operativos,Implementación,URL,Traza Aplicaciones,Responsables,Capacidad,Impactos Operativos,Atributos TMF"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Aplicación Provee Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Aplicaciones Consume Servicios" type="" description="" unit="" values="" default=""/>
+					<Tag name="Area de Negocio Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Area TI Responsable del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Brief" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cluster Capa Media" type="" description="" unit="" values="" default=""/>
+					<Tag name="Creado en Iteracion" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cumplimiento" type="" description="" unit="" values="" default=""/>
+					<Tag name="Descripción Deuda Técnica" type="" description="" unit="" values="" default=""/>
+					<Tag name="Descripción Impacto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Deuda Técnica" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Despliegue eTOM" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Tecnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Entrega" type="" description="" unit="" values="" default=""/>
+					<Tag name="Excepción Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Actualización" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Ajustes" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Entrega PAP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Inicial" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Reporte Impacto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Frente de trabajo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerente Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Historia de Usuario" type="" description="" unit="" values="" default=""/>
+					<Tag name="Id Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Impacto Componente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Líder de Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Modelo del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Namespace Prod" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Programa" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Número TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Procesos de Negocio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Protocolo de Comunicación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Recomendación de Capacidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Recomendación de Operatividad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Responsable de TI Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Resultado de Normalización" type="" description="" unit="" values="" default=""/>
+					<Tag name="Revisión TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Segmento de Negocio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Servicio (P2P)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="TPS Aprox" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Ambiente Dev" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Ambiente QA" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL Producción" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL UAT" type="" description="" unit="" values="" default=""/>
+					<Tag name="Versión TMF" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Servicio Referencia" metatype="Servicio Referencia" notes="" cx="0" cy="0" bgcolor="16777125" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="_tagGroupings" value="Prefijo Servicio=Identificación;Estado del Servicio=Atributos Principales;Tipo de Servicio=Atributos Principales;Brief=Solicitud de Negocio;Nombre del Proyecto=Solicitud de Negocio;Número TMF=Atributos TMF;Tipo TMF=Atributos TMF;Versión TMF=Atributos TMF;Arquitecto Solución=Responsables;Protocolo de Comunicación=Datos Operativos;"/>
+						<Property name="_tagGroups" value="Identificación,Atributos Principales,Solicitud de Negocio,Atributos TMF,Responsables,Datos Operativos"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Arquitecto Solución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Brief" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado del Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Número TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Prefijo Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Protocolo de Comunicación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Versión TMF" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="TMF" metatype="TMF" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Component">
+						<Property name="_tagGroupings" value="Estado del TMF=Atributos Principales;Número TMF=Atributos Principales;Versión TMF=Atributos Principales;Tipo TMF=Atributos Principales;Nombre del Proyecto=Atributos Principales;Fecha de liberación=Atributos Principales;Tipo de Servicio TMF=Atributos Principales;"/>
+						<Property name="_tagGroups" value="Atributos Principales"/>
+						<Property name="isIndirectlyInstantiated" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Estado del TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha de liberación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre del Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Número TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de Servicio TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo TMF" type="" description="" unit="" values="" default=""/>
+					<Tag name="Versión TMF" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+	</Content>
+</UMLProfile>

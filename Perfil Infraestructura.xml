@@ -1,0 +1,416 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="E34C141B88" name="Claro Infraestructura" version="1.0" notes="Claro Infraestructura"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Base de Datos" metatype="Base de Datos" notes="" cx="80" cy="75" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAAAAAAAAAAAA
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAWFhXWFhXOTk6OTk6OTk6OTk6OTk6dnZ2
+WFhXwMDAwMDAwMDAwMDAwMDAwMDAWFhZ0qic68vE9u/x/fr7//z99/Hy58zE
+1Kua2rCiQkJDwMDAwMDAwMDAwMDAwMDAWFhZy6KG6sef6uTl+ff4/fz89/b2
+4czDw5iC0KmOQkJDwMDAwMDAwMDAwMDAwMDAWFhZ066M5Mq6+dzJ+dzJ+dzJ
++dzJ5MvK2LKb2bObQkJDwMDAwMDAwMDAwMDAwMDAwMDAeXl57M2d5tjY7ujp
+8u3v7ebo68+xzqiEeXl5wMDAwMDAwMDAwMDAwMDAwMDAWFhZxZ2B6sef6uXn
++ff3/fv7+Pb34svIyaJ+0aiIQkJDwMDAwMDAwMDAwMDAwMDAWFhZwJh+7Mmi
+6+fo+vn5/P38+ff44MrKzKOAy6WLQkJDwMDAwMDAwMDAwMDAwMDAwMDAeXl5
+7c+s+dzJ+dzJ+dzJ+dzJ5czA1q2TeXl5wMDAwMDAwMDAwMDAwMDAwMDAWFhZ
+xJyA7Mii7Obn+Pb3+vn49fLz48vAyaJ+y6OPQkJDwMDAwMDAwMDAwMDAwMDA
+WFhZwJiB6s6s7+vs+vn5/fv79/T148vAxp2A0KmOQkJDwMDAwMDAwMDAwMDA
+wMDAWFhZx6GA6M6x7OXm9PDx9vHy8Orr6Mi2zKaCz6eUQkJDwMDAwMDAwMDA
+wMDAwMDAh4eI3LOg+dzJ+dzJ+dzJ+dzJ+dzJ+dzJ5s3B782wh4eIwMDAwMDA
+wMDAwMDAwMDAv769h4eItqajl5eYgICBgICBgICBl5eYuKilh4eIvry8wMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAPibaFTioarDHQEAACwDAAAHABEAc3RyLmRhdFVUDQAHEK8n
+YhCvJ2IQrydifZLdSgMxEIXPrYLvsHRvVvDCVoQWr0rRK6uCvoA/RYvbbtld
+BJE+kY/gy/klaZoEdyVkZpKZc04ySaM3PWqjhTKtiJZa60tHOtSB7tltdcVe
+yZipwlaqVWioiUY6YZ4zvD/WxR7ZwlVj7/AtGkWUncPyAfcDvtAp+Ak25Kcg
+n6Ps2NohNvYeF3ZSlmt7F68So/uVYrZRsjI+5PtU/p7ikuxLZxd8X6e2wnSs
+huMdrq5qd9K+U4YT/ndPhzbvFdBm5erjfbPqRqcqZ3v1tFtm5fFba81sor9W
+Ej0RlcTuv2W70dhfd4vmUq+2uxnaAzo02GnFN9vYujWIEmvqvpXD0cJSMyui
+T6uZ64esR3q1FO+Uct1w5zlvl0eIrX4BUEsBAhcLFAAAAAgA+JtoVOKhqsMd
+AQAALAMAAAcACQAAAAAAAAAAAACAAAAAAHN0ci5kYXRVVAUABxCvJ2JQSwUG
+AAAAAAEAAQA+AAAAUwEAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Tecnología=Atributos Principales;Servidor=Atributos Principales;Instancia=Atributos Principales;IP=Atributos Principales;Puerto=Atributos Principales;Versión Base de Datos=Atributos Principales;Tipo Base de Datos=Atributos Principales;HA=Atributos Principales;Criticidad=Atributos Principales;Servicio y Descripción=Atributos Principales;Fecha Offline=Atributos Principales;En línea=Atributos Principales;Ambiente=Atributos Principales;Primario=Atributos Principales;Nombre Técnico=Atributos Principales;Ruta Documentación=Atributos Principales;Ciclo de Vida=Atributos Principales;Desplegado en=Atributos Principales;Motivo Deprecación=Atributos Principales;Proyecto Generador=Creación;Arquitecto Responsable Proyecto=Creación;Fecha Productiva=Creación;Dominio de Negocio=Creación;Gerencia Dueño=Gestión y Mantenimiento;Área Técnica Base de Datos=Gestión y Mantenimiento;Administración Base de Datos=Gestión y Mantenimiento;Política de Respaldo=Gestión y Mantenimiento;Fecha Última Verificación=Gestión y Mantenimiento;Propiedad=Gestión y Mantenimiento;Contacto Responsable=Responsable;Cargo Responsable=Responsable;Correo Responsable=Responsable;Contacto Responsable Técnico=Responsable Técnico;Correo Responsable Técnico=Responsable Técnico;Cargo Responsable Técnico=Responsable Técnico;Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Atributos Principales,Creación,Gestión y Mantenimiento,Responsable,Responsable Técnico,Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Administración Base de Datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ambiente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Área Técnica Base de Datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Arquitecto Responsable Proyecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cargo Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Cargo Responsable Técnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Contacto Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Contacto Responsable Técnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Correo Responsable" type="" description="" unit="" values="" default=""/>
+					<Tag name="Correo Responsable Técnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Criticidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Desplegado en" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio de Negocio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="En línea" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Offline" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Productiva" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Última Verificación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerencia Dueño" type="" description="" unit="" values="" default=""/>
+					<Tag name="HA" type="" description="" unit="" values="" default=""/>
+					<Tag name="Instancia" type="" description="" unit="" values="" default=""/>
+					<Tag name="IP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Motivo Deprecación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre Técnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Política de Respaldo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Primario" type="" description="" unit="" values="" default=""/>
+					<Tag name="Propiedad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Proyecto Generador" type="" description="" unit="" values="" default=""/>
+					<Tag name="Puerto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servicio y Descripción" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servidor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tecnología" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Base de Datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Versión Base de Datos" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="CI" metatype="CI" notes="" cx="0" cy="0" bgcolor="12648384" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIADBb3lSX89b+wAIAAEYRAAAHABEAc3RyLmRhdFVUDQAHRIi9
+YkSIvWJEiL1i1VhNb5tAEJ2rK/U/IOfSSKVqT/2Ieoh6SHqo1IPvlo1JjIIx
+YsF2VOW/971ZCOBYztqVFlUIs+zOzL43OzO72MhSZpJLLIGs0Eokkz/yVt7I
+CG8LXEYqmeO3kXsnYynxFkOWGvdojeU99D/JR1xt61KuXrWUob1CO5I1njne
+ClhnT4bnIbsuVhO0zFk27W9rLXjBNahlGi+NMHaHWW8xbmSiUsTwQ35CdiKP
+asfOOgYmWja4EtxjzHzZsURb7Ty0MgeHXa1t8XY9fMjXI3lCbywp7NMK0dGW
+K74U3ppCp6pRruG1xpMVvEFZog6O4r5X/4XaW8Ji4p0F8RMt2RR4GnCo0IrQ
+nkK70Pf8P2DDuCWjtTDWycUFM+OsQH6EuIl4g5EQ9672CjMvRU8Ou5E8oK/J
+DR+c7iBPJltFkTox2tf5AIsZxv2hXuoalIifDK2F40pk6tstNAr4OdQYKvHL
+WhDrCtEmR7vV1AefBPVlBTasloyJRJgnzH5iYcV04Wd1GV9FnSPcRVob7KuA
+sBTW5dQrwxQMXTjMNaZmmmmxcGfhetzA3q8B4sxGDGtOfmKs9dfCWkghFQmj
+zlZz3zyIfaMY3Djs58tSd3ifqM/z91bj/ot8RY39DDxDxA1r+Gmo/aGzO67d
+fVxQ7sdBVz9Ub3M3YD3hScUfj3615i7L9qMTp76uPd35jxOj3it1B3JD3crb
+Kjks5lMjqatrBsJfYT57bnTB2+Ynq3cG7SHiZANcPG0xz6bCPNvh2a8er7Ox
+VshiCAac0QVlf+eMNF7+/aTvOuOpczQt+2zeu9+tx7+su8iWWFOefhJgyzDy
+Xeg57taUtOjauXlipW9mqF6svTyVk+/iWbOZuauVqy9pL8Uv2V88y13o+ljZ
+oL4OMTr2VX8+nxaZRTWRa5z7viGafkPvWv9jsN+Ppoe08foT7r9QSwECFwsU
+AAAACAAwW95Ul/PW/sACAABGEQAABwAJAAAAAAAAAAAAAIAAAAAAc3RyLmRh
+dFVUBQAHRIi9YlBLBQYAAAAAAQABAD4AAAD2AgAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Node">
+						<Property name="_tagGroupings" value="OS Name=Operative System;OS Version=Operative System;OS Description=Operative System;IP Address=IPs;IP Service Endpoint=IPs;Port=IPs;URL=IPs;Database=Database;Database Version=Database;"/>
+						<Property name="_tagGroups" value="Operative System,IPs,Database"/>
+						<Property name="isExecutionEnvironment" value="false"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Application Server" type="" description="" unit="" values="" default=""/>
+					<Tag name="Backup and Recovery" type="" description="" unit="" values="" default=""/>
+					<Tag name="Business Element" type="" description="" unit="" values="" default=""/>
+					<Tag name="CI Type" type="" description="" unit="" values="" default=""/>
+					<Tag name="CPU" type="" description="" unit="" values="" default=""/>
+					<Tag name="Creation time" type="" description="" unit="" values="" default=""/>
+					<Tag name="Database" type="" description="" unit="" values="" default=""/>
+					<Tag name="Database Version" type="" description="" unit="" values="" default=""/>
+					<Tag name="Functional Group" type="" description="" unit="" values="" default=""/>
+					<Tag name="Hardware Type" type="" description="" unit="" values="" default=""/>
+					<Tag name="IP Address" type="" description="" unit="" values="" default=""/>
+					<Tag name="IP Service Endpoint" type="" description="" unit="" values="" default=""/>
+					<Tag name="Is Virtual" type="" description="" unit="" values="" default=""/>
+					<Tag name="Memory Size (Mb)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Model" type="" description="" unit="" values="" default=""/>
+					<Tag name="Organization Name" type="" description="" unit="" values="" default=""/>
+					<Tag name="OS Description" type="" description="" unit="" values="" default=""/>
+					<Tag name="OS Name" type="" description="" unit="" values="" default=""/>
+					<Tag name="OS Version" type="" description="" unit="" values="" default=""/>
+					<Tag name="Physical Location" type="" description="" unit="" values="" default=""/>
+					<Tag name="Port" type="" description="" unit="" values="" default=""/>
+					<Tag name="Service Code" type="" description="" unit="" values="" default=""/>
+					<Tag name="Status" type="" description="" unit="" values="" default=""/>
+					<Tag name="URL" type="" description="" unit="" values="" default=""/>
+					<Tag name="Vendor" type="" description="" unit="" values="" default=""/>
+					<Tag name="VMware ESX Server" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Cola" metatype="Cola" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Cola Avanzada" metatype="Cola Avanzada" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Colección" metatype="Colección" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Contenedor" metatype="Contenedor" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAMiWhFR1oNen4QAAAOIBAAAHABEAc3RyLmRhdFVUDQAH7D5L
+Yuw+S2LsPktijZFLS8NQEIXPNkL/Q7CbCFn0BnwhXZVuXQT3Yh61QhJDm1ZC
+8b/73Uk0oggyMPfM3HPmwey11ZNalQpVg17U6KSZzhSoIu71qoM6rDfWEt65
+MrI7FcQ7ojvjh6Md9YiuotIztQb+Smvd6wGf/uJv/8kP6FbA6mBn8EttiEpQ
+gWbQNfzV5CbNnqgzZoXlzF3Z7JGcrrAYXaJLzKMhd4E6HPWp7d/QI6VSTq1I
+C+MO3vH+RMm319f6u9INnNh63+oa7ww7y3o/qVtm9rfp9AbyF/PX8JtHbDv/
+2nxO9Kl6N/8BUEsBAhcLFAAAAAgAyJaEVHWg16fhAAAA4gEAAAcACQAAAAAA
+AAAAAACAAAAAAHN0ci5kYXRVVAUAB+w+S2JQSwUGAAAAAAEAAQA+AAAAFwEA
+AAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="DBLink" metatype="DBLink" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Elemento de Red" metatype="Elemento de Red" notes="" cx="0" cy="0" bgcolor="12648384" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0" generalizes="ArchiMate3::ArchiMate_CommunicationNetwork" baseStereotypes="ArchiMate3::ArchiMate_CommunicationNetwork">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Esquema BD" metatype="Esquema BD" notes="" cx="80" cy="75" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha Última Actualización" type="" description="" unit="" values="" default=""/>
+					<Tag name="Gerencia Dueño" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre Base de Datos" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Función" metatype="Función" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="EAUML::function" baseStereotypes="EAUML::function">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Job" metatype="Job" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Objeto no Relacional" metatype="Objeto no Relacional" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Paquete" metatype="Paquete" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Procedimiento" metatype="Procedimiento" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="EAUML::procedure" baseStereotypes="EAUML::procedure">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Script" metatype="Script" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="SFTP" metatype="SFTP" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAAAAAAAAAAAA
+AAAAAAAAAAAAwMDAwMDAlp6gSZmqSZmqSZmqSZmqSZmqSZmqSZmqSZmqSZmq
+SZmqmJ+hwMDAwMDAwMDAwMDASZmqceb/ceb/ceb/ceb/ceb/ceb/ceb/ceb/
+ceb/ceb/SZmqwMDAwMDAwMDAwMDASZmqceb/bNTqceb/ceb/adXtceb/bNTq
+b+L7ceb/ceb/SZmqwMDAwMDAwMDAwMDASZmqceb/TY6dceb/ceb/SZmqceb/
+SZipYL/Uceb/ceb/SZmqwMDAwMDAwMDAwMDASZmqceb/QX2KWrXJceb/SZmq
+ceb/SZipTqGxT6Ozceb/SZmqwMDAwMDAwMDAwMDASZmqceb/SImXT5urY8LY
+OWx4Vq7BT6KzSoaTW7bJceb/SZmqwMDAwMDAwMDAwMDASZmqceb/ceb/ceb/
+ceb/ceb/ceb/ceb/ceb/ceb/ceb/SZmqwMDAwMDAwMDAwMDASZmqceb/ceb/
+ceb/adbtSJeoR5angb/tc7LZXaO/R5amnqOkwMDAwMDAwMDAwMDASZmqceb/
+ceb/ceb/WbfMoX/nso3/so3/so3/so3/qqqqwMDAwMDAwMDAwMDAwMDAsre4
+QnOIU3mZU3mZammkr4r6so3/so3/so3/so3/qqqqwMDAwMDAwMDAwMDAwMDA
+wMDAdVyqqof0cFijpILsso3/nXzhd16tsYz+so3/qqqqwMDAwMDAwMDAwMDA
+wMDAwMDAmJSkXEiHgsVbXEiGdVyqm4Rp4sOJbliTcFmj0dHRwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAy8vLg8hdy8vLqampx6t47MyPfWtK8vLywMDAwMDAwMDA
+wMDAwMDAwMDAwMDA5eXld5BtleJpeJFt1tbWmpqauqBw3NzcwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDA8PDwb5ddqP13d6td5+fnqqqquqBw6enpwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDA4uLiX35R19fX////v7+/kINv+Pj4wMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIANSWhFR1oNen4QAAAOIBAAAHABEAc3RyLmRhdFVUDQAH4j5L
+YuI+S2LiPktijZFLS8NQEIXPNkL/Q7CbCFn0BnwhXZVuXQT3Yh61QhJDm1ZC
+8b/73Uk0oggyMPfM3HPmwey11ZNalQpVg17U6KSZzhSoIu71qoM6rDfWEt65
+MrI7FcQ7ojvjh6Md9YiuotIztQb+Smvd6wGf/uJv/8kP6FbA6mBn8EttiEpQ
+gWbQNfzV5CbNnqgzZoXlzF3Z7JGcrrAYXaJLzKMhd4E6HPWp7d/QI6VSTq1I
+C+MO3vH+RMm319f6u9INnNh63+oa7ww7y3o/qVtm9rfp9AbyF/PX8JtHbDv/
+2nxO9Kl6N/8BUEsBAhcLFAAAAAgA1JaEVHWg16fhAAAA4gEAAAcACQAAAAAA
+AAAAAACAAAAAAHN0ci5kYXRVVAUAB+I+S2JQSwUGAAAAAAEAAQA+AAAAFwEA
+AAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Tabla" metatype="Tabla" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="EAUML::table" baseStereotypes="EAUML::table">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tiempo de Retención de Datos" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Trigger" metatype="Trigger" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida " type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Vista" metatype="Vista" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="EAUML::view" baseStereotypes="EAUML::view">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Dominio eTOM BD=Dominio de Negocio;Entidad Agregadora de Negocio BD (ABE SID)=Dominio de Negocio;Entidad de Negocio BD (BE SID)=Dominio de Negocio;"/>
+						<Property name="_tagGroups" value="Dominio de Negocio"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ciclo de Vida" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio eTOM BD" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad Agregadora de Negocio BD (ABE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Entidad de Negocio BD (BE SID)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta Documentación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+	</Content>
+</UMLProfile>

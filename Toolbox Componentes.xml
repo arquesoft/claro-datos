@@ -1,0 +1,117 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="4C7B4A03AC" name="MDG Claro_Componentes" version="" alias="Componentes" notes="Alias=Componentes;"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Capa de Aplicaciones Claro" notes="" cx="393" cy="335" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ArchiMate3::ArchiMate_ApplicationInterface" type="" description="" unit="" values="" default="Application Interface"/>
+					<Tag name="Claro Aplicaciones::Application Interface(UML::Interface)" type="" description="" unit="" values="" default="Interface Integración CRM Nueva"/>
+					<Tag name="Claro Aplicaciones::Camel Flow(UML::Component)" type="" description="" unit="" values="" default="Camel Flow Nuevo"/>
+					<Tag name="Claro Aplicaciones::Capa(UML::Component)" type="" description="" unit="" values="" default="Capa"/>
+					<Tag name="Claro Aplicaciones::Cloud(UML::Component)" type="" description="" unit="" values="" default="Cloud nuevo"/>
+					<Tag name="Claro Aplicaciones::Componente Referencia(UML::Component)" type="" description="" unit="" values="" default="Componente Referencia"/>
+					<Tag name="Claro Aplicaciones::Componente(UML::Component)" type="" description="" unit="" values="" default="Aplicación nueva"/>
+					<Tag name="Claro Aplicaciones::Conector(UML::Component)" type="" description="" unit="" values="" default="Conector Nuevo"/>
+					<Tag name="Claro Aplicaciones::Evento(UML::Class)" type="" description="" unit="" values="" default="Evento nuevo"/>
+					<Tag name="Claro Aplicaciones::Módulo(UML::Component)" type="" description="" unit="" values="" default="Módulo nuevo"/>
+					<Tag name="Claro Aplicaciones::Objeto de Datos(UML::Class)" type="" description="" unit="" values="" default="Producto de Información"/>
+					<Tag name="Claro Aplicaciones::Operación Camel Flow(UML::ProvidedInterface)" type="" description="" unit="" values="" default="Operación Camel Flow"/>
+					<Tag name="Claro Aplicaciones::Operacion Interface(UML::ProvidedInterface)" type="" description="" unit="" values="" default="Operación Interface CRM"/>
+					<Tag name="Claro Aplicaciones::Queue Consumidor(UML::RequiredInterface)" type="" description="" unit="" values="" default="Evento - Consumidor (queue)"/>
+					<Tag name="Claro Aplicaciones::Queue Productor(UML::ProvidedInterface)" type="" description="" unit="" values="" default="Evento - Productor (queue)"/>
+					<Tag name="Claro Aplicaciones::Suite de Aplicaciones(UML::Component)" type="" description="" unit="" values="" default="Suite de Aplicaciones"/>
+					<Tag name="Claro Aplicaciones::Topic Publicador(UML::ProvidedInterface)" type="" description="" unit="" values="" default="Evento - Publicador (topic)"/>
+					<Tag name="Claro Aplicaciones::Topic Subscriptor(UML::RequiredInterface)" type="" description="" unit="" values="" default="Evento - Subscriptor (topic)"/>
+					<Tag name="Claro Aplicaciones::Web Front(UML::Interface)" type="" description="" unit="" values="" default="Web Front"/>
+					<Tag name="Claro Servicios::Operación(UML::ProvidedInterface)" type="" description="" unit="" values="" default="Operación nueva"/>
+					<Tag name="Claro Servicios::Servicio Referencia(UML::Component)" type="" description="" unit="" values="" default="Servicio Referencia"/>
+					<Tag name="Claro Servicios::Servicio(UML::Component)" type="" description="" unit="" values="" default="Servicio nuevo"/>
+					<Tag name="Claro Servicios::TMF(UML::Component)" type="" description="" unit="" values="" default="TMF Nueva"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Conectores Claro" notes="" cx="317" cy="179" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Claro Conectores::Afecta Capacidad(UML::Delegate)" type="" description="" unit="" values="" default="Afecta Capacidad de Servicio"/>
+					<Tag name="Claro Conectores::Asignado a(UML::Association)" type="" description="" unit="" values="" default="Asignado a"/>
+					<Tag name="Claro Conectores::Despliega(UML::Realization)" type="" description="" unit="" values="" default="Despliega"/>
+					<Tag name="Claro Conectores::Dispara(UML::ControlFlow)" type="" description="" unit="" values="" default="Dispara"/>
+					<Tag name="UML::Aggregation" type="" description="" unit="" values="" default="Agregación"/>
+					<Tag name="UML::Assembly" type="" description="" unit="" values="" default="Provee-Consume"/>
+					<Tag name="UML::Association" type="" description="" unit="" values="" default="Asociado a"/>
+					<Tag name="UML::InformationFlow" type="" description="" unit="" values="" default="Flujo de Información"/>
+					<Tag name="UML::Realization" type="" description="" unit="" values="" default="Realización"/>
+					<Tag name="UML::TraceLink" type="" description="" unit="" values="" default="Trazado a"/>
+					<Tag name="UML::Usage" type="" description="" unit="" values="" default="Usa"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Varios Claro" notes="" cx="179" cy="101" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="UML::Boundary" type="" description="" unit="" values="" default="Boundary"/>
+					<Tag name="UML::DiagramLegend" type="" description="" unit="" values="" default="Convenciones"/>
+					<Tag name="UML::Hyperlink" type="" description="" unit="" values="" default="Hyperlink"/>
+					<Tag name="UML::Note" type="" description="" unit="" values="" default="Notas"/>
+					<Tag name="UML::Text" type="" description="" unit="" values="" default="Text"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Capa de Negocio Claro" notes="" cx="311" cy="114" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Claro Estrategia::Capacidad(UML::Class)" type="" description="" unit="" values="" default="Capacidad"/>
+					<Tag name="Claro Negocio::Actor(UML::Class)" type="" description="" unit="" values="" default="Actor"/>
+					<Tag name="Claro Negocio::Área(UML::Class)" type="" description="" unit="" values="" default="Área"/>
+					<Tag name="Claro Negocio::Objeto de Negocio(UML::Class)" type="" description="" unit="" values="" default="Objeto de Negocio"/>
+					<Tag name="Claro Negocio::Proceso de Negocio(UML::Activity)" type="" description="" unit="" values="" default="Proceso de Negocio"/>
+					<Tag name="Claro Negocio::Servicio de Negocio(UML::Activity)" type="" description="" unit="" values="" default="Servicio de Negocio"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Modelo de Datos Claro" notes="" cx="328" cy="270" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Claro Aplicaciones::Objeto de Datos(UML::Class)" type="" description="" unit="" values="" default="Objeto de Datos"/>
+					<Tag name="Claro Infraestructura::Base de Datos(UML::Class)" type="" description="" unit="" values="" default="Base de Datos"/>
+					<Tag name="Claro Infraestructura::Cola Avanzada(UML::Class)" type="" description="" unit="" values="" default="Cola Avanzada"/>
+					<Tag name="Claro Infraestructura::Cola(UML::Class)" type="" description="" unit="" values="" default="Cola"/>
+					<Tag name="Claro Infraestructura::Colección(UML::Class)" type="" description="" unit="" values="" default="Colección"/>
+					<Tag name="Claro Infraestructura::DBLink(UML::Class)" type="" description="" unit="" values="" default="DBLink"/>
+					<Tag name="Claro Infraestructura::Esquema BD(UML::Class)" type="" description="" unit="" values="" default="Esquema BD"/>
+					<Tag name="Claro Infraestructura::Función(UML::Class)" type="" description="" unit="" values="" default="Función"/>
+					<Tag name="Claro Infraestructura::Job(UML::Class)" type="" description="" unit="" values="" default="Job"/>
+					<Tag name="Claro Infraestructura::Objeto no Relacional(UML::Class)" type="" description="" unit="" values="" default="Objeto de BD no relacional"/>
+					<Tag name="Claro Infraestructura::Paquete(UML::Class)" type="" description="" unit="" values="" default="Paquete"/>
+					<Tag name="Claro Infraestructura::Procedimiento(UML::Class)" type="" description="" unit="" values="" default="Procedimiento"/>
+					<Tag name="Claro Infraestructura::Script(UML::Class)" type="" description="" unit="" values="" default="Script"/>
+					<Tag name="Claro Infraestructura::SFTP(UML::Class)" type="" description="" unit="" values="" default="Servidor FTP"/>
+					<Tag name="Claro Infraestructura::Tabla(UML::Class)" type="" description="" unit="" values="" default="Tabla"/>
+					<Tag name="Claro Infraestructura::Trigger(UML::Class)" type="" description="" unit="" values="" default="Trigger"/>
+					<Tag name="Claro Infraestructura::Vista(UML::Class)" type="" description="" unit="" values="" default="Vista"/>
+					<Tag name="Claro Negocio::Objeto de Negocio(UML::Class)" type="" description="" unit="" values="" default="Objeto de Negocio"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Kanban Claro" notes="" cx="333" cy="70" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Claro Proyectos::Historia de Usuario(UML::Requirement)" type="" description="" unit="" values="" default="Historia de Usuario"/>
+				</TaggedValues>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+	</Content>
+</UMLProfile>

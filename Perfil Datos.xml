@@ -1,0 +1,1034 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="59BA11A034" name="Claro Datos" version="1.0" notes="Claro Datos"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Actividad Procesamiento" metatype="Actividad Procesamiento" notes="" cx="230" cy="50" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAOqFaFy0PYYTGAEAAOICAAAHABEAc3RyLmRhdFVUDQAHKait
+aSmorWkpqK1plVJBbsIwEJwrlfhDFC4gcQiIqiDEkXdUELslUuKi4HBB/L2z
+6ySGcEKW12Pvzq694wtOOOAMiwQVUQGHG8b4wIj4B1P1X+Bpf7lLsecuYVRD
+zhV/xDIrWqOMAjljDfcp5vSkPDugJMsSzziSvsJIT72ySo6crJKzZqUlVvjU
+DEM0w7bl33lm29zvZl1gg6xFa3w9ZO340hX3xJbIFTmdzZ7uEtaasQ15hsiS
+7ckLdbpq2QtaPqwxo3TR8C4NjrSdTqKBY42Kp1IhdHmYNWYJNvJFu8gO3ti5
+E75VrYJqO8buIArm2glPW3MX+3R9K9rqD5GfdCTHqj6inumZjr5K3xRZZ2aR
+X+kZ6fT1kz5uoj9qqIDYgGX+A1BLAQIXCxQAAAAIAOqFaFy0PYYTGAEAAOIC
+AAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAcpqK1pUEsFBgAAAAAB
+AAEAPgAAAE4BAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Action">
+						<Property name="context" value=""/>
+						<Property name="effect" value=""/>
+						<Property name="kind" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default="false"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="ANS" metatype="ANS" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAs7Ozu7u7uLi4s7OzwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAqqqqlqG3iJGjj5m8h5Cv
+oaGhvLy8wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAlpeXusDOi5Olh5KttMLw
+hY+yqbfihoiNvb29wMDAwMDAwMDAwMDAwMDAwMDAk5WZm6e/pKq4kZmvv87/
+v87/t8X0ipW5mqbOjY+ZwMDAwMDAwMDAwMDAwMDAp6enkZajp7TOiZSyvcz9
+v87/v87/tMLwusn5mKXMhI2wm5uewMDAwMDAwMDAoaGhd3h7197usrjFsb/t
+v87/v87/v87/v87/oK3Wsb/srLrmb3F8oaGhwMDAbYKTNKPiaYWumaXMvsrx
+vs3+v87/v87/v87/v87/t8X0kZu6vcTSjYuNhmUBeXJpg46XQLz4L5rcpbLc
+v87/o7Dakpy9m6jQk528kZzArLPC4ur6x87dl28DmXICiYWBurq6R5G6Pbr+
+V4W1vcz8hIqX4Oj509rq5u7+xcva1d3t5Oz9i31wq38FdV82urq6wMDAlpib
+PbPrLpjZam9/paWlkpSXucDOxMvau77Fn5+fdXZ6lW0Ekm0Cl5eWwMDAwMDA
+v7+/W4OefqnPrKysra2tuLi4tLS0srKyuLi4rq6uq6urfm5acWZUv7+/wMDA
+wMDAwMDAt7e3v7+/uLi4VZOlmJiYjJebkJmclJWVWJSmubm5v7+/t7e3wMDA
+wMDAwMDAwMDAwMDAwMDAtra2fYqPvb29fpScgpWbvLy8fIiNt7e3wMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAtra2t7e3wMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAMqhelxyrEamjwEAAMwEAAAHABEAc3RyLmRhdFVUDQAHnZPF
+aZ2TxWmdk8VptZTdSsNAEIXPbQXfobQ3FfxHr8QLUS8EUVDvJU1iLaRNsaki
+4hP5CL6c3+yabBOjiCBhJ7PZM2dmzu5mrntFmilVVxO8saZ60apW1NGcr4Xu
++JbxxMqxuR400K72tK91Ypremg4+o6/ALmBL8FKiC+K2QdrYwdbfxmE2xEdE
+JtSw0BBbVjlQD86cWodUkjKz3CWPVfE7jpR5gTWOHG/MSv5ntsTxxbAZT4zN
+qbLJts87sJUaB/2X+/Kr5U50QN2Cy2AegevqkNEjU8rM99GrmDva4nmsRXh8
+QYZZDTl0u5pUjAVMC6drwKSsj1mJQGfM7ESktagpa5NG1MypYdVlWFOpX+H6
+zIISr98q0r5L/6ONKVE4hSY1vO/csPGPKn3t940+6/U/u776em/tv02B9pPV
+VCDkfsKzWItOKtUtt/G06e6tDctlt9wYTGvL1HV9m+d1L3Mayk6B5Qxor86F
+TpeUOXP/lZHrxuo51rmO+CdcakMneDd41/gR8XNtUvkUtL87/t54G+6R98o+
+Qv0fUEsBAhcLFAAAAAgAyqF6XHKsRqaPAQAAzAQAAAcACQAAAAAAAAAAAACA
+AAAAAHN0ci5kYXRVVAUAB52TxWlQSwUGAAAAAAEAAQA+AAAAxQEAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Épica=Información General;Fase=Información General;Código de servicio=Información General;Estado ANS=Información General;Objetivo ANS=Información General;Observaciones=Información General;Contenido del archivo=Condiciones para la carga;Tipo de archivo ANS=Condiciones para la carga;Codificación ANS=Condiciones para la carga;Delimitador ANS=Condiciones para la carga;Encabezado ANS=Condiciones para la carga;Fin de fila=Condiciones para la carga;Ruta carga=Condiciones para la carga;Medio de entrega=Condiciones para la carga;1er nivel=Matriz de Escalamiento;2do nivel=Matriz de Escalamiento;3er nivel=Matriz de Escalamiento;"/>
+						<Property name="_tagGroups" value="Información General,Condiciones para la carga,Matriz de Escalamiento"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="1er nivel" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="2do nivel" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="3er nivel" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Codificación ANS" type="" description="" unit="" values="" default=""/>
+					<Tag name="Código de servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Contenido del archivo" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Delimitador ANS" type="" description="" unit="" values="" default=""/>
+					<Tag name="Encabezado ANS" type="" description="" unit="" values="" default=""/>
+					<Tag name="Épica" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado ANS" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fase" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fin de fila" type="" description="" unit="" values="" default=""/>
+					<Tag name="Medio de entrega" type="" description="" unit="" values="" default=""/>
+					<Tag name="Objetivo ANS" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Observaciones" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Ruta carga" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de archivo ANS" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Archivo" metatype="Archivo" notes="" cx="260" cy="30" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="EAUML::table" baseStereotypes="EAUML::table">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAqKiomJeWn56dn56dn56dn56dn56dn56dn56dm5qZo6Oj
+wMDAwMDAwMDAwMDAwMDAoKCg393b8e/s8e/s8e/s8e/s8e/s8e/s8e/s5+Xi
+hoaGqqqqwMDAwMDAwMDAwMDAoKCgz83Lw8O/w8K/w8O/w8K/xMO/w8K/w8O/
+1NLPmJWVkI2Nvb29wMDAwMDAwMDAoKCgq6unh8NtbJ5Xjs1zaJhUkM91aptV
+jctyqKikqqall5OTfXx8paWlwMDAwMDAoKCgqqqnbZ5YV39GcqZdVHtDdKle
+VX1EcaVcqKekqqalnZmZpaGhnp6ewMDAwMDAoKCgq6unjs1zcqZcldd5bqBZ
+l9p7cKJalNV4qKmkqqalnZmZpKGhnp6ewMDAwMDAoKCgqqqmaJhUU3tDbqBZ
+UHZAcKJaUnhBbZ9YqKekqqalnZmZpKGhnp6ewMDAwMDAoKCgq6unkNB1dKhe
+l9p7cKJbmd19caVclth6qKmkqqalnZmZpKGhnp6ewMDAwMDAoKCgqqqnaptW
+VXxEcKJaUXhCcaVcU3pCb6FZqKekqqalnZmZpKGhnp6ewMDAwMDAoKCgq6un
+jcxycaVclNZ5bZ9Yltl6b6Fak9R3qKmkqqalnZmZpKGhnp6ewMDAwMDAoKCg
+ysnGt7eytrayt7iztrayt7iztrayqaqkt7azqKWknZmZpKGhnp6ewMDAwMDA
+oKCg4N7b8e/s8e/s8e/s8e/s8e/s8e/sqaimYVxgw76+nZmZpKGhnp6ewMDA
+wMDApqalmpmXnZuZqKakqKakqKakqKakqKakioeHwLy81tHRnZmZpKGhnp6e
+wMDAwMDAwMDAvLy8kI2Nvrm5vrm5vrm5vrm5vrm5vrq6v7u7v7u7jouLpKGh
+np6ewMDAwMDAwMDAv7+/qampgYGBk5CQmpaWmpaWmpaWmpaWmpaWmpaWnpub
+p6Ojnp6ewMDAwMDAwMDAwMDAwMDAoqKihoWFiIeHiIeHiIeHiIeHiIeHiIeH
+iIeHhIODqKiowMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAFhcd1zCCA6C6gEAAB4FAAAHABEAc3RyLmRhdFVUDQAHNCXB
+aTQlwWk0JcFplVRNS8NAFJxrBf9DiJcIWltR/MKDqKggKupdYlLbSG2lTfUg
+/nFPzrzNJluloITsvs3OzL59H5ligBSv6CHCC60CI1rLWMKHjS1s8InQRZvj
+McbcfyKqjxkmxL/wy5Q7w2rOOMueUFHrKec+vky1x50I92T1K+2CWol5MEVp
+3xPEODXmiCf08EatyF6dlBuj4Ckp7TGxa9yJ+S2lts6Ksconqr1v2dfSWEM+
+jX8JNrGFbVP4aa3ioOJ/Vn5L5b+qXeyhU1m72AlUPV9xH82xhdwyTjN35vxx
+c5ibTcvNCX15ZMye57KScgzzpbimPLlgZLXK7V4Opww8mu3Uc2O8Bwzl1NdL
+EnilbOTcm5EfImJjvHKdke/y1eV9FBU3/0VD88T4yr+UckP/VGu0Gr6yF3qg
+/ah+XD6btY9uyF90uuuSVq2irA7wAFWi4q2KP4SqM7Msl6YTBzVQWMSFzmps
+SYzqPsQ1eHXLOdQtrosUnZsF/v3uhBbvIqR8GXIUO8EKtY5whv2FSivUkVrj
+kY+Tj5gb9aqeVM+qHNWM/heRqclSHwvlfRKuqKIT4l0srvgnaOJwYf+nflUT
+x7ik17e4xjor/4h3uMYd7ZSKGfOgah1zrRuU1g1t3n5EvvtnuL703elqyFv+
+pp/4BlBLAQIXCxQAAAAIAFhcd1zCCA6C6gEAAB4FAAAHAAkAAAAAAAAAAAAA
+gAAAAABzdHIuZGF0VVQFAAc0JcFpUEsFBgAAAAABAAEAPgAAACACAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Servidor destino=Integración;Ruta servidor=Integración;Unidad servidor=Integración;Tipo archivo=General;Extensión archivo=General;Delimitador columna=General;Delimitador fila=General;Codificación archivo=General;Criterio Histórico=General;Encabezado=General;Peso típico archivo (MB)=General;Periodicidad=General;Número de registros archivo=General;Ruta portal web=General;Protocolo de carga archivo=General;Campo de distribución=General;Tipo entidad=General;Granularidad=General;Observaciones=General;Volumetría origen (GB)=Volumetría;Volumetría destino (GB)=Volumetría;Volumetría origen (registros)=Volumetría;Volumetría destino (registros)=Volumetría;Carga inicial (registros)=Volumetría;Carga incremental (registros)=Volumetría;Carga incremental (unidad tiempo)=Volumetría;Carga incremental (tiempo)=Volumetría;Persistencia (GB)=Persistencia;Persistencia (unidad tiempo)=Persistencia;Persistencia (tiempo)=Persistencia;"/>
+						<Property name="_tagGroups" value="Integración,General,Volumetría,Persistencia"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Campo de distribución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Granularidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Observaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo entidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (unidad tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga inicial (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Codificación archivo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Criterio Histórico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Delimitador columna" type="" description="" unit="" values="" default=""/>
+					<Tag name="Delimitador fila" type="" description="" unit="" values="" default=""/>
+					<Tag name="Encabezado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Extensión archivo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Número de registros archivo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Periodicidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (unidad tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Peso típico archivo (MB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Protocolo de carga archivo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta portal web" type="" description="" unit="" values="" default=""/>
+					<Tag name="Ruta servidor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servidor destino" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo archivo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Unidad servidor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría destino (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría destino (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría origen (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría origen (registros)" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Arquitecto de Datos" metatype="Arquitecto de Datos" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Actor"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Prioridad Arquitecto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Arquitecto de Datos" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Código de Servicio" metatype="Código de Servicio" instanceType="Código de Servicio" notes="" cx="260" cy="30" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAr6+vUEg8UEg8r6+vwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAvb29r6+vwMDAu7u7k5OTbmJMbmJMk5OTu7u7
+wMDAr6+vvb29wMDAwMDAwMDAvb29c3FtY1tMhoaFZFxNdmlRgHJYgHJYdmlR
+ZVxNhoaFY1tMc3Ftvb29wMDAwMDAr6+vY1tMgHJYe25VgHJYbWFMXlVFXlVF
+bWFMgHJYe25VgHJYY1tMr6+vwMDAwMDAwMDAhoaFe25VemxUhIJ+19fX8vLy
+8vLy19fXhIJ+emxUe25VhoaFwMDAwMDAwMDAu7u7ZFxNgHJYhIJ+7u7u8vLy
+8vLy8vLy8vLy7u7uhIJ+gHJYZFxNu7u7wMDAr6+vk5OTdmlRbWFM19fX8vLy
+5ubmwsLC8vLy5ubm8vLy19fXbWFMdWlRk5OTr6+vUEg8bmJMgHJYXlVF8vLy
+uLi4xsbGwMDA5OTkx8fHuLi48vLyXlVFgHJYbmJMUEg8UEg8bmJMgHJYXlVF
+8vLyuLi4xsbG5eXlwMDAx8fHuLi48vLyXlVFgHJYbmJMUEg8r6+vk5OTdmlR
+bWFM19fX8vLy5ubm8vLywsLC5ubm8vLy19fXbWFMdmlRk5OTr6+vwMDAu7u7
+ZFxNgHJYhIJ+7u7u8vLy8vLy8vLy8vLy7u7uhIJ+gHJYZFxNu7u7wMDAwMDA
+wMDAhoaFe25VemxUhIJ+19fX8vLy8vLy19fXhIJ+emxUe25VhoaFwMDAwMDA
+wMDAr6+vY1tMgHJYe25VgHJYbWFMXlVFXlVFbWFMgHJYe25VgHJYY1tMr6+v
+wMDAwMDAvb29c3FtY1tMhoaFZFxNdmlRgHJYgHJYdmlRZVxNhoaFY1tMc3Ft
+vb29wMDAwMDAwMDAvb29rq6uwMDAu7u7k5OTbmJMbmJMk5OTu7u7wMDArq6u
+vb29wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAr6+vUEg8UEg8r6+vwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAFKGZ1xIiY3snQEAAIIEAAAHABEAc3RyLmRhdFVUDQAHQVes
+aUFXrGlBV6xppVPbSsNAED2vFfyHkL60YKWVior4IOqDIArqu7RJbANJWtpU
+EPGL/AR/znNmm2xbSlEk7GR2d85czszOMcYAUyQIkFNLUeAD+9hDg/orWnY/
+R0k54i7EDXcBrRbEvGFCXSunjA2RIqJtzH2IA96EPBsgIyqh3uYX1BEadloa
+KuMXEZVxzRjpCH0cm4dNrY3zJf6TZ8nS91+99nCG7lI7xcmK1wovVoo1tCz7
+xFSyu5aL+8+Iioyvgoxl3LUsjlaP0v89VnzFjLrAkLLqiNguGDnnqbw6Pisf
+Aev4nQ91LzEPE2rvdr7bl5Pei/rt83C3nu0xXqzDKestaHthXY+MPRc5XOE2
+sTkRP0NjR11SD+MaWfAutxw9akovms2SloVV1aztmjZXm31YzX4bA/+rwlUg
+66i2LWmjV7E77y/muy2fJr631OGkVgzNleZwQExKTVkqvrSJ2VTVyEqsKq63
+dlne8wX7DG/t1Y+MJWV3hTtc4hEP6OCa2jO1J+qKor6N+O/Y+5jx9Su6fB+y
+Ak27myo3UdXbqiZsfeZ9XT9QSwECFwsUAAAACABShmdcSImN7J0BAACCBAAA
+BwAJAAAAAAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHQVesaVBLBQYAAAAAAQAB
+AD4AAADTAQAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="PackagingComponent">
+						<Property name="_tagGroupings" value="Hora ejecución=Periodicidad;Periodicidad Código de Servicio=Periodicidad;Estado Código de Servicio=General;Es nuevo o modificado=General;Herramienta Código de Servicio=General;Criticidad Código de Servicio=General;Dominio Código de Servicio=General;Es regulatorio=General;Ambiente Código de Servicio=General;Código de servicio del catálogo=Referencia;Documentación más reciente=Referencia;Ajustes Líder Claro en Presentación comité=Ajustes;Ajustes Arquitecto en Presentación comité=Ajustes;Ajustes Líder Claro en Documentación=Ajustes;Ajustes Arquitecto en Documentación=Ajustes;Motivo rechazo operaciones en manual técnico=Ajustes;Ajustes requeridos operaciones en doc=Ajustes;"/>
+						<Property name="_tagGroups" value="Periodicidad,General,Referencia,Ajustes"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Ajustes Arquitecto en Documentación" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Ajustes Arquitecto en Presentación comité" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Ajustes Líder Claro en Documentación" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Ajustes Líder Claro en Presentación comité" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Ajustes requeridos operaciones en doc" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Ambiente Código de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Código de servicio del catálogo" type="" description="" unit="" values="" default=""/>
+					<Tag name="Criticidad Código de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Documentación más reciente" type="" description="" unit="" values="" default=""/>
+					<Tag name="Dominio Código de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es regulatorio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Herramienta Código de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Hora ejecución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Motivo rechazo operaciones en manual técnico" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Periodicidad Código de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Estado Código de Servicio" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Cubo" metatype="Cubo" notes="" cx="0" cy="0" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAv7+/rqqpj4R/rYx/ua2pwL+/wMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAtrS0iX54XTsieGZdp3NdoVYkrYZ5
+vLa0wMDAwMDAwMDAwMDAwMDAwMDAu7u6l4+MZEc1WzcZWzcZfWpgqXZhoVQc
+oVQco143sZaNvru7wMDAwMDAwMDApJ+db1lNWzcZWzcZXzsflnZiwLCnxbKo
+tn9iolYioVQcoVQcpWpOtaOdwMDAwMDAWzcZWzcZWzcZgF5HuaGTw767wMDA
+wMDAxL67xKSUrW1JoVQcoVQcoVQcwMDAwMDAWzcZWzcZg2FKzbSlwb++wMDA
+wMDAwMDAwMDAwb+/z7Wmr29LoVQcoVQcwMDAwMDAWzcZWzcZiWtVxr65y7qx
+x723wMDAwMDAx723y7qxxr25snZWoVQcoVQcwMDAwMDAWzcZWzcZiWtVw7+8
+wMDAxb25y7qwy7qwxb25wMDAw7+8snZWoVQcoVQcwMDAwMDAWzcZWzcZiWtV
+w7+8wMDAwMDAxr24xL66wMDAwMDAw7+8snZWoVQcoVQcwMDAwMDAWzcZWzcZ
+impWw7+8wMDAwMDAxr24xL67wMDAwMDAw7+8sXdXoVQcoVQcwMDAwMDAWzcZ
+clxRs6CUzrirwr+9wMDAxr24xL67wMDAwr++zrirwaKTpmxRoVQcwMDAwMDA
+oI+G0LCd3LCT3LCS2bKZyruyxr24xL66yruy2LKZ3LCS3LCT0rGct5WGwMDA
+wMDAx7y217Oc3LCS3LCS3LCS3LCS17Ob17Od3LCS3LCS3LCS3LCS17Ocx7y2
+wMDAwMDAwMDAwb+/zLqv2bKX3LCS3LCS3LCS3LCS3LCS3LCS2bKXzLqvwb+/
+wMDAwMDAwMDAwMDAwMDAwMDAw7+90Leo27GU3LCS3LCS27GU0Leow7+9wMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxb251LWh1LWhxb25wMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAI6oc1uK0g5pGgEAAHwCAAAHABEAc3RyLmRhdFVUDQAH1zAe
+adcwHmnXMB5plZLBSsRAEETrGsF/CDllQcWVFRXxIOpBEAXdH4hJXAPZRNxV
+D7L/7uueJEY9SeiZmpmq7pnqrPSsTC8qFWsJqtToU9vaUgR+UurnK60ZF6wS
+XbGKYb2heVcLtlgyFq6olMMtWCfa4SRhL1ONqgRP+OKhQuS7a1fVfDmqmnil
+0oFmOvQMv9FEp51+w17Z5f5v1qlOtN+hYx2NskYwS1T25oZX16xS51pMGb/n
+sSpUNS+bHzUt/wxFP45Vm24uYGb6QJmRo8LZknx9b9JBEfgWhd/RKgRFizZ2
+9w21zukdMVbl97I39ewz784tHU2G+1z7X7BwP63bF7rRue51p11dguagB3BO
+/x/Jssf9zKPQ6+Bn72rwqUd/X/AFUEsBAhcLFAAAAAgAjqhzW4rSDmkaAQAA
+fAIAAAcACQAAAAAAAAAAAACAAAAAAHN0ci5kYXRVVAUAB9cwHmlQSwUGAAAA
+AAEAAQA+AAAAUAEAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Periodicidad=General;Historia=General;"/>
+						<Property name="_tagGroups" value="General"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Historia" type="" description="" unit="" values="" default=""/>
+					<Tag name="Periodicidad" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Épica" metatype="Épica" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAPTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7
+PTI7PTI7PTI7PTI7PTI7wMDAwMDAwMDAPTI79VLV9VLV9VLV9VLV9VLV9VLV
+9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV9VLV9VLV9VLV9VLV
+9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV9VLV9VLV9VLV
+9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV9VLV9VLV
+9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV9VLV
+9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI79VLV
+9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAPTI7
+9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDA
+PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7PTI7wMDAwMDA
+wMDAPTI79VLV9VLV9VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAPTI79VLV9VLV9VLV9VLV9VLVPTI7wMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAPTI7PTI7PTI7PTI7PTI7PTI7PTI7wMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<AppliesTo>
+					<Apply type="Package">
+						<Property name="_tagGroupings" value="Nombre del Líder Técnico=Líder Técnico;Correo del Líder Técnico=Líder Técnico;Área solicitante=Áreas involucradas;Custodio de producto de datos=Áreas involucradas;Custodio técnico=Áreas involucradas;Propósito de la solución=Descripción Funcional;Alcance=Descripción Funcional;Objetivo general=Objetivo;Problema identificado=Solución;Mejora funcional propuesta=Solución;Nombre Fábrica=Fábrica;"/>
+						<Property name="_tagGroups" value="Líder Técnico,Áreas involucradas,Descripción Funcional,Objetivo,Solución,Fábrica"/>
+						<Property name="URI" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Alcance" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Área solicitante" type="" description="" unit="" values="" default=""/>
+					<Tag name="Correo del Líder Técnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Custodio de producto de datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Custodio técnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha de Presentación" type="" description="" unit="" values="" default=""/>
+					<Tag name="Mejora funcional propuesta" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Nombre del Líder Técnico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Nombre Fábrica" type="" description="" unit="" values="" default=""/>
+					<Tag name="Objetivo general" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Problema identificado" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Propósito de la solución" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Esquema" metatype="Esquema" notes="" cx="0" cy="0" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAt7e3qqqqqqqqs7OzwMDAwMDAtbW1qqqqqqqqtbW1wMDA
+wMDAs7Ozqqqqqqqqt7e3gH15v7izv7izjoqFtra2urq6iYWCv7izv7izioWC
+urq6tra2joqFv7izv7izgH15mJOO7+fg7+fgta+psbGxtLS0rKah7+fg7+fg
+rKahtLS0sbGxta+p7+fg7+fgmJOOmJOO7+fg7+fgta6psbGxtbW1rKah7+fg
+7+fgrKahtbW1sbGxta6p7+fg7+fgmJOOhIOCmJOPkIyHg4F/urq6vb29hIKB
+lZCNlZCNhIKBvb29urq6g4F/kIyHmJOPhIOCv7+/vLy8hISEp6enwMDAwMDA
+v7+/np6enp6ev7+/wMDAwMDApaWlhYWFvLy8v7+/wMDAwMDAvb29enp6nJyc
+oKCgoKCghoaGhoaGoKCgoKCgnJyce3t7vb29wMDAwMDAwMDAwMDAwMDAu7u7
+p6enpqampqami4uLi4uLpqampqamp6enu7u7wMDAwMDAwMDAwMDAwMDAwMDA
+wMDAvr6+vLy8vLy8np6enp6evLy8vLy8vr6+wMDAwMDAwMDAwMDAwMDAwMDA
+wMDAs7OzaGKMa2Cia2CiZVmfZVmfa2Cia2CiaGKMs7OzwMDAwMDAwMDAwMDA
+wMDAwMDAoaGhf2valn7/ln7/ln7/ln7/ln7/ln7/f2vaoaGhwMDAwMDAwMDA
+wMDAwMDAwMDAoKCgf2valn7/ln7/ln7/ln7/ln7/ln7/f2vaoKCgwMDAwMDA
+wMDAwMDAwMDAwMDAqqqqY1Ood2TMfWrUk37uk37ufWrUd2TMY1OoqqqqwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAsLCwqqqqrq6uurq9urq9rq6uqqqqsLCwwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAHqoc1v7JAgFdwEAALQDAAAHABEAc3RyLmRhdFVUDQAHkTAe
+aZEwHmmRMB5plVNNS8NAFJxrBP9DSC8WVFqpqIgHUQ+CKKh3ycfaBpJtTZNe
+xP/uvLdJNulBkLAvs9mZt2/fbLZYIcYGBiFKohwW3zjEAQLiTxzp+hY145Kz
+CA+chWQ11OywJpZRMmaqyJGSm3Ee4ZgrEb/FKKgyxFM+Yb9DoF9rVRV8UqoK
+joo7nWGBc82wj6a4bvU//Gba3P/NOscVZi26xMUga6eXrtiRWpgLaro4G9Xi
+3q/kNtRlRIbqmjrZR8accfiWSobnkb5l3L1Bwtg5I123zFrya6VddFW7HB2S
+LEGbx2vFKa90q75PK3yoNzm9teTeqF+pnrtmrDjzXdmN2H9zE+1a1uesuS43
+ZsgxemPkZiXkGvVL3PQqy7VyT7VhJrmlNZlWezPpeRO9YWNHXJSRqR/iZEx1
+TiRnlvsqaK2crjfCkmpkH892VT3zH/AVPep/s9ReSzV3eMItvX/BCe6J3one
+iA1d+dIeCP+U57BUOS+dj0M3x76Oz/ELUEsBAhcLFAAAAAgAeqhzW/skCAV3
+AQAAtAMAAAcACQAAAAAAAAAAAACAAAAAAHN0ci5kYXRVVAUAB5EwHmlQSwUG
+AAAAAAEAAQA+AAAArQEAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Base de datos=Integración;Motor base de datos=Integración;"/>
+						<Property name="_tagGroups" value="Integración"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Motor base de datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Base de datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Fase" metatype="Fase" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAYywVYywVYywVYywVYywVYywVYywVYywV
+YywVYywVYywVYywVYywVwMDAwMDAwMDAYywV6YNY6YNY6YNY6YNY6YNY6YNY
+6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDAYywV6YNY6YNY6YNY6YNY6YNY
+6YNY6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDAYywV6YNY6YNY6YNY6YNY
+6YNY6YNY6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDAYywV6YNY6YNY6YNY
+6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDAYywV6YNY6YNY
+6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDAYywV6YNY
+6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDAYywV
+6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDA
+YywVYywVYywVYywVYywVYywVYywVYywVYywVYywVYywVYywVYywVwMDAwMDA
+wMDAYywV6YNY6YNY6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAYywV6YNY6YNY6YNY6YNY6YNYYywVwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAYywVYywVYywVYywVYywVYywVYywVwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<AppliesTo>
+					<Apply type="Package">
+						<Property name="URI" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Arquitecto Asignado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Código de servicio a documentar" type="" description="" unit="" values="" default=""/>
+					<Tag name="Líder Claro" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Herramienta de orquestación" metatype="Herramienta de orquestación" instanceType="Herramienta de orquestación" notes="" cx="130" cy="45" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAoaWs
+THyvoKCgdoaerq6uwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAmpuc
+Z4WsPKD0OJfmPKD0ipaowMDAwMDAvr6+uLi4rKysVDs4jYuLwMDAwMDAra2t
+NZDcO53wYISve42oOo/aQYrNgo+iwMDAd3BwYkxJY09MbUpFY0lGf3h4hoKC
+v7+/VYW7RojIvb29wMDAipKfPKD0WH2pwMDAcmZlbUpFZURAVjk1aEZCbUpF
+XkZDlJecNpLfSYbEvr6+wMDAj5WhO57xn5+fnJubZExKY0M+nJubwMDAk5KS
+Z0ZBaFhWpqamRYG9OZrraoesiJOlQY/VPKD0c4moXEM/bUpFbmBfwMDAwMDA
+wMDAYEpGa0hEdmlf475pMYbNPKDzPKD0NZDci5Kdrq6ujYqKY0M+ZE9Nvb29
+wMDAuLi4XD88aEZCh2sw8cRDn452rpNZfX6FXXuiwMDAwMDAvb29X0hEa0lE
+b2VklJOSbmFgbUpFlHUz88VDrJVkoZqPyqdP8cZaw66JwMDAwMDAtbW1YEhF
+YkI+bEpFbUpFbUpFbUpFiGoyzaY3u7u7wMDAnp2a9MZEuJhDvr6+wMDAwMDA
+qqqqq6urbF5caUdChoSEg3x32bA70Kk4t7e3wMDAnpuW9cdEl5aUwMDAwMDA
+wMDAwMDAwMDAqKiokpCQvLy8wMDAr5px6r5BvZ5ZqZp/061G9cdErZduwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAvLy8x6E16LxA8MND3bM8nJWLrayr
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAoJuToqCcoZFzoY5pwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAFB+aFw6YzfoxgEAAEIIAAAHABEAc3RyLmRhdFVUDQAHwJqt
+acCarWnAmq1pzVXBTsJAEH1XTPyHBg5AIkavGA8KiZJoQORuoMXSBFrsVi/E
+r/YHfDNLaS0kRFOThnQ7s/vezLzZAQwWmGKNORysaAUIscEpTlCj5/Fj8I4Z
+1xTXQh1LRPD5GNpnZF7igp/MauPqaIyQ/BV3Y/rHotg14zs/2PY0rbpG1Atx
+S2rxiXNwzacOl8gQCdeYXhq5Rt8jMiFjRs4cr/TmtLwdM+TZSqvMWGtGkV4l
+RIaqp7HDNehlteexFjfBDe7QxQCjPWzA/C3cM5IhbkoFwhmxf1J3QtWCb7Ou
+TG8xQzeXY51jFnN9bq30vd/l7J6LPT5UZ5NWQGZE5kKzxtoR6afUNuV+xL03
+rcnojsvTL5429d6b7MktHmn1NLPcsuHuvuJAp9WHnaUeHqh3jCE66NOa0Hqm
+ndbfIX5GhpuLes5KQ3oyezJ18qQTWJw/6ZGjU2G0L/+lfqgcV+fQoZLpljfY
+Tq6v53KXcSldiXT2q9iJMauXOkMiylAaa1dtvCrq7StW7iMqRa+Xixfo3ItX
+ReUSS+Y9ZK1lKJccabzq6a2z2idqKH6jA70hh6cS9UPvTCLYX/sNT/7eEcN6
+5N/wUMbfdsha9m3Xb1BLAQIXCxQAAAAIAFB+aFw6YzfoxgEAAEIIAAAHAAkA
+AAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAfAmq1pUEsFBgAAAAABAAEAPgAA
+APwBAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="IP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Puerto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo herramienta orquestación" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Herramienta de visualización" metatype="Herramienta de visualización" notes="" cx="130" cy="60" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAnZ2dVVKIUkq2OzV6f39/UJKlV6G3YWNlY2Rgi69Pfp9I
+f39/Z1YlmH8pd2lJnp6ewMDAdXC9b2T+TUWqrq6ubMvnd+H/g4iKhomDwvVs
+r91irq6uj3co1LEvpZJiwMDAwMDAdXC9b2T+TUWqrq6ubMvnd+H/g4iKhomD
+wvVsr91irq6uj3co1LEvpZJiwMDAwMDAdXC9b2T+TUWqrq6ubMvnd+H/g4iK
+homDwvVsr91irq6uj3co1LEvpZJiwMDAwMDAcm6zaV/uSUKgrq6ubMvnd+H/
+g4iKhomDwvVsr91irq6uj3co1LEvpZJiwMDAwMDAoqKimpqanJycrq6ubMvn
+d+H/g4iKhomDwvVsr91irq6uj3co1LEvpZJiwMDAwMDAsbGxfYubq6urrq6u
+bMvnd+H/g4iKn5+em6qIlqKHtrW2j3co1LEvpZJiwMDAwMDAh4eHS7H6fomW
+trW2c4yVdZOemJmZwMDAoKCgr6+vwMDAj3co1LEvpZJiwMDAwMDAtra2jYyN
+mZmZjYyNtrW2srKywMDAoqKiQpjVUHmgwMDAdmMmsJMrkYNiwMDAwMDAwMDA
+wMDAwMDAuLi4P2uRPYrDf39/mZmZcYSab3R8trW2sLCwrq6usrKywMDAwMDA
+wMDAwMDAwMDAwMDAeoaWT3idt7e3wMDAwMDAwMDAkJCQlZSUg5SnoqKiwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAq6urQpjWTLX/PYrD
+tbW1wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAoKCgRaHjTLX/
+RJ3drq6uwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAvb29dIOU
+OXyuhI+dwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAIZ9aFzs1gM8sAEAAFAIAAAHABEAc3RyLmRhdFVUDQAHc5mt
+aXOZrWlzma1pzVTBTsJAEH3XmvgPDRwKCRgN6gHjQSVRExOJcDeFIjSBltCq
+iYav9gd8s0vZAsV62YQ03Z1t38ybeTNtggl8zDGCixmtEBG+cYwjODwFvBK8
+Y8A1w9VQwRQxxrwT2g16nuGUl7HquCqNEdF/xqcLnsui6NX4uxve+m2WtUPU
+K3FT1jImzsU17wqGREZIuS54yiI7PAdEpvQY0GeEN55GtIK1Z8R3M5Wl8Zoz
+imiVEhmpeqprXJUnk3seq3F93OAebTyiu4MNyV/DAyMlxPmsQHy61E/yTlm1
+4OvMy9S7zdDOccxznttcy5WV7bsqmz5va1yUp0crpGdMz4liXShFRE/Jzefz
+D55kGnR/vrgPuf/wvac677HWGJ/K+5YKeQXVhmpSx9BzdIcn1vqCZzTRodWn
+1aNdzBSTqaly1BwDPjvhOWI8mUKZP7lbvBo7c/h/9ky5v7haOOd6gcs1UxHj
+ktXLPCaqI/Z076m+y/ckkfQ02VFfT9gmk90elDEeVickmv4X+cTZ6YH53wmH
+XfX3cx2W7h2Fjvnnjy2pHuQY7Gq+j6lc8WLV8zoYhLb0rtdfUEsBAhcLFAAA
+AAgAhn1oXOzWAzywAQAAUAgAAAcACQAAAAAAAAAAAACAAAAAAHN0ci5kYXRV
+VAUAB3OZrWlQSwUGAAAAAAEAAQA+AAAA5gEAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="IP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Puerto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo herramienta visualización" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Item ANS" metatype="Item ANS" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Port">
+						<Property name="isBehavior" value="false"/>
+						<Property name="isConjugated" value="false"/>
+						<Property name="isService" value="true"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Descripción Item ANS" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Max hora entrega" type="" description="" unit="" values="" default=""/>
+					<Tag name="Periodicidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Valor a cumplir" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Job" metatype="Job" notes="" cx="0" cy="0" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAv7+/ube0r6qkrKegsa2ou7q4wMC/wMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMC/sa2plIZyhnFPiXVWindaiHRVh3NSm49/
+t7WywMDAwMDAwMDAwMDAwMDAv7+/pJySh3JQmo9/s6+rvLu6v76+u7q4r6qk
+lIVxiXVWraiiwMDAwMDAwMDAwMDAqKGYh3NSrKafwMC/wMDAwMDAwMDAwMDA
+wMDAvr6+opmOiHNTsq6pwMDAwMDAube0iXVVp6CXwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAv7+/nJGClIZyv7+/wMDAopmOkH9nvr69wMDAwMDAwMDAwMDA
+wMDAwMDAvLu5q6Wdvby8vby7t7SxwMDAwMDAkYFqpJuQwMDAwMDAwMDAwMDA
+v7++uLa0q6WdjHpfjXtguri2wMDAu7m4u7q5wMDAh3JQraihwMDAwMDAwMDA
+wMDAopmNn5WHiHRUopmOvLu6wMDAvby7k4RvlIZyvb28hnBOrqmiwMDAwMDA
+wMDAwMDAoZiMnZKEqqSdwMDAwMDAv7+/m5CAhW9LhW9LnJGDkH9npJySwMDA
+wMDAwMDAwMDAsq6qhnFQvLq5wMDAwMDAv7+/sKynjn1kmIx7sKymopmNkH9n
+vr69wMDAwMDAwMDAsq6qhnFQvLu5wMDAwMDAwMDAuLa0iHNTr6ulwMDAuLa0
+iHRVp6CXwMDAwMDAwMDAsq6qhnFQvLu5wMDAwMDAv7+/m4+AkYFqvr69wMDA
+wMDAqKGYh3NSq6WewMC/wMDAsq6qhnFQvLu5wMDAvr69oZiMiHRUs6+rwMDA
+wMDAwMDAv7+/pZ2Sh3JQmo5+sq+qtrOwnZKEubi1r6qkk4RwiXVWrqmjwMDA
+wMDAwMDAwMDAwMDAwMC/sq6plYdzhnFQiXVWindaiHRVh3NSm4+At7WywMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAv7+/ube0r6qlrKegsa2ou7q4wMC/wMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIACCkc1t5zbSvcwEAAKwDAAAHABEAc3RyLmRhdFVUDQAHnCke
+aZwpHmmcKR5plVNNS8NAFJxrBP9DSC8WVFqpqIgHUQ+CKKh3yZdtJNmWNOlF
+/O/Oe5tksz0IEvZldnfm7cubzRYrxNggR4iKqIDBNw5xgID4E0e6v0XDuOQs
+wgNnIVktNTusiWVUjJkqCqTkZpxHOOZOxLUYJVU58ZRPOJwQ6GqjqpJPSlXJ
+UfOkMyxwrhn20RTXnf6Ha3mX+79Z57jCrEOXuBhl7fXSFeOphbmgpo8zrxb7
+fiW3pS4jyqluqJNzZMwZx2+pZPw90reMp7dIGHtnpOuGWSuu1tpFW7XN0SPJ
+EnR5nFacckq76/q0wod6U9BbQ+6N+pXqdzeMNWeuKzuP/Tc30a5lQ86G+3Jj
+xpxcb4zcrITcXP0SN53KcK/aU22YSW5pQ6bR3kwG3kRvmO+IjTIy9UOcjKku
+iOSb5b4KWiun742wpBo5x7FtVc/8B1xFj/rfLLXXUs0dnnBL719wgnuid6I3
+4i9mSHDK+g3Z1kPr39hF30+//l9QSwECFwsUAAAACAAgpHNbec20r3MBAACs
+AwAABwAJAAAAAAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHnCkeaVBLBQYAAAAA
+AQABAD4AAACpAQAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Modo de ejecución=General;Es nuevo o modificado=General;Herramienta Job=General;Hora disponibilidad información=Periodicidad;Periodicidad=Periodicidad;Hora ejecución=Periodicidad;Código de Servicio=Ubicación;"/>
+						<Property name="_tagGroups" value="General,Periodicidad,Ubicación"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Código de Servicio" type="" description="" unit="" values="" default=""/>
+					<Tag name="Herramienta Job" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Hora disponibilidad información" type="" description="" unit="" values="" default=""/>
+					<Tag name="Hora ejecución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Modo de ejecución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Periodicidad" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Job extracción" metatype="Job extracción" notes="" cx="0" cy="0" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAv7+/ube0r6qkrKegsa2ou7q4wMC/wMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMC/sa2plIZyhnFPiXVWindaiHRVh3NSm49/
+t7WywMDAwMDAwMDAwMDAwMDAv7+/pJySh3JQmo9/s6+rvLu6v76+u7q4r6qk
+lIVxiXVWraiiwMDAwMDAwMDAwMDAqKGYh3NSrKafwMC/wMDAwMDAwMDAwMDA
+wMDAvr6+opmOiHNTsq6pwMDAwMDAube0iXVVp6CXwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAv7+/nJGClIZyv7+/wMDAopmOkH9nvr69wMDAwMDAwMDAwMDA
+wMDAwMDAvLu5q6Wdvby8vby7t7SxwMDAwMDAkYFqpJuQwMDAwMDAwMDAwMDA
+v7++uLa0q6WdjHpfjXtguri2wMDAu7m4u7q5wMDAh3JQraihwMDAwMDAwMDA
+wMDAopmNn5WHiHRUopmOvLu6wMDAvby7k4RvlIZyvb28hnBOrqmiwMDAwMDA
+wMDAwMDAoZiMnZKEqqSdwMDAwMDAv7+/m5CAhW9LhW9LnJGDkH9npJySwMDA
+wMDAwMDAwMDAsq6qhnFQvLq5wMDAwMDAv7+/sKynjn1kmIx7sKymopmNkH9n
+vr69wMDAwMDAwMDAsq6qhnFQvLu5wMDAwMDAwMDAuLa0iHNTr6ulwMDAuLa0
+iHRVp6CXwMDAwMDAwMDAsq6qhnFQvLu5wMDAwMDAv7+/m4+AkYFqvr69wMDA
+wMDAqKGYh3NSq6WewMC/wMDAsq6qhnFQvLu5wMDAvr69oZiMiHRUs6+rwMDA
+wMDAwMDAv7+/pZ2Sh3JQmo5+sq+qtrOwnZKEubi1r6qkk4RwiXVWrqmjwMDA
+wMDAwMDAwMDAwMDAwMC/sq6plYdzhnFQiXVWindaiHRVh3NSm4+At7WywMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAv7+/ube0r6qlrKegsa2ou7q4wMC/wMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAP6jo1x5zbSvcwEAAKwDAAAHABEAc3RyLmRhdFVUDQAHk7D3
+aZOw92mTsPdplVNNS8NAFJxrBP9DSC8WVFqpqIgHUQ+CKKh3yZdtJNmWNOlF
+/O/Oe5tksz0IEvZldnfm7cubzRYrxNggR4iKqIDBNw5xgID4E0e6v0XDuOQs
+wgNnIVktNTusiWVUjJkqCqTkZpxHOOZOxLUYJVU58ZRPOJwQ6GqjqpJPSlXJ
+UfOkMyxwrhn20RTXnf6Ha3mX+79Z57jCrEOXuBhl7fXSFeOphbmgpo8zrxb7
+fiW3pS4jyqluqJNzZMwZx2+pZPw90reMp7dIGHtnpOuGWSuu1tpFW7XN0SPJ
+EnR5nFacckq76/q0wod6U9BbQ+6N+pXqdzeMNWeuKzuP/Tc30a5lQ86G+3Jj
+xpxcb4zcrITcXP0SN53KcK/aU22YSW5pQ6bR3kwG3kRvmO+IjTIy9UOcjKku
+iOSb5b4KWiun742wpBo5x7FtVc/8B1xFj/rfLLXXUs0dnnBL719wgnuid6I3
+4i9mSHDK+g3Z1kPr39hF30+//l9QSwECFwsUAAAACAD+o6Ncec20r3MBAACs
+AwAABwAJAAAAAAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHk7D3aVBLBQYAAAAA
+AQABAD4AAACpAQAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Tipo de extracción=General;Periodicidad=Periodicidad;Hora ejecución=Periodicidad;"/>
+						<Property name="_tagGroups" value="General,Periodicidad"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Hora ejecución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Periodicidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo de extracción" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Motor base de datos" metatype="Motor base de datos" instanceType="Motor base de datos" notes="" cx="130" cy="60" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAxLm0zamU05x415Nf2I9S2I9S15Nf05x4zamU
+xLm0wMDAwMDAwMDAwMDAwMDAy62d2I9S1YhG04I7141P2I9S2I9S2I9S1ZJi
+1ZJi2I9Sy62dwMDAwMDAwMDAwMDA141Q04E41olI2I9S2I9S2I9S2I9S2I9S
+1ZJi1ZJixoyM2I9TwMDAwMDAwMDAwMDA2I9S1otM04E50Honz3UTznMFznMF
+z3UT0Hon04E51otL2I9SwMDAwMDAwMDAwMDA1IQ+0Hgg04I71olI141P2I9S
+2I9S141P1olI04I70Hgg1IQ+wMDAwMDAwMDAwMDA0oA32I9S1YhG04I7141P
+2I9S2I9S2I9S1I5h1I5h2I9S0oA3wMDAwMDAwMDAwMDA141Q04E41olI2I9S
+2I9S2I9S2I9S2I9S1I5h1I5hx5+M2I9TwMDAwMDAwMDAwMDA2I9S1otM04E5
+0Honz3UTznMFznMFz3UT0Hon04E51otL2I9SwMDAwMDAwMDAwMDA1IQ+0Hgg
+04I71olI141P2I9S2I9S141P1olI04I70Hgg1IQ+wMDAwMDAwMDAwMDA0oA3
+2I9S1YhG04I7141P2I9S2I9S2I9S1ZJi1ZJi2I9S0oA3wMDAwMDAwMDAwMDA
+141Q04E41olI2I9S2I9S2I9S2I9S2I9S1ZJi1ZJixoyM2I9TwMDAwMDAwMDA
+wMDA2I9S25hj4KmA5LSQ5rmW57qY5reT5LCH4ah53qBu2pRc2I9SwMDAwMDA
+wMDAwMDA4ayG7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy6sar5rmV466C3Z5rwMDA
+wMDAwMDAwMDA7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy57qZ466C
+wMDAwMDAwMDAwMDA1MS67Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy7Mqy57yb
+0LmowMDAwMDAwMDAwMDAwMDAyMK+2MW548i16cmz7Mqy7Mqy6cmz48i12MS2
+xr24wMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAMJ8aFxaTuTo2AEAAPgKAAAHABEAc3RyLmRhdFVUDQAH+Zet
+afmXrWn5l61p1VZNT8JQEJwrJv4HggcgAaNBPWA8+JGoiUYULp5MaxEbaYsU
+Ncbw353dR2mBRoxICmm67Oub3Z2dbl8I8QwLPbSRh0fPhY8vbGIDOa4cXiHe
+YNNGuBIK6CJAh3dIv8LIXezwir0yDufm8Bnv8Wmf63lZjI3j8xPRZjdinSPq
+gbgue+kQl8cR7wIeifQxoO1zFWXOce0QOWCEzZg2nrhq03PGkT73PGUZR/WY
+RbQaEOlrP1tj3BZXMfck1uBaOMY56rhEYwbrsn4JF8wUEmexA4lpUD/hPWDX
+gi+TV9zvdIV6okYvETldazjyot9ZleP3PK1xGs8iPZeRgc5SoDX79G1FST5n
+ZC3dCxkhb7uIG+IsviHRv5jSn6uz2YGZnFNcsbs7RlVxRq9Fr0nfZuaqonzt
+2WVGC9tk5POpzJhMl9w1XpWZKft9pUiXqnYYMU9WqmGPdh8H4zpp9YbsU2bN
+qPO/mt5rZmH6od+JqPGysLqfqVmXq/H8mtmr3dKJk9NOdqwFdJYTTRiEkFNJ
+6ruqgjm54grL1fynatmr3cQtO2gqx3e1f9c7i1MjxOtImYj/aul7zW/OaLxe
+unrkbbRdNT0DZROQ98naaRpxd1h/UV2z6Hnyf46x31BLAQIXCxQAAAAIAMJ8
+aFxaTuTo2AEAAPgKAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAf5
+l61pUEsFBgAAAAABAAEAPgAAAA4CAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="IP" type="" description="" unit="" values="" default=""/>
+					<Tag name="Puerto" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo motor base de datos" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Regla de Datos" metatype="Regla de Datos" notes="" cx="300" cy="150" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAx7atzqyZzqyZzqyZzqyZzqyZzqyZzqyZzqyZzqyZyrGl
+wMDAwMDAwMDAwMDAzqqW3Y1G1KCA1KCA1KCA1KCA1KCA1KCA15tz4IUR1pt0
+2pNc1Z56wMDAwMDAwMDA3ok2xLq1wMDAwMDAwMDAwMDAwMDAwMDA0KiR06GD
+wMDAwb++3Y5JxbmzwMDAwMDA4IURyrGkyrGkyrGkyrGkyrGkyrGkyrGk2Jhs
+zayZwMDAwMDA2pNdx7auwMDAwMDA1Z581pt03oo32Jdo1pt01pt01pt01pt0
+1pt0yLSqwMDAwMDA2pNdx7auwMDAwMDAwMDAwMDA2pNdx7aux8Owzsafzsaf
+zsafzsafzsafysSqwMDA2pNdx7auwMDAwMDAwMDAwMDA2pNdx7auzMWj1MmK
+1MmK1MmK1MmK1MmK0MeWwMDA2pNdx7auwMDAwMDAwMDAwMDA2pNdx7aux8Ow
+zsafzsafzsafzsafzsafysSpwMDA2pNdx7auwMDAwMDAwMDAwMDA2pNdx7au
+zMWk1MmK1MmK1MmK1MmK1MmK0MeXwMDA2pNdx7auwMDAwMDAwMDAwMDA2pNd
+x7aux8OwzsafzsafzsafzsafzsafysSpwMDA2pNdx7auwMDAwMDAwMDAwMDA
+2pNdx7auzMWk1MmK1MmK1MmK1MmK1MmK0MeXwMDA2pNdzK6dx7auxriywMDA
+wMDA2pRex7aux8OwzsafzsafysWpwMDAwMDAwMDAwMDA2pNd25FU2pNd4IUR
+wMDAwMDA2pRex7auzMWl1MmK1MmK0MiWwMDAwMDAwMDAwMDA2pNdx7auwMDA
+4IURwMDAwMDA2ZVkyLSqwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA2pNdyLWr
+wb+/4IURwMDAwMDAz6mU25FV1KCA1KCA1KCA1KCA1KCA1KCA1KCA1KCA25BT
+25FX2Jdp15tywMDAwMDAwMDAybOozqyZzqyZzqyZzqyZzqyZzqyZzqyZzqyZ
+zqyZzqyZy6+hwb++
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAIqlcVsXZia0KQIAAAQHAAAHABEAc3RyLmRhdFVUDQAHNYkb
+aTWJG2k1iRtppVXbSsNAFJxXBf+htC8K3lG84UNREUEU1Hdpk1gDbVraVBHx
+i/wEP8sfcOZst5ukVRQJuznZnXOf3YzwiBYGSFBDj1KKDK9YwiIWKD9g2fZH
+yDl3+FXHGb9qRI2p84Q+ZY0e59g0UkTExvyuY5U7da610KVWQnmFT23qYcFW
+c9Pq8omo1eUY0tM2drBrFqrSCo4m+m9cSya2/2p1CwfYnEj72CtY9fqqSlbS
+FnKHOn7eLMXi3jfEjqkXU0qonVNPfjS2OJffikVzsKPaxYxgjDZn3x1VPqPl
+HleHVkkXubMj6Xc2EutlYjb6lFLu+E793ZpjxWhGf69UGTcHTbEnZOJ2Q+8e
+cW98SWk5I/bYOBRZL1zk9UKnNvg8lTQcPqeHQQnZtj7GU4s5LYnDRUxiHFZW
+bWITY5D4FbQy7vUqWgNa0rnJicysLo0prmGcr3JktiLz+/K/2rhMhI5+zHo2
+/nfGXY7nxeJs4OOX+XhmVDOQPZ2JFj11rMbfnY7ieZyN8G5SoUP6avCriXPK
+frVmZ0/2W5Rji+iUslgxqvRknvVL1qhD/BDhdlM3han6/Blb9SW+Bn/PlFQx
+1Sw2z6cQEyJDDPhO8Ulk2eN8zH9zFmfVadmex1o3a8i2bkXFLqb2zbtYJsmx
+1ndcKJ0heQpox8Ur/ksCDy/s/9OxuBXPCSvbZE7XWGMeTWZ/jVvKYpDLco2R
++PzWmZEY5W4idwv5uyzcakVehXy+AFBLAQIXCxQAAAAIAIqlcVsXZia0KQIA
+AAQHAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAc1iRtpUEsFBgAA
+AAABAAEAPgAAAF8CAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Nombre job del control" type="" description="" unit="" values="" default=""/>
+					<Tag name="Descripción Regla de Datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Lugar o momento" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo Regla de Datos" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Regla de Negocio" metatype="Regla de Negocio" notes="" cx="300" cy="150" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAx7atzqyZzqyZzqyZzqyZzqyZzqyZzqyZzqyZzqyZyrGl
+wMDAwMDAwMDAwMDAzqqW3Y1G1KCA1KCA1KCA1KCA1KCA1KCA15tz4IUR1pt0
+2pNc1Z56wMDAwMDAwMDA3ok2xLq1APL/APL/APL/APL/APL/APL/0KiR06GD
+APL/wb++3Y5JxbmzwMDAwMDA4IURyrGkyrGkyrGkyrGkyrGkyrGkyrGk2Jhs
+zayZAPL/APL/2pNdx7auwMDAwMDA1Z581pt03oo32Jdo1pt01pt01pt01pt0
+1pt0yLSqAPL/APL/2pNdx7auwMDAwMDAwMDAwMDA2pNdAPL/APL/APL/APL/
+APL/APL/APL/APL/APL/2pNdx7auwMDAwMDAwMDAwMDA2pNdAPL/zMWj1MmK
+1MmK1MmK1MmK1MmK0MeWAPL/2pNdx7auwMDAwMDAwMDAwMDA2pNdAPL/APL/
+APL/APL/APL/APL/APL/APL/APL/2pNdx7auwMDAwMDAwMDAwMDA2pNdAPL/
+zMWk1MmK1MmK1MmK1MmK1MmK0MeXAPL/2pNdx7auwMDAwMDAwMDAwMDA2pNd
+APL/APL/APL/APL/APL/APL/APL/APL/APL/2pNdx7auwMDAwMDAwMDAwMDA
+2pNdAPL/zMWk1MmK1MmK1MmK1MmK1MmK0MeXAPL/2pNdzK6dx7auxriywMDA
+wMDA2pReAPL/APL/APL/APL/APL/APL/APL/APL/APL/2pNd25FU2pNd4IUR
+wMDAwMDA2pReAPL/zMWl1MmK1MmK0MiWAPL/APL/APL/APL/2pNdx7auAPL/
+4IURwMDAwMDA2ZVkyLSqAPL/APL/APL/APL/APL/APL/APL/APL/2pNdyLWr
+APL/4IURwMDAwMDAz6mU25FV1KCA1KCA1KCA1KCA1KCA1KCA1KCA1KCA25BT
+25FX2Jdp15tywMDAwMDAwMDAybOozqyZzqyZzqyZzqyZzqyZzqyZzqyZzqyZ
+zqyZzqyZy6+hwb++
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIANqOo1xWOg7NFAIAAJYGAAAHABEAc3RyLmRhdFVUDQAH1Yv3
+adWL92nVi/dppVXbSsNAED2vCv5DaV8seKmieENEVEQQxcu7pE2shTYtNhVE
+/CI/wQe/xUf/wnNmm26StmKVkOlkd+bM7ey2jwcE6CFCCR1qLcR4wQLmMUf9
+Hou230dC2eRXGSf8KtFqQJ8ndKnr7VCG5tFCg7Yhv8tY4k6ZawHa9IqoV/mU
+RhHmbDUxrzafBr3afB8ZaR0b2DSEolbF3tD/lWvREHtW1DXsoDbUtrGVQU39
+1ZU45y3LDfqkspbLxf1e03ZAv5BaRO+Efoqjd40y/6tcJD2OehcygwHqlOl0
+1PmYyB2uPlonXeYOR9rvMCKbZWQYXWot7qSTmh3NsaI/5r+V64yT3lPs8ZW4
+XT+7B9wZX1pEjmm7bxxq2Cxc5uXMpFb5POU8nH3CCL2cZd3mGI4QEyKJw1mb
+yDisquq0jYxB4pf3irnXKXj1iKRzk9Aytr5URnYV43yRI+MdmTyX//XGVSLr
+xo9Vj+f/xrzz+TxbnhW8/7KelBnFCoSnMxEwUtN6PO10ZM/jeIYfOGIdn9A5
+0/2juK7SAAfY5UoFtzjEKfXpliVqkspK2QSFeU2OfEW8L3qpWvW+GK+4/5co
+YpD6Ll5M4pCTekPrqO6nwHjTNWaoPmmOQ2n/ZSVGK5K3dsy44M3uWXFm/wZN
+y175HOGc1V3jEss4pnZL7Ya6r2mZSNK7jCzcFValGbu7wd0L6e3i75nspH1N
+31BLAQIXCxQAAAAIANqOo1xWOg7NFAIAAJYGAAAHAAkAAAAAAAAAAAAAgAAA
+AABzdHIuZGF0VVQFAAfVi/dpUEsFBgAAAAABAAEAPgAAAEoCAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Cuándo aplica la regla" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Ejemplo práctico regla" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Qué hace la regla" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Resultado esperado regla" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Ruta" metatype="Ruta" notes="" cx="0" cy="0" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAvr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+vr6+
+vr6+vr6+vr6+vr6+wMDApKSkWFhYV1dXV1dXV1dXV1dXV1dXV1dXV1dXV1dX
+V1dXV1dXV1dXV1dXWFhYnZ2dmJiYEhISEhISEhISEhISFRUVGBgYGBgYGBgY
+GBgYFhYWEhISEhISEhISEhISkJCQmJiYEhISEhISEhISEhISLi4uKSkpKSkp
+KSkpKSkpLi4uEhISEhISEhISEhISkJCQmJiYEhISEhISEhISEhISLCwsEhIS
+EhISEhISEhISLCwsEhISEhISEhISEhISkJCQmJiYEhISEhISEhISEhISLCws
+EhISEhISEhISEhISLCwsEhISEhISEhISEhISkJCQmJiYEhISEhISEhISEhIS
+LCwsEhISEhISEhISEhISLCwsEhISEhISEhISEhISkJCQmJiYEhISEhISEhIS
+EhISLCwsEhISExMTMzMzNTU1KysrEhISEhISEhISEhISkJCQmJiYEhISEhIS
+EhISEhISLCwsEhISFRUVQkJCMjIyExMTEhISEhISEhISEhISkJCQmJiYEhIS
+EhISEhISEhISLCwsLS0tLy8vLCwsEhISEhISEhISEhISEhISEhISkJCQmpqa
+HR0dHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHR0dkZGR
+nZ2dSEhHR0dGR0dGR0dGUFBQeHh4enp5enp5enp5enp5enp5enp5enp5fHx8
+r6+vrq6ua2tqaGhoaGhoaWlonZ2dwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAvr6+vr6+vr6+vr6+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIACioc1sM6+c2bQEAAKAEAAAHABEAc3RyLmRhdFVUDQAHMDAe
+aTAwHmkwMB5pxVPLTsMwEJxrkPiHKL1QqYemlEeFOPID/ABKG7eNlISoTXtB
+/Duz6ziOAwcQhyqyPbZ3Zu3x5og9MjQwiFERFajxgWtcISLe4kb3j2jZ7zhL
+8MJZzKgTOWe8E0ur2OfKKLBhbM55ghl3Eq5lKMkyxFN+cZ8h0tVWWSW/DVkl
+24GZFljiThXGaIqnjv/JNdNp/1U1xQrzDj3iYaDq+OJKHbAlckmO6+fBWez4
+ytgTeTmRIbslT/Ks2FIiwW681eY1Lu34ovc5RP9z3GmldNk5fh847r2zjmW8
+7Y4KRvmzzivromfJnXNmPmHN3tWxOHYkyqhkeALxxPu++BW/5tkrrh7UQXti
+qxBr1YhG1Kl4ZhzktbveoYZr8ne1vFetWeRtxg4M1YanGKvt8aZvXNCnmrHP
++u7i2JYZkkEtn4NIG9dSuQmi1vpiea/UMqvU2zDGaL3J66y7TAWkFjyr5l41
+Yn2/96SPm/zgge1d+wJQSwECFwsUAAAACAAoqHNbDOvnNm0BAACgBAAABwAJ
+AAAAAAAAAAAAAIAAAAAAc3RyLmRhdFVUBQAHMDAeaVBLBQYAAAAAAQABAD4A
+AACjAQAAAAA=
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Servidor=Integración;Unidad=Integración;"/>
+						<Property name="_tagGroups" value="Integración"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servidor" type="" description="" unit="" values="" default=""/>
+					<Tag name="Unidad" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Tabla" metatype="Tabla" notes="" cx="260" cy="48" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="EAUML::table" baseStereotypes="EAUML::table">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAHqoc1ukj8g8wQAAALYBAAAHABEAc3RyLmRhdFVUDQAHsTAe
+abEwHmmxMB5plZHNDoIwEITnionvQDhB4kEMRo1nH4RIVRJAI6gH47v7tfyI
+3kyz29ntzGza1jop1UVGvkpQrkpPTTWRBz4odOe1GvKRKtCOyod1Q3PXGWyj
+JGdOkWsPN6MONOMkoJeqQGXAEcsfJniu2zhVwdqjKogrkxZKtHQOvyjSttO/
+6JnO+1/XWBvNO7TWauTqwTSo7J0rbl1QhY5rIyZ/9rGqnWrfsvqaaf0TFH0e
+q17dnsFM9UCZ4pHzsga//m/CQdHy31BLAQIXCxQAAAAIAHqoc1ukj8g8wQAA
+ALYBAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAexMB5pUEsFBgAA
+AAABAAEAPgAAAPcAAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Base de datos=Integración;Esquema=Integración;Volumetría origen (GB)=Volumetría;Volumetría destino (GB)=Volumetría;Volumetría origen (registros)=Volumetría;Volumetría destino (registros)=Volumetría;Carga inicial (registros)=Volumetría;Carga incremental (registros)=Volumetría;Carga incremental (unidad tiempo)=Volumetría;Carga incremental (tiempo)=Volumetría;Persistencia (GB)=Persistencia;Persistencia (unidad tiempo)=Persistencia;Persistencia (tiempo)=Persistencia;Periodicidad=General;Campo de distribución=General;Granularidad=General;Observaciones=General;Tipo entidad=General;Criterio Histórico=General;"/>
+						<Property name="_tagGroups" value="Integración,Volumetría,Persistencia,General"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Base de datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Campo de distribución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (unidad tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga inicial (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Criterio Histórico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Esquema" type="" description="" unit="" values="" default=""/>
+					<Tag name="Granularidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Observaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Periodicidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (unidad tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo entidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría destino (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría destino (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría origen (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría origen (registros)" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Transformación" metatype="Transformación" notes="" cx="0" cy="0" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAGyfdlyBWCRy1wEAAHgHAAAHABEAc3RyLmRhdFVUDQAHCkrA
+aQpKwGkKSsBp5ZVNS8NAEIbnLPgfFr1UUPwAvYgHsQUPftRavNsmamsaSxor
+Kv5kT/4Bn5lNMJuqxaPKMsns5t2Zd97ZbSdyI5cyllicjPAGksqiLMizPV0x
+1hlOzuSe7zmokdzJhJUE3+HdsdKTzGaPmMbsEzPEJfJK9Nj8MbFSYukswqrZ
+UtulMSK8B1b2sCXQGbtivN0Af85aLkfGPWaWwyHBa4Bsyj4rh3grtV2z9bVk
+Ss6EHMp+IG/Ec3AYkDdmRSv39U2YX4PzFUfMEt5dZteMmBUnF0WsOMg0kCt4
+HfJtUuCVZctUSg09pWZnpupp9iusX6ixJKsSarHCqGYIO1cOr1GbZyoHxEmw
+jNxbss3QmBvFU3UqFemAGmLViC9zVOyaKk9SPyVh9zPrlqo8Np2qcY7ZNwXZ
+5d0wXp5VFVN222M2QYQ4z1LNnyR/wrWDmXUot2+hVr+jNz/pRRN2PbgMZ7pR
+3r/y/Doq0TvTN7Uc1mNvDA/FVCPr/VIVlfElzxuY1nmFHdyUHeO/xruODPv4
+VZ31bvt4s9FaoKJveNXryIh3S9zZHZ+fnxE8IoYqlbN3bIi/e4raxT3NrYZl
+cnSppIOdMvv4TZ2vVg82uWk2+meanfAPdEwtoV7vUEsBAhcLFAAAAAgAbJ92
+XIFYJHLXAQAAeAcAAAcACQAAAAAAAAAAAACAAAAAAHN0ci5kYXRVVAUABwpK
+wGlQSwUGAAAAAAEAAQA+AAAADQIAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Dependency">
+						<Property name="direction" value="Source -&gt; Destination"/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default="false"/>
+					<Tag name="Filtros" type="" description="" unit="" values="" default="&lt;memo&gt;"/>
+					<Tag name="Observaciones" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Transformación sin fuente" metatype="Transformación sin fuente" notes="" cx="30" cy="30" bgcolor="16777120" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+			</Stereotype>
+			<Stereotype name="Unidad" metatype="Unidad" notes="" cx="0" cy="0" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAv7+/vLy8vLy7vLy7vLu7vLu7u7u7u7u7u7u7u7u7u7u7
+u7u7u7u7u7u7u7u7v7+/lZOQmZeUmZeUmJeTl5WSlpSRlZOQlJKPk5GOkpCN
+kY+MkI6Mj46Ljo2LjYuIi4qHlpWR2dnZ2NjY2NjY19fX19fX1tbW1tbW1dXV
+1dXV1NTU09PT0dHRzs7N0NDQh4aCoZ+c6enp6enp6enp6Ojo6Ojo6Ojo5+fn
+5+fn5+fn5ubm5ubmzMvLdHFszc3NiIeEo6Gd6urq6urq6urq6urq6enp6enp
+6enp6Ojo6Ojo6Ojo6Ojo4+PizMvL0dHRiYeEkI6KycjHysnIycnHycjHyMfG
+yMfGx8fGx8bFxsXExsXExcXExcTDw8PCsrGwfHl2n56ctLOw0dDP0dDP0NDO
+0M/O0M/Oz8/Ozs7Nzs3Mzs3Mzs3Mzc3Mzc3MrKupmZiWu7q6paOg9PT09PT0
+9PT09PT09PT09PT08/Pz8/Pz8/Pz8/Pz8/Pz8/Pzm5qYurq6wMDAmpmW4eHg
+9PT09PT09PT09PT09PT09PT08/Pz8/Pz8/Pz8/Pz397ek5GPwMDAwMDAtra1
+sbCt9PT09PT09PT09PT09PT09PT08/Pz8/Pz8/Pz8/PzqqmntbW0wMDAwMDA
+wMDAlpWR6eno9PT09PT09PT09PT09PT09PT08/Pz8/Pz5+fnj42KwMDAwMDA
+wMDAwMDAsLCvvbu59PT09PT09PT09PT09PT09PT08/Pz8/PzuLa1rq6twMDA
+wMDAwMDAwMDAv7+/m5qXp6WiqaimqaelqKekp6ekp6ajp6WioaCdlpSSv7+/
+wMDAwMDAwMDAwMDAwMDAv7+/vLy8vLy7vLy7vLy7vLy7vLu7vLu7vLy8v7+/
+wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAHKrc1ubHDqCdwEAAKgDAAAHABEAc3RyLmRhdFVUDQAHTTYe
+aU02HmlNNh5plVNNS8NAEH3XCP6HkF4sqLRSUREPoh4EUbDeJemmbSDZhnbb
+i/jffTObr+1Nwk4mu+/NzM6b7LBGiho5YlT0Clj84BQniOgvcabnOzjaFb8S
+vPArJmpPzgEb+rIqWqOMAgtiDb8TnPMk4V6Kkqyc/phP3GWIdNcpq+SzIKvk
+2jLTFWa41gjH3hj3Df+Xe3kT+79Rp7jDpPFucTOI2vKlKzZgC3JGTmsnQS3+
+/UnsnjxDLyfbkSd5ZE1ph2+pZHgf6Zth9j0y2lYZ6bpl1Iq7W+2ir9rHaD2J
+EjVxeq4o1TP9ad+nNb5Vm4LaWmIfVK+SyCXrTgYdOQRIj3OMXAeoTHtlukiO
+WWVOhphc50TmKWsyFaphz7I8q45YNSPJbDoirXZk1OFGOlehDt7KMqqC6JeS
+XdCTm8qUirdRTNsRQUk1kqdH+6reOfl9Ra/6t6y0w1LNE97wSMU/cIFnel/0
+5vRlEgrWIMpe8haWHK+f126oYKhleIs/UEsBAhcLFAAAAAgAcqtzW5scOoJ3
+AQAAqAMAAAcACQAAAAAAAAAAAACAAAAAAHN0ci5kYXRVVAUAB002HmlQSwUG
+AAAAAAEAAQA+AAAArQEAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Servidor=Integración;"/>
+						<Property name="_tagGroups" value="Integración"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Servidor" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Variable SISNOT" metatype="Variable SISNOT" notes="" cx="230" cy="115" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<Icon type="bitmap" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">Qk02AwAAAAAAADYAAAAoAAAAEAAAABAAAAABABgAAAAAAAADAADEDgAAxA4A
+AAAAAAAAAAAAwMDAwMDAwMDAwMDAv7ivv6SBwJdUvpNFvpNFwJdUv6SBv7iv
+wMDAwMDAwMDAwMDAwMDAwMDAwL69v6SBv5lfv7Ghv768wMDAwMDAv728v7Gh
+wJpgv6SBwL69wMDAwMDAwMDAwL69wZ1nwKqQwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwKqQwZ1nwL69wMDAwMDAv6SBwKqQwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwKqQv6SBwMDAv7ivwJpgwMDAwMDAwMDAwMDAwMDAwMDA
+wMDAwMDAwMDAwMDAwMDAwMDAwJlfv7ivv6SBv7Ghv7euwLCewMDAv6SCwLu2
+wMDAwMDAwMDAwLu1v6SAv7GiwMDAv7Ghv6SBwJdUv728wLy4wJhXv7q2wZEz
+v727v7+/v7+/v7+/v6B0v6iMwJVMwL++v728wJdUvpNGwMDAwMDAwK2XwJE4
+v6qRv7+/wK6ZwK6ZwLmywJpewMDAvpxqwLeuwMDAvpNFvpNGwMDAwMDAwKaG
+v6F4wZ9vv7+/wK6awK6awLmywJpiwL++vptlv7u2wMDAvpNFwJdUv728v7+/
+wY8hv726wJE5wMC/v7+/v7+/v7+/wK+cwJ1qv55xwMDAv728wJdUv6SBv7Gh
+wMDAwLiwwMDAv7mywMDAwMDAwMDAwMDAwMDAv7u3wMDAwMDAv7Ghv6SBv7iv
+v5pgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAv5lfv7iv
+wMDAv6SBwKqQwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwKqQv6SB
+wMDAwMDAwL69wZ1nwKqQwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwKqQwZ1n
+wL69wMDAwMDAwMDAwL69v6SBv5pgv7Ghv728wMDAwMDAv728v7GhwJpgv6SB
+wL69wMDAwMDAwMDAwMDAwMDAwMDAv7ivv6SBwJdUvpNGvpNGwJdUv6SBv7iv
+wMDAwMDAwMDAwMDA
+</Icon>
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAASjcVvLlHLvKAIAACYHAAAHABEAc3RyLmRhdFVUDQAHYoQb
+aWKEG2lihBtptVVdS+NQED2vLvgfQvui4GdR1nXZB9lVEURBxdelTWINNGnR
+tLIs/qL9Cf45z5nb9OamVSqyhDud5M6cmTkz9/YR9+hihBQRcmoZCvzFKr5g
+hfod1mz/ESVln28tHPMtotWYPhMMqWvllIl5ZIhpm/C9hQ3utPitiwG9Uurr
+fKJZhBX7WprXgE9MrwHXAyN1sId9Q2hq6/g+9X/mt3SK/VHUXXzDzlQ7wNca
+auUvVorAW5Z79KnkTpCL+72i7Zh+CbWU3iX9FEdrlzL8VS6SHkfcJcxgjB5l
+1R0xXxA559cHY9Jl7nCkLYeRWi9TwxhSy7hTderjaHfGi+amXIDSCfh5GyWx
+rGIiKZuYcsham2j7AZqTHkcT6dlxu34e7vHbZjDjDBe0/QHNZWz9dWy0at3f
+5jMJPJy9ahwFlj2bjWSGWBJJ56Juk9q50Pnp0Ta1qdTMeq+Ce3nDa2RsKLsB
+pVhqz+za0Dlqzt08I4t7/X+4EROlMZQH9q5y2cbvsjRf7z/WGeb/x+pq42XJ
++sPp/FzdykFnucvdvvXxrVNdv0fmqzoJcjpkzDZucIRT6uFehFtq8q8mJ8I1
+zrgucEmfZadg8elqsuEzfaImX3kns8kT/8JZFNVJLcXSfSkEzZsiRdZ7aa4H
+VUxZ6SQoprd2Xbjgv4xn/8w46Vs1yucnzsnYFVnYxC9qN9SuqU8afG0y34zL
+Zb/FitQ7d6+4O6W67fy9V++gr+sVUEsBAhcLFAAAAAgABKNxW8uUcu8oAgAA
+JgcAAAcACQAAAAAAAAAAAACAAAAAAHN0ci5kYXRVVAUAB2KEG2lQSwUGAAAA
+AAEAAQA+AAAAXgIAAAAA
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Formato Variable SISNOT" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Versión Mapa Fuente-Destino" metatype="Versión Mapa Fuente-Destino" notes="" cx="260" cy="48" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Elaboró" type="" description="" unit="" values="" default=""/>
+					<Tag name="Épica" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fase" type="" description="" unit="" values="" default=""/>
+					<Tag name="Fecha" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Vista" metatype="Vista" notes="" cx="260" cy="48" bgcolor="16119285" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0" generalizes="EAUML::view" baseStereotypes="EAUML::view">
+				<Image type="EAShapeScript 1.0" xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">UEsDBBQAAAAIAKpodlykj8g8wQAAALYBAAAHABEAc3RyLmRhdFVUDQAHAem/
+aQHpv2kB6b9plZHNDoIwEITnionvQDhB4kEMRo1nH4RIVRJAI6gH47v7tfyI
+3kyz29ntzGza1jop1UVGvkpQrkpPTTWRBz4odOe1GvKRKtCOyod1Q3PXGWyj
+JGdOkWsPN6MONOMkoJeqQGXAEcsfJniu2zhVwdqjKogrkxZKtHQOvyjSttO/
+6JnO+1/XWBvNO7TWauTqwTSo7J0rbl1QhY5rIyZ/9rGqnWrfsvqaaf0TFH0e
+q17dnsFM9UCZ4pHzsga//m/CQdHy31BLAQIXCxQAAAAIAKpodlykj8g8wQAA
+ALYBAAAHAAkAAAAAAAAAAAAAgAAAAABzdHIuZGF0VVQFAAcB6b9pUEsFBgAA
+AAABAAEAPgAAAPcAAAAAAA==
+</Image>
+				<AppliesTo>
+					<Apply type="Class">
+						<Property name="_tagGroupings" value="Base de datos=Integración;Esquema=Integración;Volumetría origen (GB)=Volumetría;Volumetría destino (GB)=Volumetría;Volumetría origen (registros)=Volumetría;Volumetría destino (registros)=Volumetría;Carga inicial (registros)=Volumetría;Carga incremental (registros)=Volumetría;Carga incremental (unidad tiempo)=Volumetría;Carga incremental (tiempo)=Volumetría;Persistencia (GB)=Persistencia;Persistencia (unidad tiempo)=Persistencia;Persistencia (tiempo)=Persistencia;Periodicidad=General;Campo de distribución=General;Granularidad=General;Observaciones=General;Tipo entidad=General;Criterio Histórico=General;"/>
+						<Property name="_tagGroups" value="Integración,Volumetría,Persistencia,General"/>
+						<Property name="isActive" value=""/>
+					</Apply>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Base de datos" type="" description="" unit="" values="" default=""/>
+					<Tag name="Campo de distribución" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga incremental (unidad tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Carga inicial (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Criterio Histórico" type="" description="" unit="" values="" default=""/>
+					<Tag name="Es nuevo o modificado" type="" description="" unit="" values="" default="true"/>
+					<Tag name="Esquema" type="" description="" unit="" values="" default=""/>
+					<Tag name="Granularidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Observaciones" type="" description="" unit="" values="" default=""/>
+					<Tag name="Periodicidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Persistencia (unidad tiempo)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Tipo entidad" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría destino (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría destino (registros)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría origen (GB)" type="" description="" unit="" values="" default=""/>
+					<Tag name="Volumetría origen (registros)" type="" description="" unit="" values="" default=""/>
+				</TaggedValues>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+		<QuickLink data="Class,Claro Datos::Tabla,Class,Claro Datos::Tabla,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación a tabla,,TRUE,,,TRUE,,0,,,,,&#xA;Class,Claro Datos::Tabla,Class,Claro Datos::Vista,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación a vista,,TRUE,,,TRUE,,0,,,,,&#xA;Class,Claro Datos::Tabla,Class,Claro Datos::Archivo,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación archivo,,TRUE,,,TRUE,,0,,,,,&#xA;Class,Claro Datos::Vista,Class,Claro Datos::Tabla,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación a tabla,,TRUE,,,TRUE,,0,,,,,&#xA;Class,Claro Datos::Vista,Class,Claro Datos::Vista,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación a vista,,TRUE,,,TRUE,,0,,,,,&#xA;Class,Claro Datos::Vista,Class,Claro Datos::Archivo,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación archivo,,TRUE,,,TRUE,,0,,,,,&#xA;Class,Claro Datos::Archivo,Class,Claro Datos::Tabla,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación a tabla,,TRUE,,,TRUE,,0,,,,,&#xA;Class,Claro Datos::Archivo,Class,Claro Datos::Vista,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación a vista,,TRUE,,,TRUE,,0,,,,,&#xA;Class,Claro Datos::Archivo,Class,Claro Datos::Archivo,!Sequence;,,,Dependency,Claro Datos::Transformación,directed,Transformación archivo,,TRUE,,,TRUE,,0,,,,,&#xA;"/>
+	</Content>
+</UMLProfile>

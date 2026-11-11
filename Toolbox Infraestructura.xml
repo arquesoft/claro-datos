@@ -1,0 +1,62 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<UMLProfile profiletype="uml2">
+	<Documentation id="377D4AD884" name="MDG Claro_Infraestructura" version="" alias="Infraestructura" notes="Alias=Infraestructura;"/>
+	<Content>
+		<Stereotypes>
+			<Stereotype name="Capa de Infraestructura Claro" notes="" cx="357" cy="218" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="ArchiMate3::ArchiMate_Device(UML::Class)" type="" description="" unit="" values="" default="Dispositivo"/>
+					<Tag name="ArchiMate3::ArchiMate_Location(UML::Class)" type="" description="" unit="" values="" default="Ubicación"/>
+					<Tag name="ArchiMate3::ArchiMate_Node(UML::Class)" type="" description="" unit="" values="" default="Nodo"/>
+					<Tag name="ArchiMate3::ArchiMate_SystemSoftware(UML::Class)" type="" description="" unit="" values="" default="Sistema de Software"/>
+					<Tag name="ArchiMate3::ArchiMate_TechnologyCollaboration(UML::Class)" type="" description="" unit="" values="" default="Colaboración de Tecnología"/>
+					<Tag name="ArchiMate3::ArchiMate_TechnologyInterface(UML::Interface)" type="" description="" unit="" values="" default="Interfaz de Tecnología"/>
+					<Tag name="ArchiMate3::ArchiMate_TechnologyService(UML::Activity)" type="" description="" unit="" values="" default="Servicio de Tecnología"/>
+					<Tag name="Claro Aplicaciones::Componente(UML::Component)" type="" description="" unit="" values="" default="Aplicación nueva"/>
+					<Tag name="Claro Infraestructura::Base de Datos(UML::Class)" type="" description="" unit="" values="" default="Base de Datos"/>
+					<Tag name="Claro Infraestructura::CI(UML::Node)" type="" description="" unit="" values="" default="CI nuevo"/>
+					<Tag name="Claro Infraestructura::Contenedor(UML::Class)" type="" description="" unit="" values="" default="Contenedor"/>
+					<Tag name="Claro Infraestructura::Elemento de Red(UML::Class)" type="" description="" unit="" values="" default="Elemento de Red"/>
+					<Tag name="Claro Infraestructura::SFTP(UML::Class)" type="" description="" unit="" values="" default="Servidor FTP"/>
+					<Tag name="Claro Servicios::Servicio(UML::Component)" type="" description="" unit="" values="" default="Servicio nuevo"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Conectores Claro" notes="" cx="317" cy="179" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="Claro Conectores::Afecta Capacidad(UML::Delegate)" type="" description="" unit="" values="" default="Afecta Capacidad de Servicio"/>
+					<Tag name="Claro Conectores::Asignado a(UML::Association)" type="" description="" unit="" values="" default="Asignado a"/>
+					<Tag name="Claro Conectores::Despliega(UML::Realization)" type="" description="" unit="" values="" default="Despliega"/>
+					<Tag name="Claro Conectores::Dispara(UML::ControlFlow)" type="" description="" unit="" values="" default="Dispara"/>
+					<Tag name="UML::Aggregation" type="" description="" unit="" values="" default="Agregación"/>
+					<Tag name="UML::Assembly" type="" description="" unit="" values="" default="Provee-Consume"/>
+					<Tag name="UML::Association" type="" description="" unit="" values="" default="Asociado a"/>
+					<Tag name="UML::InformationFlow" type="" description="" unit="" values="" default="Flujo de Información"/>
+					<Tag name="UML::Realization" type="" description="" unit="" values="" default="Realización"/>
+					<Tag name="UML::TraceLink" type="" description="" unit="" values="" default="Trazado a"/>
+					<Tag name="UML::Usage" type="" description="" unit="" values="" default="Usa"/>
+				</TaggedValues>
+			</Stereotype>
+			<Stereotype name="Varios Claro" notes="" cx="179" cy="101" bgcolor="-1" fontcolor="-1" bordercolor="-1" borderwidth="-1" hideicon="0">
+				<AppliesTo>
+					<Apply type="ToolboxPage"/>
+				</AppliesTo>
+				<TaggedValues>
+					<Tag name="UML::Boundary" type="" description="" unit="" values="" default="Boundary"/>
+					<Tag name="UML::DiagramLegend" type="" description="" unit="" values="" default="Convenciones"/>
+					<Tag name="UML::Hyperlink" type="" description="" unit="" values="" default="Hyperlink"/>
+					<Tag name="UML::Note" type="" description="" unit="" values="" default="Notas"/>
+					<Tag name="UML::Text" type="" description="" unit="" values="" default="Text"/>
+				</TaggedValues>
+			</Stereotype>
+		</Stereotypes>
+		<TaggedValueTypes/>
+		<ViewDefinitions/>
+		<Metamodel/>
+	</Content>
+</UMLProfile>
