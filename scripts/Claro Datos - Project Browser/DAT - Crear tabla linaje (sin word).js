@@ -21,6 +21,10 @@ function escapeRtf(text) {
             res += "\\{";
         } else if (ch === "}") {
             res += "\\}";
+        } else if (code === 13) {
+            continue;
+        } else if (code === 10) {
+            res += "\\line ";
         } else if (code > 127) {
             // Soporte para tildes y caracteres especiales vía codificación decimal RTF
             var signedCode = code > 32767 ? code - 65536 : code;
@@ -36,7 +40,7 @@ function main()
 {
     Repository.EnsureOutputVisible("Script");
     Session.Output("======================================================");
-    Session.Output("Iniciando Generador de Matriz Origen-Destino (RTF Nativo)...");
+    Session.Output("Iniciando Generador de Matriz Origen-Destino v7 (RTF nativo, SIN Word/Office)...");
     Session.Output("Filtros: Solo estereotipo 'Tabla' y relaciones visibles.");
     Session.Output("======================================================");
 
@@ -137,7 +141,7 @@ function main()
     Session.Output("--> OK: Mapeo completado. Se generarán " + totalDataRows + " filas de datos.");
 
     // 5. Construcción directa del RTF en memoria (Sin Word)
-    Session.Output("Paso 5: Ensamblando sintaxis RTF nativa en memoria...");
+    Session.Output("Paso 5: Ensamblando RTF en memoria (no se usa Word)...");
     
     // Ancho total: 530 pt * 20 twips/pt = 10600 twips
     // Distribución por celda acumulada (\cellx):
@@ -156,18 +160,18 @@ function main()
     rtf += "\\viewkind4\\uc1\\pard\\f0\\fs20\r\n";
 
     // --- Fila 1: Encabezados ---
-    rtf += "\\trowd\\trgaph108\\trleft0";
+    rtf += "\\trowd\\trgaph108\\trleft0\\trhdr";
     rtf += "\\clvertalc\\clcbpat1" + bordersCmd + "\\cellx2400";
     rtf += "\\clvertalc\\clcbpat1" + bordersCmd + "\\cellx4800";
     rtf += "\\clvertalc\\clcbpat1" + bordersCmd + "\\cellx6600";
     rtf += "\\clvertalc\\clcbpat1" + bordersCmd + "\\cellx8600";
     rtf += "\\clvertalc\\clcbpat1" + bordersCmd + "\\cellx10600\r\n";
 
-    rtf += "\\pard\\intbl\\qc\\b\\f0\\fs20 " + escapeRtf("Tabla destino") + "\\cell\r\n";
-    rtf += "\\pard\\intbl\\qc\\b\\f0\\fs20 " + escapeRtf("Tablas origen") + "\\cell\r\n";
-    rtf += "\\pard\\intbl\\qc\\b\\f0\\fs20 " + escapeRtf("Tipo de relación") + "\\cell\r\n";
-    rtf += "\\pard\\intbl\\qc\\b\\f0\\fs20 " + escapeRtf("Campos llave") + "\\cell\r\n";
-    rtf += "\\pard\\intbl\\qc\\b\\f0\\fs20 " + escapeRtf("Filtros (si Aplica)") + "\\cell\r\n";
+    rtf += "\\pard\\intbl\\qc\\plain\\f0\\fs20\\b " + escapeRtf("Tabla destino") + "\\cell\r\n";
+    rtf += "\\pard\\intbl\\qc\\plain\\f0\\fs20\\b " + escapeRtf("Tablas origen") + "\\cell\r\n";
+    rtf += "\\pard\\intbl\\qc\\plain\\f0\\fs20\\b " + escapeRtf("Tipo de relación") + "\\cell\r\n";
+    rtf += "\\pard\\intbl\\qc\\plain\\f0\\fs20\\b " + escapeRtf("Campos llave") + "\\cell\r\n";
+    rtf += "\\pard\\intbl\\qc\\plain\\f0\\fs20\\b " + escapeRtf("Filtros (si Aplica)") + "\\cell\r\n";
     rtf += "\\row\r\n";
 
     // --- Filas de datos y combinación vertical ---
@@ -197,18 +201,18 @@ function main()
 
             // Contenido Columna 1
             if (isGrouped && k > 0) {
-                rtf += "\\pard\\intbl\\cell\r\n";
+                rtf += "\\pard\\intbl\\plain\\f0\\fs20\\cell\r\n";
             } else {
-                rtf += "\\pard\\intbl\\ql\\f0\\fs20 " + escapeRtf(dest) + "\\cell\r\n";
+                rtf += "\\pard\\intbl\\ql\\plain\\f0\\fs20 " + escapeRtf(dest) + "\\cell\r\n";
             }
 
             // Contenido Columna 2
-            rtf += "\\pard\\intbl\\ql\\f0\\fs20 " + escapeRtf(origins[k]) + "\\cell\r\n";
+            rtf += "\\pard\\intbl\\ql\\plain\\f0\\fs20 " + escapeRtf(origins[k]) + "\\cell\r\n";
 
             // Columnas 3, 4 y 5 vacías
-            rtf += "\\pard\\intbl\\cell\r\n";
-            rtf += "\\pard\\intbl\\cell\r\n";
-            rtf += "\\pard\\intbl\\cell\r\n";
+            rtf += "\\pard\\intbl\\plain\\f0\\fs20\\cell\r\n";
+            rtf += "\\pard\\intbl\\plain\\f0\\fs20\\cell\r\n";
+            rtf += "\\pard\\intbl\\plain\\f0\\fs20\\cell\r\n";
 
             rtf += "\\row\r\n";
         }
@@ -219,14 +223,21 @@ function main()
 
     // 6. Escribir archivo temporal con FileSystemObject nativo
     Session.Output("Paso 6: Guardando archivo RTF en disco temporal...");
-    var fso = new ActiveXObject("Scripting.FileSystemObject");
-    var tempFolder = fso.GetSpecialFolder(2); // 2 = Directorio temporal del sistema
-    var tempFile = tempFolder + "\\ea_temp_linked_doc_" + new Date().getTime() + ".rtf";
+    var fso, tempFile;
+    try {
+        fso = new ActiveXObject("Scripting.FileSystemObject");
+        var tempFolder = fso.GetSpecialFolder(2); // 2 = Directorio temporal del sistema
+        tempFile = tempFolder + "\\ea_temp_linked_doc_" + new Date().getTime() + ".rtf";
 
-    // Escritura en modo ASCII/ANSI (false = no Unicode BOM, estándar estricto RTF)
-    var textFile = fso.CreateTextFile(tempFile, true, false);
-    textFile.Write(rtf);
-    textFile.Close();
+        // Todo el contenido es ASCII puro (los acentos van como \\uN?), asi que ANSI es seguro
+        var textFile = fso.CreateTextFile(tempFile, true, false);
+        textFile.Write(rtf);
+        textFile.Close();
+    } catch (e) {
+        Session.Output("--> ERROR: No se pudo escribir el archivo temporal: " + e.message);
+        Session.Prompt("No se pudo escribir el archivo temporal RTF en la carpeta TEMP.\n\n" + e.message, promptOK);
+        return;
+    }
     Session.Output("--> OK: Archivo generado en: " + tempFile);
 
     // 7. Cargar en Enterprise Architect

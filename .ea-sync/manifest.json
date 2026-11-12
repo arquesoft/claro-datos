@@ -77,7 +77,7 @@
  },
  "hash_mode": "utf16le",
  "last_pull": "2026-11-11T21:51:52",
- "last_push": null,
+ "last_push": "2026-11-12T02:02:31",
  "scripts": {
   "{0233F2FB-FAD5-4736-ABEA-8F92769458A0}": {
    "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
@@ -549,12 +549,12 @@
   },
   "{9DCA01B5-D836-48c1-AEE9-B7B423F4AAF9}": {
    "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
-   "hash": "029B8EACD7683C0DA31F8C0A568E4AF877AEA0292792A4AD099FFAF58840C8CB",
+   "hash": "CA35214A5C13DA319DB6F8680C539563698A677A08C0ED885D853D14F939FA37",
    "lang": "JScript",
    "name": "DAT - Crear tabla linaje (sin word)",
    "notes": "<Script Name=\"DAT - Crear tabla linaje (sin word)\" Type=\"Internal\" Language=\"JScript\"/>",
    "path": "Claro Datos - Project Browser/DAT - Crear tabla linaje (sin word).js",
-   "sha": "F1A268F2BFB73C53D32D55C1CD460BB29347313027E86691FC560D78AFCA0988"
+   "sha": "1CFB3E302DA2E9188B8C8F9FB9783375DA9DE21C64084D1A43AE6273D2069981"
   },
   "{9E47F0D9-B100-40eb-959E-44241C91F8EA}": {
    "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
