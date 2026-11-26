@@ -397,3 +397,84 @@ var MIN_ELEMENTOS_EJECUTABLES = 1;
 var MIN_ELEMENTOS_DEPENDENCIAS = 1;
 
 var MIN_ELEMENTOS_FUENTES = 1;
+// ========================================================================================
+// 11. PARÁMETROS DE VALIDACIÓN COMPLEMENTARIOS (Lista unificada de validaciones)
+// ========================================================================================
+var CHAR_WARNING = "⚠";
+
+var GENERACION_DE_DOCUMENTOS                  = "Generación de Documentos";
+var GRUPO_MD_ARQUITECTURA_Y_DISENO            = "Arquitectura y Diseño";
+var GRUPO_MD_MANUAL_TECNICO                   = "Manual Técnico y de Usuario";
+var GRUPO_MD_PRESENTACION_COMITE              = "Presentación Comité";
+
+// Cantidad esperada de model documents por grupo (ES-001)
+var CANT_MD_ARQUITECTURA_Y_DISENO             = 20;
+var CANT_MD_MANUAL_TECNICO                    = 21;
+var CANT_MD_PRESENTACION_COMITE               = 13;
+
+// Estándares (reuniones)
+var MIN_CARACTERES_DESCRIPCION                = 50;   // RN-012
+var REGEX_NOMBRE_CODIGO_SERVICIO              = /^\d{4}_[^_\s]+_.+$/;   // EX-005 / RN-005: XXXX_DOMINIO_TEMA
+var REGEX_NOMBRE_JOB                          = /^J[HP]_.+$/;           // RN-004: JH_ (hijo) / JP_ (padre)
+var REGEX_NOMBRE_ANS                          = /^ANS-\d+$/;            // FN-061
+var REGEX_NOMBRE_VERSION_MFD                  = /^\d+(\.\d+)*$/;        // FN-012
+var REGEX_CORREO                              = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // FN-051
+var REGEX_NOMBRE_OBJETO_BD                    = /^[^\s\.]+$/;           // RN-011: sin puntos ni espacios
+var MAX_LONGITUD_NOMBRE_HOJA_EXCEL            = 31;                     // FN-024
+
+// Catálogo de estados válidos del Código de Servicio (FN-053)
+var ESTADOS_VALIDOS_CS = [
+    ESTADO_CREADO, ESTADO_ASIGNACION_LIDER_TECNICO_SOLICITADA, ESTADO_EN_DISENO_PRESENTACION,
+    ESTADO_EN_REVISION_LIDER_CLARO, ESTADO_RECHAZO_PRESENTACION_COMITE_LIDER_CLARO, ESTADO_EN_REVISION_ARQUITECTURA,
+    ESTADO_PRESENTACION_PENDIENTE_AJUSTES, ESTADO_PRESENTACION_RECHAZADA, ESTADO_EN_DOCUMENTACION_ARQUITECTURA,
+    ESTADO_SOLICITADA_REVISION_DOC_LIDER_CLARO, ESTADO_DOC_RECHAZADA_LIDER_CLARO, ESTADO_DOC_EN_REVISION_ARQUITECTURA,
+    ESTADO_RECHAZO_REITERADO_DOC_ARQUITECTURA, ESTADO_RECHAZO_DOC_ARQUITECTURA, ESTADO_DOC_ARQUITECTURA_APROBADA_ARQUITECTO,
+    ESTADO_DOC_ARQUITECTURA_APROBADA_LIDER_ARQ, ESTADO_RECHAZO_REITERADO_MANUAL_TECNICO, ESTADO_RECHAZO_MANUAL_TECNICO,
+    ESTADO_APROBADO_MANUAL_TECNICO, ESTADO_MANUAL_TECNICO_CORREGIDO, ESTADO_IMPLEMENTACION_NO_EXITOSA,
+    ESTADO_AJUSTES_REQUERIDOS_DOC_OPERACIONES, ESTADO_IMPLEMENTACION_EXITOSA, ESTADO_LIDER_CONTROL_NOTIFICADO_CIERRE,
+    ESTADO_PROYECTO_CERRADO_CON_EXITO, ESTADO_CS_PRODUCTIVO
+];
+
+// Tags requeridos por estereotipo (MDG)
+var TAGS_JOB              = ["Periodicidad", "Hora ejecución", "Modo de ejecución", "Hora disponibilidad información"];
+var TAGS_JOB_INTEGRACION  = ["Herramienta Job", "Modo de ejecución", "Periodicidad", "Hora ejecución", "Hora disponibilidad información"];
+var TAGS_JOB_EXTRACCION   = ["Tipo de extracción", "Periodicidad", "Hora ejecución"];
+var TAGS_REGLA_DE_DATOS   = ["Descripción Regla de Datos", "Lugar o momento", "Nombre job del control"];
+var TAGS_REGLA_DE_NEGOCIO = ["Cuándo aplica la regla", "Qué hace la regla", "Resultado esperado regla", "Ejemplo práctico regla"];
+var TAGS_VERSION_MFD      = ["Épica", "Fase", "Fecha", "Elaboró", "Es nuevo o modificado"];
+var TAGS_DESTINO_MFD      = ["Granularidad", "Campo de distribución", "Tipo entidad", "Periodicidad", "Carga inicial (registros)",
+                             "Carga incremental (registros)", "Criterio Histórico", "Observaciones", "Es nuevo o modificado"];
+var TAGS_TRANSFORMACION   = ["Filtros", "Observaciones", "Es nuevo o modificado"];
+var TAGS_VOLUMETRIA       = ["Es nuevo o modificado", "Volumetría origen (GB)", "Volumetría destino (GB)", "Carga incremental (registros)",
+                             "Carga incremental (tiempo)", "Carga incremental (unidad tiempo)", "Persistencia (GB)",
+                             "Persistencia (tiempo)", "Persistencia (unidad tiempo)"];
+var TAGS_VOLUMETRIA_NUMERICOS = ["Volumetría origen (GB)", "Volumetría destino (GB)", "Persistencia (GB)"];
+var TAGS_ANS              = ["Código de servicio", "Épica", "Fase", "Estado ANS", "Objetivo ANS", "Medio de entrega", "Ruta carga",
+                             "Tipo de archivo ANS", "Delimitador ANS", "Encabezado ANS", "Codificación ANS", "Fin de fila",
+                             "1er nivel", "2do nivel", "3er nivel", "Contenido del archivo"];
+var TAGS_ARCHIVO_ENTREGABLE = ["Tipo archivo", "Servidor destino", "Ruta servidor"];
+var TAGS_LINAJE_CONECTOR  = ["Tipo de relación", "Campos llave", "Filtros"];
+
+// Mapa model document → paquete de trabajo esperado (nombre por prefijo). "" = el propio Código de Servicio.
+var MAPA_MD_PAQUETES = {
+    "Ambiente producción": AMBIENTE_PRODUCCION, "Arquitectura": ARQUITECTURA, "Dependencias": DEPENDENCIAS,
+    "Ejecutables": EJECUTABLES, "Estrategia de Carga": ESTRATEGIA_DE_CARGA,
+    "Estructura funcional y arquitectura del sistema": DIAGRAMA_FUNCIONAL_PROCESAMIENTO_DE_DATOS,
+    "Extracciones": EXTRACCIONES, "Fuentes": FUENTES, "Historial de Versiones": HISTORIAL_DE_VERSIONES,
+    "Información general": "", "Introducción": "", "Linaje de datos": LINAJE_DE_DATOS,
+    "Matriz de tecnologías": TECNOLOGIAS, "Modelo de Datos": MODELO_DIMENSIONAL, "Objetos": OBJETOS,
+    "Reglas Calidad de datos": REGLAS_DE_CALIDAD_DE_DATOS, "Reglas Calidad de datos nuevas": REGLAS_DE_CALIDAD_DE_DATOS,
+    "Reglas de Negocio": REGLAS_DE_NEGOCIO, "Reglas fuentes de información": REGLAS_PARA_FUENTES_DE_INFORMACION,
+    "Reglas fuentes de información nuevas": REGLAS_PARA_FUENTES_DE_INFORMACION,
+    "Componentes y variables del job": EJECUTABLES, "Conexiones": CONEXIONES,
+    "Descripción del proceso de negocio": DIAGRAMA_FUNCIONAL_PROCESAMIENTO_DE_DATOS,
+    "Descripción Técnica del proceso": DESCRIPCION_TECNICA, "Ejecución automática del proceso": EJECUTABLES,
+    "Entregables": ENTREGABLES, "Errores conocidos": ERRORES_CONOCIDOS, "Estrategia de carga": ESTRATEGIA_DE_CARGA,
+    "Glosario": GLOSARIO, "Hora esperada": HORA_ESPERADA, "Información adicional": INFORMACION_ADICIONAL,
+    "Información General": "", "Manejo de historia": MANEJO_DE_HISTORIA, "Manejo de Reprocesos": MANEJO_DE_REPROCESOS,
+    "Procesos fuente": DEPENDENCIAS, "Ubicación del desarrollo": UBICACION_DEL_DESARROLLO, "Variables": VARIABLES,
+    "Controles, Validaciones y Reprocesos": CONTROLES_VALIDACIONES_Y_REPROCESOS, "Diagrama de Contexto": DIAGRAMA_DE_CONTEXTO,
+    "Diagrama Funcional Procesamiento Datos": DIAGRAMA_FUNCIONAL_PROCESAMIENTO_DE_DATOS, "Diagrama Solución": DIAGRAMA_SOLUCION,
+    "Fin": PRESENTACION_COMITE, "Impactos": IMPACTOS, "Linaje de Datos": LINAJE_DE_DATOS,
+    "Modelo Dimensional": MODELO_DIMENSIONAL, "Prototipo Solución": PROTOTIPO_SOLUCION, "Volumetría": VOLUMETRIA
+};

@@ -15,5 +15,5 @@
  * Retorna true si TODAS las validaciones individuales son exitosas.
  */
 function validateCommitteePresentation(csPackage /* : EA.Package */) /* : boolean */ {
-    runFullValidationPPT(csPackage);
+    return runFullValidationPPT(csPackage);
 }

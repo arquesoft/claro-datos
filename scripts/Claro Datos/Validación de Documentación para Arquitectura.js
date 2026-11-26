@@ -14,9 +14,12 @@
 
 /**
  * Método de validación principal (Orquestador).
+ * Retorna true si TODAS las validaciones son exitosas.
  */
-function validateArchitectureDocumentation(csPackage /* : EA.Package */) {
-    runFullValidationAYD(csPackage);
-    runFullValidationANS(csPackage);
-    runFullValidationMFD(csPackage);
+function validateArchitectureDocumentation(csPackage /* : EA.Package */) /* : boolean */ {
+    var allValid = true;
+    allValid = runFullValidationAYD(csPackage) && allValid;
+    allValid = runFullValidationANS(csPackage) && allValid;
+    allValid = runFullValidationMFD(csPackage) && allValid;
+    return allValid;
 }

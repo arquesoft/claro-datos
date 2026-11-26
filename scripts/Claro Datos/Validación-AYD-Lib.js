@@ -38,9 +38,35 @@ function runFullValidationAYD(servicePackage) {
     allValid = validateNewInformationSourceRules() && allValid;
     allValid = validateProductionEnvironment() && allValid;
 
+    // Validaciones complementarias (Lista unificada de validaciones)
+    allValid = validateServiceHierarchy() && allValid;
+    allValid = validateServiceStructure() && allValid;
+    allValid = validateServiceState() && allValid;
+    allValid = validateServiceCodeData() && allValid;
+    allValid = validateAssignedArchitect() && allValid;
+    allValid = validateModelDocuments(GRUPO_MD_ARQUITECTURA_Y_DISENO, CANT_MD_ARQUITECTURA_Y_DISENO, "Model documents AyD") && allValid;
+    allValid = validateDiagramNotes(ARQUITECTURA_Y_DISENO, ARQUITECTURA, "Arquitectura") && allValid;
+    allValid = validateDiagramNotes(DIAGRAMA_FUNCIONAL_PROCESAMIENTO_DE_DATOS, null, "Estructura funcional") && allValid;
+    allValid = validateDiagramNotes(LINAJE_DE_DATOS, null, "Linaje de datos") && allValid;
+    allValid = validateDiagramNames(MODELO_DIMENSIONAL, null, "Modelo de Datos") && allValid;
+    allValid = validateLinkedDocumentPackage(ARQUITECTURA_Y_DISENO, HISTORIAL_DE_VERSIONES, "Historial de Versiones (AyD)") && allValid;
+    allValid = validateLinkedDocumentPackage(ARQUITECTURA_Y_DISENO, TECNOLOGIAS, "Matriz de tecnologías") && allValid;
+    allValid = validateLinkedDocumentPackage(ESTRATEGIA_DE_CARGA, null, "Estrategia de Carga") && allValid;
+    allValid = validateIntroductionCarrier() && allValid;
+    allValid = validateExecutablesDetails() && allValid;
+    allValid = validateExtractionsDetails() && allValid;
+    allValid = validateDependenciesDetails() && allValid;
+    allValid = validateSourcesDetails() && allValid;
+    allValid = validateBusinessRulesDetails() && allValid;
+    allValid = validateDataLineageDetails() && allValid;
+    allValid = validateOrphanElements() && allValid;
+    allValid = validateDuplicateTables() && allValid;
+    allValid = validateNamingAndDescriptionStandards() && allValid;
+
     if (!allValid) {
         Session.Output("La validación de Arquitectura y Diseño finalizó con errores. Revisa la consola para más detalles.");
     }
+    return allValid;
 }
 
 // ==============================================================================
@@ -72,8 +98,8 @@ function validateGeneralInformation() {
         Session.Output("  " + CHAR_CROSS + " Información General: No se encontró el paquete de la Fase o su plantilla.");
         isValid = false;
     } else {
-        var phaseAlias = phasePck.Alias ? phasePck.Alias.trim() : "";
-        var templateAlias = phaseTemplate.Alias ? phaseTemplate.Alias.trim() : "";
+        var phaseAlias = vTrim(phasePck.Alias);
+        var templateAlias = vTrim(phaseTemplate.Alias);
 
         if (phaseAlias === "" || phaseAlias === templateAlias) {
             Session.Output("  " + CHAR_CROSS + " Información General: El Alias de la Fase está vacío o no ha sido modificado respecto a la plantilla.");
@@ -94,8 +120,8 @@ function validateGeneralInformation() {
     }
 
     // 4. Validar Nombre del Código de Servicio
-    var serviceName = servicePck.Name ? servicePck.Name.trim() : "";
-    var templateServiceName = serviceTemplate.Name ? serviceTemplate.Name.trim() : "";
+    var serviceName = vTrim(servicePck.Name);
+    var templateServiceName = vTrim(serviceTemplate.Name);
 
     if (serviceName === "" || serviceName === templateServiceName) {
         Session.Output("  " + CHAR_CROSS + " Información General: El nombre del paquete Código de Servicio no ha sido modificado respecto a la plantilla.");
@@ -222,61 +248,63 @@ function validateTechnologyMatrix() {
 
 
 /**
- * Valida los Objetos
+ * Valida los Objetos (MD-056..059): Tablas/Vistas/Archivos nuevos y viejos del paquete 'Objetos'.
  * @returns {boolean}
  */
 function validateObjects() {
-    var isValid = true;
-    // TODO: Implementar lógica de validación
-    return isValid;
+    return validateDataObjectsPackage(ARQUITECTURA_Y_DISENO, OBJETOS, "Objetos");
 }
 
 /**
- * Valida las Reglas de Calidad de Datos
+ * Valida las Reglas de Calidad de Datos existentes (MD-060..065).
  * @returns {boolean}
  */
 function validateDataQualityRules() {
-    var isValid = true;
-    // TODO: Implementar lógica de validación
-    return isValid;
+    return validateDataRulesPackage(ARQUITECTURA_Y_DISENO, REGLAS_DE_CALIDAD_DE_DATOS, "Reglas de Calidad de datos", false);
 }
 
 /**
- * Valida las Reglas de Calidad de Datos Nuevas
+ * Valida las Reglas de Calidad de Datos Nuevas (MD-066..071).
  * @returns {boolean}
  */
 function validateNewDataQualityRules() {
-    var isValid = true;
-    // TODO: Implementar lógica de validación
-    return isValid;
+    return validateDataRulesPackage(ARQUITECTURA_Y_DISENO, REGLAS_DE_CALIDAD_DE_DATOS, "Reglas de Calidad de datos nuevas", true);
 }
 
 /**
- * Valida las Reglas para Fuentes de Información
+ * Valida las Reglas para Fuentes de Información existentes (MD-078..083).
  * @returns {boolean}
  */
 function validateInformationSourceRules() {
-    var isValid = true;
-    // TODO: Implementar lógica de validación
-    return isValid;
+    return validateDataRulesPackage(ARQUITECTURA_Y_DISENO, REGLAS_PARA_FUENTES_DE_INFORMACION, "Reglas para fuentes de información", false);
 }
 
 /**
- * Valida las Reglas para Fuentes de Información Nuevas
+ * Valida las Reglas para Fuentes de Información Nuevas (MD-084..089).
  * @returns {boolean}
  */
 function validateNewInformationSourceRules() {
-    var isValid = true;
-    // TODO: Implementar lógica de validación
-    return isValid;
+    return validateDataRulesPackage(ARQUITECTURA_Y_DISENO, REGLAS_PARA_FUENTES_DE_INFORMACION, "Reglas para fuentes de información nuevas", true);
 }
 
 /**
- * Valida el Ambiente de Producción
+ * Valida el Ambiente de Producción (MD-001..003): paquete, elemento portador y documento vinculado modificado.
  * @returns {boolean}
  */
 function validateProductionEnvironment() {
-    var isValid = true;
-    // TODO: Implementar lógica de validación
-    return isValid;
+    return validateLinkedDocumentPackage(ARQUITECTURA_Y_DISENO, AMBIENTE_PRODUCCION, "Ambiente producción");
+}
+
+/**
+ * Valida que el paquete Código de Servicio (Introducción) tenga el elemento portador del documento vinculado
+ * cuando la plantilla lo tiene (MD-045).
+ * @returns {boolean}
+ */
+function validateIntroductionCarrier() {
+    var tpl = CurrentContext.serviceTemplatePck;
+    var cs = CurrentContext.servicePck;
+    if (tpl && tpl.Elements.Count > 0 && cs.Elements.Count === 0) {
+        return vFail("Introducción: el paquete Código de Servicio no contiene el elemento sobre el que se imprime el reporte.");
+    }
+    return true;
 }

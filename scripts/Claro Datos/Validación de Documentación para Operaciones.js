@@ -12,7 +12,15 @@
 
 /**
  * Método de validación principal (Orquestador).
+ * Retorna true si TODAS las validaciones son exitosas.
  */
-function validateOperationsDocumentation(csPackage /* : EA.Package */) {
-    runFullValidationMT(csPackage);
+function validateOperationsDocumentation(csPackage /* : EA.Package */) /* : boolean */ {
+    return runFullValidationMT(csPackage);
+}
+
+/**
+ * Nombre usado por 'DAT_Operaciones Validación Automática Manual Técnico'.
+ */
+function validateDocumentationOperaciones(csPackage /* : EA.Package */) /* : boolean */ {
+    return validateOperationsDocumentation(csPackage);
 }

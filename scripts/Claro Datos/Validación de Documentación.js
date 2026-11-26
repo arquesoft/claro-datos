@@ -15,10 +15,15 @@
 
 /**
  * Método de validación principal (Orquestador).
+ * Retorna true si TODAS las validaciones son exitosas.
  */
-function validateDocumentation(csPackage /* : EA.Package */) {
-    runFullValidationAYD(csPackage);
-    runFullValidationMFD(csPackage);
-    runFullValidationANS(csPackage);
-    runFullValidationMT(csPackage);
+function validateDocumentation(csPackage /* : EA.Package */) /* : boolean */ {
+    var allValid = true;
+    allValid = runFullValidationAYD(csPackage) && allValid;
+    allValid = runFullValidationMFD(csPackage) && allValid;
+    allValid = runFullValidationANS(csPackage) && allValid;
+    allValid = runFullValidationMT(csPackage) && allValid;
+    // Preparación para la integración al catálogo (modo simulación)
+    allValid = validateCatalogReadiness() && allValid;
+    return allValid;
 }
