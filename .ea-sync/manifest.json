@@ -77,7 +77,7 @@
  },
  "hash_mode": "utf16le",
  "last_pull": "2026-11-11T21:51:52",
- "last_push": "2026-11-26T20:28:24",
+ "last_push": "2026-11-26T22:41:14",
  "scripts": {
   "{0233F2FB-FAD5-4736-ABEA-8F92769458A0}": {
    "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
@@ -234,12 +234,12 @@
   },
   "{304DAA2C-59EC-44b7-8D0B-384072EEE2B0}": {
    "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
-   "hash": "A1680DF251AE16DDD1C29F959D76F58274DEE9F4FD2B9F35CA023754D12EA84B",
+   "hash": "A78CA1407BDA1BABA3C9E88D1F7A236E635019FC27722050634EDEFDCD427263",
    "lang": "JScript",
    "name": "DAT_LiderControl Crear nueva versión de código de servicio",
    "notes": "<Script Name=\"DAT_LiderControl Crear nueva versión de código de servicio\" Type=\"Internal\" Language=\"JScript\"/>",
    "path": "Claro Datos - Project Browser/DAT_LiderControl Crear nueva versión de código de servicio.js",
-   "sha": "B6749095D20E25C59AEC3E5CA2B3C830ACECD85D1A882AEE43F7C6B947A38326"
+   "sha": "D4B75ED9FD7553E7182164877E7B1C6BC870999B15083C5867C40A2CB0B7CA35"
   },
   "{30A03B31-2E83-467c-8495-027078002B27}": {
    "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
@@ -540,12 +540,12 @@
   },
   "{9C42DD86-AE85-43ad-A170-8C9A68781CCE}": {
    "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
-   "hash": "49140AC88B1D98D297935E40A097ABDC6A947FE89D6697B2373D55C9BA64AD18",
+   "hash": "84A87A53265E4A38CD083463A011AFE2C94E868D856705A0B87DEB042FAA470D",
    "lang": "JScript",
    "name": "DAT_LiderControl Crear nuevo código de servicio",
    "notes": "<Script Name=\"DAT_LiderControl Crear nuevo código de servicio\" Type=\"Internal\" Language=\"JScript\"/>",
    "path": "Claro Datos - Project Browser/DAT_LiderControl Crear nuevo código de servicio.js",
-   "sha": "020946108EB8A2204C56381E8900DED3F8176530F145FFA60C066E0FCBBFFC86"
+   "sha": "AC806AE724A8EC472E94602266E1380920F542FB2BFADCEE33CEFF2D57B24C49"
   },
   "{9DCA01B5-D836-48c1-AEE9-B7B423F4AAF9}": {
    "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
@@ -810,12 +810,12 @@
   },
   "{F0F23164-2E8C-4715-A202-C62B760B3DEB}": {
    "group": "{0E418BC0-3DEB-4352-B89C-53C2C2B555B4}",
-   "hash": "EAADB0CA5AEC4231620ABC24B6A23FD08DCE0241D080770C3973A19BE0787AF8",
+   "hash": "E6B587F45F8FF8FB1E1F0E75CF7E3A16DD5034E575BF4C3812CC096DD1BD9AAB",
    "lang": "JScript",
    "name": "Datos-Lib",
    "notes": "<Script Name=\"Datos-Lib\" Type=\"Internal\" Language=\"JScript\"/>",
    "path": "Claro Datos/Datos-Lib.js",
-   "sha": "3C33809134CF4395AE40EFA94C0152684565B6F949CBF0088D135BEDB536D78B"
+   "sha": "519D2D0632FEC01A754FF7A1269169F2E204DCE544EFD93F42AEF670A2FF0549"
   },
   "{F54B3E7F-7891-4543-BCA1-84DEE9B0244C}": {
    "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",

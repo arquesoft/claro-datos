@@ -141,6 +141,10 @@ function main() {
         Session.Output("  Aplicando bloqueos de seguridad...");
         lockServiceCodeInDocumentation(newCsPkg);
 
+        Session.Output("  Aplicando 'Freeze Visible' a los diagramas del código de servicio...");
+        var frozenCount = freezeVisiblePackageDiagrams(newCsPkg);
+        Session.Output("    " + frozenCount + " diagrama(s) con 'Freeze Visible'.");
+
         Session.Output("  " + CHAR_CHECK + " Nueva versión creada exitosamente.");
         endScript();
         

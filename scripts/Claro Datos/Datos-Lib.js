@@ -161,6 +161,73 @@ function changeServiceCodeAuthor(serviceCodePackage /* : EA.Package */) {
   changeAuthorRecursive(serviceCodePackage);
 }
 
+/**
+ * Marca un diagrama como "Freeze Visible" a partir de su Diagram_ID.
+ * EA guarda esta opción en t_diagram.StyleEx con la llave "DLKO=1;" (justo antes de "SaveTag=");
+ * cuando se desmarca, EA elimina la llave. Se escribe por SQL directo para que funcione aunque
+ * el diagrama ya esté bloqueado por un grupo de seguridad.
+ * Retorna true si el diagrama queda con Freeze Visible (o ya lo tenía), false si no existe.
+ */
+function freezeVisibleDiagramByID(diagramID /* : int */) /* : boolean */ {
+  var diagram = Repository.GetDiagramByID(diagramID);
+  if (diagram == null) return false;
+
+  var styleEx = diagram.StyleEx;
+  if (styleEx == null) styleEx = "";
+
+  // Si ya tiene Freeze Visible no hay nada que hacer
+  if (/(^|;)DLKO=1;/.test(styleEx)) return true;
+
+  if (/(^|;)DLKO=[^;]*;/.test(styleEx)) {
+    // Existe la llave con otro valor: se reemplaza
+    styleEx = styleEx.replace(/(^|;)DLKO=[^;]*;/, "$1DLKO=1;");
+  } else {
+    // No existe la llave: se inserta antes de SaveTag (como lo hace EA) o al final
+    var posSaveTag = styleEx.indexOf("SaveTag=");
+    if (posSaveTag > -1) {
+      styleEx = styleEx.substring(0, posSaveTag) + "DLKO=1;" + styleEx.substring(posSaveTag);
+    } else {
+      if (styleEx !== "" && styleEx.charAt(styleEx.length - 1) !== ";") styleEx += ";";
+      styleEx += "DLKO=1;";
+    }
+  }
+
+  // Es vital escapar comillas simples en la cadena StyleEx para evitar errores SQL
+  var safeStyleEx = styleEx.replace(/'/g, "''");
+  Repository.Execute("UPDATE t_diagram SET StyleEx = '" + safeStyleEx + "' WHERE Diagram_ID = " + diagramID);
+  return true;
+}
+
+/**
+ * Aplica "Freeze Visible" a todos los diagramas de un paquete y de toda su jerarquía,
+ * incluyendo los diagramas que cuelgan de elementos (t_diagram.Package_ID los trae a todos).
+ * Retorna la cantidad de diagramas que quedaron con Freeze Visible.
+ */
+function freezeVisiblePackageDiagrams(rootPackage /* : EA.Package */) /* : int */ {
+  if (rootPackage == null) return 0;
+  var frozenCount = 0;
+
+  function freezeRecursive(pkg) {
+    // Diagramas del paquete actual (directos y anidados en elementos)
+    var xml = Repository.SQLQuery("SELECT Diagram_ID AS DiagID FROM t_diagram WHERE Package_ID = " + pkg.PackageID);
+    var regex = /<DiagID>(\d+)<\/DiagID>/g;
+    var match;
+    while ((match = regex.exec(xml)) !== null) {
+      if (freezeVisibleDiagramByID(parseInt(match[1], 10))) {
+        frozenCount++;
+      }
+    }
+
+    // Escalar jerárquicamente a los paquetes hijos
+    for (var p = 0; p < pkg.Packages.Count; p++) {
+      freezeRecursive(pkg.Packages.GetAt(p));
+    }
+  }
+
+  freezeRecursive(rootPackage);
+  return frozenCount;
+}
+
 
 /**
  * Ajusta referencias en elementos de tipo Model Document.

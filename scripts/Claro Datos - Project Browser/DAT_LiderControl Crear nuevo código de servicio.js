@@ -83,6 +83,11 @@ function main() {
         Session.Output("  Bloqueando el código de servicio y asignando permisos de grupo...");
         lockServiceCodeInDocumentation(newCsPkg);
 
+        // 6.6 Aplicar Freeze Visible a todos los diagramas del código de servicio
+        Session.Output("  Aplicando 'Freeze Visible' a los diagramas del código de servicio...");
+        var frozenCount = freezeVisiblePackageDiagrams(newCsPkg);
+        Session.Output("    " + frozenCount + " diagrama(s) con 'Freeze Visible'.");
+
         Session.Output("  " + CHAR_CHECK + " Código de Servicio '" + newCsName + "' inicializado completamente.");
             
         // Cerrar log antes de la alerta final
