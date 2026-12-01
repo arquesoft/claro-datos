@@ -117,6 +117,11 @@ function main() {
             
             newCsPkg = clonePackage(prevDocPkg, targetPhasePkg, newCsName);
 			changeServiceCodeAuthor(newCsPkg);
+
+            // Las carpetas de los ANS traen la Épica y Fase de la versión anterior: se renombran con la jerarquía actual
+            Session.Output("  Renombrando las carpetas de ANS con la Épica y Fase actuales...");
+            var renamedAnsCount = renameANSPackagesToCurrentHierarchy(newCsPkg);
+            Session.Output("    " + renamedAnsCount + " carpeta(s) de ANS renombrada(s).");
         } 
         // RAMA B: No tiene documentación previa
         else {
@@ -125,6 +130,11 @@ function main() {
             
             newCsPkg = clonePackage(templateCsPkg, targetPhasePkg, newCsName);
             renameServiceCodeContent(newCsPkg);
+
+            // Plantilla vacía: se crea la carpeta del primer ANS con el nombre estándar
+            Session.Output("  Creando la carpeta del primer ANS con el formato estándar...");
+            var ansPlaceholderPkg = createANSPlaceholderStructure(newCsPkg);
+            Session.Output("    Carpeta creada: '" + ansPlaceholderPkg.Name + "'.");
         }
 
         // Acciones comunes para ambos casos

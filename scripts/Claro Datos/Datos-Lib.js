@@ -1630,3 +1630,288 @@ function getNextANSNumber()
     // 4. Retornamos el máximo encontrado + 1
     return maxNumber + 1;
 }
+
+// ==============================================================================
+// ESTRUCTURA Y NOMBRADO DE LOS ANS DEL CÓDIGO DE SERVICIO
+// Cada ANS vive en su propio subpaquete (con un diagrama del mismo nombre) dentro
+// de la carpeta 'ANS - <código>'. El nombre de ese subpaquete es el nombre del
+// documento PDF que se genera con F8, según el estándar de Claro:
+//   ANS-<número>-<Épica>-<Fase>-<Código de servicio>-<Nombre del ANS (Alias)>
+// ==============================================================================
+
+/**
+ * Quita espacios al inicio y al final de un texto (null/undefined -> "").
+ */
+function ansTrimText(text /* : String */) /* : String */ {
+  if (text === null || text === undefined) return "";
+  return text.toString().replace(/^\s+|\s+$/g, "");
+}
+
+/**
+ * Busca hacia arriba el paquete 'Código de Servicio' que contiene al paquete dado.
+ * Retorna null si el paquete no está dentro de un código de servicio.
+ */
+function getServiceCodeAncestor(pkg /* : EA.Package */) /* : EA.Package */ {
+  var current = pkg;
+  while (current != null) {
+    if (current.Element != null && current.Element.Stereotype === "Código de Servicio") {
+      return current;
+    }
+    if (current.ParentID === 0) return null;
+    current = Repository.GetPackageByID(current.ParentID);
+  }
+  return null;
+}
+
+/**
+ * Devuelve los nombres de la jerarquía del código de servicio (Épica / Fase / Código),
+ * con la misma lógica de adjustModelDocumentReferences.
+ */
+function getANSHierarchyNames(serviceCodePackage /* : EA.Package */) {
+  var phasePackage = Repository.GetPackageByID(serviceCodePackage.ParentID);
+  var epicPackage = Repository.GetPackageByID(phasePackage.ParentID);
+  return {
+    epicName: epicPackage.Name,
+    phaseName: phasePackage.Name,
+    serviceCodeName: serviceCodePackage.Name
+  };
+}
+
+/**
+ * Arma el nombre estándar del subpaquete (y del diagrama) de un ANS.
+ * Si no se conoce el número usa ANS_NUMERO_PENDIENTE; si no hay nombre usa ANS_NOMBRE_PENDIENTE.
+ */
+function buildANSPackageName(ansNumber /* : String */, hierarchy /* : Object */, ansName /* : String */) /* : String */ {
+  var numberPart = ansTrimText(ansNumber) === "" ? ANS_NUMERO_PENDIENTE : ansTrimText(ansNumber);
+  var namePart = ansTrimText(ansName) === "" ? ANS_NOMBRE_PENDIENTE : ansTrimText(ansName);
+  return ANS_PREFIJO_PAQUETE + numberPart + "-" + hierarchy.epicName + "-" + hierarchy.phaseName + "-" +
+         hierarchy.serviceCodeName + "-" + namePart;
+}
+
+/**
+ * Extrae el número de un nombre de elemento ANS ('ANS-559' -> '559'). Retorna "" si no tiene consecutivo.
+ */
+function getANSNumberFromElementName(elementName /* : String */) /* : String */ {
+  var match = /^ANS-(\d+)$/i.exec(ansTrimText(elementName));
+  return match !== null ? match[1] : "";
+}
+
+/**
+ * Busca la carpeta contenedora de ANS ('ANS - <código>') dentro del código de servicio.
+ * Usa el mismo criterio de los validadores (nombre que inicia con la constante ANS).
+ */
+function findANSContainerPackage(serviceCodePackage /* : EA.Package */) /* : EA.Package */ {
+  for (var i = 0; i < serviceCodePackage.Packages.Count; i++) {
+    var child = serviceCodePackage.Packages.GetAt(i);
+    if (child.Name.indexOf(ANS) === 0) return child;
+  }
+  return null;
+}
+
+/**
+ * Devuelve los elementos ANS de un subpaquete: los que son dueños del paquete y los
+ * que están pintados en sus diagramas (p. ej. ANS ya integrados al catálogo). Sin repetir.
+ */
+function getANSElementsInPackage(pkg /* : EA.Package */) /* : Array */ {
+  var result = [];
+  var seen = {};
+  for (var i = 0; i < pkg.Elements.Count; i++) {
+    var el = pkg.Elements.GetAt(i);
+    if (el.Stereotype === "ANS" && !seen[el.ElementID]) {
+      seen[el.ElementID] = true;
+      result.push(el);
+    }
+  }
+  for (var d = 0; d < pkg.Diagrams.Count; d++) {
+    var diagram = pkg.Diagrams.GetAt(d);
+    for (var o = 0; o < diagram.DiagramObjects.Count; o++) {
+      var id = diagram.DiagramObjects.GetAt(o).ElementID;
+      if (seen[id]) continue;
+      var obj = Repository.GetElementByID(id);
+      if (obj != null && obj.Stereotype === "ANS") {
+        seen[id] = true;
+        result.push(obj);
+      }
+    }
+  }
+  return result;
+}
+
+/**
+ * Renombra un subpaquete de ANS y sus diagramas (los que tienen el nombre anterior o
+ * empiezan por 'ANS-'), para que paquete y diagrama queden siempre con el mismo nombre.
+ */
+function renameANSPackage(pkg /* : EA.Package */, newName /* : String */) {
+  var oldName = pkg.Name;
+  if (oldName !== newName) {
+    pkg.Name = newName;
+    if (!pkg.Update()) throw new Error("No se pudo renombrar el paquete '" + oldName + "': " + pkg.GetLastError());
+  }
+  for (var d = 0; d < pkg.Diagrams.Count; d++) {
+    var diagram = pkg.Diagrams.GetAt(d);
+    if (diagram.Name !== newName && (diagram.Name === oldName || diagram.Name.indexOf(ANS_PREFIJO_PAQUETE) === 0)) {
+      diagram.Name = newName;
+      diagram.Update();
+    }
+  }
+}
+
+/**
+ * Crea un subpaquete de ANS con su diagrama 'Diagrama Capa de Datos', ambos con el nombre dado,
+ * y asigna como autor al usuario actual.
+ */
+function createANSPackage(containerPackage /* : EA.Package */, packageName /* : String */) /* : EA.Package */ {
+  var newPkg = containerPackage.Packages.AddNew(packageName, "Package");
+  if (!newPkg.Update()) throw new Error("No se pudo crear el paquete '" + packageName + "': " + newPkg.GetLastError());
+  containerPackage.Packages.Refresh();
+
+  var diagram = newPkg.Diagrams.AddNew(packageName, TIPO_DIAGRAMA_CAPA_DE_DATOS);
+  if (!diagram.Update()) throw new Error("No se pudo crear el diagrama '" + packageName + "': " + diagram.GetLastError());
+  newPkg.Diagrams.Refresh();
+
+  // Autor del paquete (se guarda en su Element) y del diagrama
+  var author = getUserFullName();
+  var reloadedPkg = Repository.GetPackageByID(newPkg.PackageID);
+  if (reloadedPkg.Element != null) {
+    reloadedPkg.Element.Author = author;
+    reloadedPkg.Element.Update();
+  }
+  diagram.Author = author;
+  diagram.Update();
+
+  return reloadedPkg;
+}
+
+/**
+ * Crea dentro de la carpeta 'ANS - <código>' el subpaquete y diagrama del primer ANS con el
+ * nombre estándar y marcadores pendientes: ANS-XXX-<Épica>-<Fase>-<Código>-NOMBRE_ANS.
+ * Se llama SOLO cuando el código de servicio se crea a partir de la plantilla vacía, después
+ * de renameServiceCodeContent (para que no le agregue el sufijo ' - <código>').
+ */
+function createANSPlaceholderStructure(serviceCodePackage /* : EA.Package */) /* : EA.Package */ {
+  var container = findANSContainerPackage(serviceCodePackage);
+  if (container == null) {
+    throw new Error("No se encontró la carpeta '" + ANS + "' dentro del código de servicio '" + serviceCodePackage.Name + "'.");
+  }
+  var packageName = buildANSPackageName("", getANSHierarchyNames(serviceCodePackage), "");
+  return createANSPackage(container, packageName);
+}
+
+/**
+ * Renombra los subpaquetes de ANS (y sus diagramas) de un código de servicio clonado de una
+ * documentación previa, para que tengan la Épica, Fase y Código actuales.
+ * Conserva el número del ANS y su nombre (Alias del ANS; si no lo tiene, el nombre que
+ * traía la carpeta). Retorna la cantidad de subpaquetes renombrados.
+ */
+function renameANSPackagesToCurrentHierarchy(serviceCodePackage /* : EA.Package */) /* : int */ {
+  var container = findANSContainerPackage(serviceCodePackage);
+  if (container == null) return 0;
+
+  var hierarchy = getANSHierarchyNames(serviceCodePackage);
+  var csSegment = "-" + hierarchy.serviceCodeName + "-";
+  var renamed = 0;
+
+  for (var i = 0; i < container.Packages.Count; i++) {
+    var pkg = container.Packages.GetAt(i);
+    var match = REGEX_PAQUETE_ANS.exec(pkg.Name);
+    if (match === null) continue;
+
+    var ansNumber = match[1] === ANS_NUMERO_PENDIENTE ? "" : match[1];
+    var ansName = "";
+
+    var ansElements = getANSElementsInPackage(pkg);
+    if (ansElements.length === 1) {
+      var elementNumber = getANSNumberFromElementName(ansElements[0].Name);
+      if (elementNumber !== "") ansNumber = elementNumber;
+      ansName = ansTrimText(ansElements[0].Alias);
+    }
+
+    // Si el ANS no tiene Alias, se conserva el nombre que traía la carpeta (formato nuevo)
+    if (ansName === "") {
+      var pos = pkg.Name.indexOf(csSegment);
+      if (pos > -1) ansName = pkg.Name.substring(pos + csSegment.length);
+    }
+
+    var newName = buildANSPackageName(ansNumber, hierarchy, ansName);
+    if (newName !== pkg.Name) {
+      renameANSPackage(pkg, newName);
+      renamed++;
+    }
+  }
+  return renamed;
+}
+
+/**
+ * Busca en la carpeta contenedora un subpaquete marcador 'ANS-XXX-...' que todavía no tenga ningún ANS.
+ */
+function findEmptyANSPlaceholder(containerPackage /* : EA.Package */) /* : EA.Package */ {
+  for (var i = 0; i < containerPackage.Packages.Count; i++) {
+    var pkg = containerPackage.Packages.GetAt(i);
+    if (pkg.Name.indexOf(ANS_PREFIJO_PAQUETE + ANS_NUMERO_PENDIENTE) === 0 && getANSElementsInPackage(pkg).length === 0) {
+      return pkg;
+    }
+  }
+  return null;
+}
+
+/**
+ * Pinta un elemento en el primer diagrama de un paquete si todavía no está en él.
+ */
+function addElementToFirstDiagram(pkg /* : EA.Package */, element /* : EA.Element */) {
+  if (pkg.Diagrams.Count === 0) return;
+  var diagram = pkg.Diagrams.GetAt(0);
+  for (var i = 0; i < diagram.DiagramObjects.Count; i++) {
+    if (diagram.DiagramObjects.GetAt(i).ElementID === element.ElementID) return;
+  }
+  var diagramObject = diagram.DiagramObjects.AddNew("l=100;r=300;t=100;b=250;", "");
+  diagramObject.ElementID = element.ElementID;
+  diagramObject.Update();
+  diagram.DiagramObjects.Refresh();
+}
+
+/**
+ * Deja un ANS numerado en su propio subpaquete con el nombre estándar (paquete y diagrama):
+ *  - Si el ANS ya está en un subpaquete de la carpeta ANS (p. ej. el marcador ANS-XXX), lo renombra.
+ *  - Si el ANS está suelto en la carpeta contenedora, usa un marcador ANS-XXX vacío o crea un
+ *    subpaquete nuevo, mueve el ANS adentro y lo pinta en el diagrama.
+ * Retorna { pkg: EA.Package o null, message: String }.
+ */
+function syncANSPackageForElement(ansElement /* : EA.Element */) {
+  var ownerPkg = Repository.GetPackageByID(ansElement.PackageID);
+  var csPkg = getServiceCodeAncestor(ownerPkg);
+  if (csPkg == null) {
+    return { pkg: null, message: "El ANS no está dentro de un Código de Servicio; no se ajustó su carpeta." };
+  }
+  var container = findANSContainerPackage(csPkg);
+  if (container == null) {
+    return { pkg: null, message: "No se encontró la carpeta '" + ANS + "' en el Código de Servicio; no se ajustó la carpeta del ANS." };
+  }
+
+  var newName = buildANSPackageName(getANSNumberFromElementName(ansElement.Name), getANSHierarchyNames(csPkg), ansElement.Alias);
+
+  // Caso 1: el ANS está suelto en la carpeta contenedora
+  if (ownerPkg.PackageID === container.PackageID) {
+    var targetPkg = findEmptyANSPlaceholder(container);
+    if (targetPkg != null) {
+      renameANSPackage(targetPkg, newName);
+    } else {
+      targetPkg = createANSPackage(container, newName);
+    }
+    moveElementToParentPackage(ansElement, targetPkg);
+    var movedElement = Repository.GetElementByID(ansElement.ElementID);
+    addElementToFirstDiagram(targetPkg, movedElement);
+    container.Packages.Refresh();
+    return { pkg: targetPkg, message: "El ANS se movió a su carpeta '" + newName + "'." };
+  }
+
+  // Caso 2: el ANS está en un subpaquete directo de la carpeta contenedora
+  if (ownerPkg.ParentID === container.PackageID) {
+    if (getANSElementsInPackage(ownerPkg).length > 1) {
+      return { pkg: null, message: "La carpeta '" + ownerPkg.Name + "' tiene más de un ANS; cada ANS debe estar en su propia carpeta. No se renombró." };
+    }
+    renameANSPackage(ownerPkg, newName);
+    return { pkg: ownerPkg, message: "Carpeta y diagrama del ANS renombrados a '" + newName + "'." };
+  }
+
+  return { pkg: null, message: "El ANS está en una ubicación no estándar ('" + ownerPkg.Name + "'); debe estar en su carpeta dentro de '" + container.Name + "'." };
+}

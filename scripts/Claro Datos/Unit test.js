@@ -86,6 +86,12 @@ function mainTestRunner() {
     // test_integrateANS(TEST_MODE_MANUAL, TEST_PARAM_ANS_ELEMENT_GUID);
     // test_integrateJobs(TEST_MODE_MANUAL, TEST_PARAM_JOB_ELEMENT_GUID);
 
+    // -- Bloque 5: Estructura y nombrado de los ANS --
+    // test_buildANSPackageName(TEST_MODE_MANUAL, TEST_PARAM_CS_GUID);
+    // test_createANSPlaceholderStructure(TEST_MODE_MANUAL, TEST_PARAM_CS_GUID);
+    // test_renameANSPackagesToCurrentHierarchy(TEST_MODE_MANUAL, TEST_PARAM_CS_GUID);
+    // test_syncANSPackageForElement(TEST_MODE_MANUAL, TEST_PARAM_ANS_ELEMENT_GUID);
+
     // ---> OPCIÓN B: INVOCACIÓN GLOBAL AUTOMÁTICA (CON REVERSIÓN)
     // Descomentar la línea de abajo para correr todas las pruebas en modo automático
     // runAllAutomaticTests();
@@ -140,6 +146,12 @@ function runAllAutomaticTests() {
     executeTest(test_integrateSisnotVariable, TEST_MODE_AUTO, TEST_PARAM_SISNOT_ELEMENT_GUID, results);
     executeTest(test_integrateANS, TEST_MODE_AUTO, TEST_PARAM_ANS_ELEMENT_GUID, results);
     executeTest(test_integrateJobs, TEST_MODE_AUTO, TEST_PARAM_JOB_ELEMENT_GUID, results);
+
+    // Bloque 5: Estructura y nombrado de los ANS
+    executeTest(test_buildANSPackageName, TEST_MODE_AUTO, TEST_PARAM_CS_GUID, results);
+    executeTest(test_createANSPlaceholderStructure, TEST_MODE_AUTO, TEST_PARAM_CS_GUID, results);
+    executeTest(test_renameANSPackagesToCurrentHierarchy, TEST_MODE_AUTO, TEST_PARAM_CS_GUID, results);
+    executeTest(test_syncANSPackageForElement, TEST_MODE_AUTO, TEST_PARAM_ANS_ELEMENT_GUID, results);
     
     Session.Output("=============================================================");
     Session.Output("REPORTE GLOBAL DE PRUEBAS");
@@ -1387,3 +1399,206 @@ function test_integrateJobs(mode /* : String */, jobElementGuid /* : String */) 
 // ========================================================================================
 // Descomentar para que se ejecute automáticamente al darle "Run" al script en EA
 mainTestRunner();
+
+// ========================================================================================
+// BLOQUE 5: ESTRUCTURA Y NOMBRADO DE LOS ANS
+// ========================================================================================
+
+/**
+ * Borra un paquete hijo (por PackageID) de un paquete padre. Usado en los rollback de las pruebas.
+ */
+function testDeleteChildPackage(parentPkg /* : EA.Package */, childPackageID /* : int */) {
+    parentPkg.Packages.Refresh();
+    for (var i = parentPkg.Packages.Count - 1; i >= 0; i--) {
+        if (parentPkg.Packages.GetAt(i).PackageID === childPackageID) {
+            parentPkg.Packages.DeleteAt(i, true);
+            break;
+        }
+    }
+    parentPkg.Packages.Refresh();
+}
+
+/**
+ * Guarda los nombres de los subpaquetes de ANS y de sus diagramas para poder restaurarlos.
+ */
+function testSnapshotANSNames(containerPkg /* : EA.Package */) {
+    var snapshot = [];
+    for (var i = 0; i < containerPkg.Packages.Count; i++) {
+        var pkg = containerPkg.Packages.GetAt(i);
+        var diagrams = [];
+        for (var d = 0; d < pkg.Diagrams.Count; d++) {
+            diagrams.push({ id: pkg.Diagrams.GetAt(d).DiagramID, name: pkg.Diagrams.GetAt(d).Name });
+        }
+        snapshot.push({ id: pkg.PackageID, name: pkg.Name, diagrams: diagrams });
+    }
+    return snapshot;
+}
+
+/**
+ * Restaura los nombres guardados con testSnapshotANSNames.
+ */
+function testRestoreANSNames(snapshot /* : Array */) {
+    for (var i = 0; i < snapshot.length; i++) {
+        var pkg = Repository.GetPackageByID(snapshot[i].id);
+        if (!pkg) continue;
+        if (pkg.Name !== snapshot[i].name) { pkg.Name = snapshot[i].name; pkg.Update(); }
+        for (var d = 0; d < snapshot[i].diagrams.length; d++) {
+            var diagram = Repository.GetDiagramByID(snapshot[i].diagrams[d].id);
+            if (diagram && diagram.Name !== snapshot[i].diagrams[d].name) { diagram.Name = snapshot[i].diagrams[d].name; diagram.Update(); }
+        }
+    }
+}
+
+/**
+ * Prueba: buildANSPackageName
+ * Valida el formato ANS-<número>-<Épica>-<Fase>-<Código>-<Nombre> con y sin marcadores. Solo lectura.
+ */
+function test_buildANSPackageName(mode /* : String */, csPackageGuid /* : String */) {
+    var testName = "test_buildANSPackageName";
+    var csPkg = Repository.GetPackageByGuid(csPackageGuid);
+    if (!csPkg) { Session.Output("  " + CHAR_CROSS + " " + testName + ": Código de Servicio no encontrado."); return false; }
+
+    var hierarchy = getANSHierarchyNames(csPkg);
+    var base = "-" + hierarchy.epicName + "-" + hierarchy.phaseName + "-" + hierarchy.serviceCodeName + "-";
+    var placeholder = buildANSPackageName("", hierarchy, "");
+    var complete = buildANSPackageName("559", hierarchy, "  Beneficios movil ");
+
+    if (mode === TEST_MODE_MANUAL) {
+        Session.Output("  [MANUAL] " + testName + ": marcador = '" + placeholder + "' | completo = '" + complete + "'");
+        return true;
+    }
+
+    var passed = placeholder === ANS_PREFIJO_PAQUETE + ANS_NUMERO_PENDIENTE + base + ANS_NOMBRE_PENDIENTE &&
+                 complete === ANS_PREFIJO_PAQUETE + "559" + base + "Beneficios movil" &&
+                 getANSNumberFromElementName("ANS-559") === "559" && getANSNumberFromElementName("ANS1") === "";
+
+    if (passed) Session.Output("  " + CHAR_CHECK + " " + testName + " validado.");
+    else Session.Output("  " + CHAR_CROSS + " " + testName + " falló. Obtenido: '" + placeholder + "' / '" + complete + "'.");
+    return passed;
+}
+
+/**
+ * Prueba: createANSPlaceholderStructure
+ * Crea la carpeta 'ANS-XXX-...-NOMBRE_ANS' con su diagrama dentro de la carpeta ANS del código de servicio
+ * y la borra al terminar (AUTO).
+ */
+function test_createANSPlaceholderStructure(mode /* : String */, csPackageGuid /* : String */) {
+    var testName = "test_createANSPlaceholderStructure";
+    var csPkg = Repository.GetPackageByGuid(csPackageGuid);
+    if (!csPkg) { Session.Output("  " + CHAR_CROSS + " " + testName + ": Código de Servicio no encontrado."); return false; }
+    var container = findANSContainerPackage(csPkg);
+    if (!container) { Session.Output("  " + CHAR_CROSS + " " + testName + ": el Código de Servicio no tiene carpeta '" + ANS + "'."); return false; }
+
+    // ACCIÓN
+    var newPkg = createANSPlaceholderStructure(csPkg);
+
+    if (mode === TEST_MODE_MANUAL) {
+        Session.Output("  [MANUAL] " + testName + " ejecutado. Revise la carpeta '" + newPkg.Name + "' y su diagrama en '" + container.Name + "'.");
+        return true;
+    }
+
+    // ASERCIÓN
+    var expectedName = buildANSPackageName("", getANSHierarchyNames(csPkg), "");
+    var reloaded = Repository.GetPackageByID(newPkg.PackageID);
+    var passed = reloaded != null && reloaded.Name === expectedName && reloaded.ParentID === container.PackageID &&
+                 reloaded.Diagrams.Count === 1 && reloaded.Diagrams.GetAt(0).Name === expectedName &&
+                 reloaded.Diagrams.GetAt(0).MetaType === TIPO_DIAGRAMA_CAPA_DE_DATOS;
+
+    // ROLLBACK
+    testDeleteChildPackage(container, newPkg.PackageID);
+
+    if (passed) Session.Output("  " + CHAR_CHECK + " " + testName + " validado. Carpeta y diagrama creados y borrados.");
+    else Session.Output("  " + CHAR_CROSS + " " + testName + " falló. Revise nombre, ubicación y tipo del diagrama (" + TIPO_DIAGRAMA_CAPA_DE_DATOS + ").");
+    return passed;
+}
+
+/**
+ * Prueba: renameANSPackagesToCurrentHierarchy
+ * Renombra las carpetas 'ANS-<n>-...' del código de servicio con la jerarquía actual y restaura los nombres (AUTO).
+ */
+function test_renameANSPackagesToCurrentHierarchy(mode /* : String */, csPackageGuid /* : String */) {
+    var testName = "test_renameANSPackagesToCurrentHierarchy";
+    var csPkg = Repository.GetPackageByGuid(csPackageGuid);
+    if (!csPkg) { Session.Output("  " + CHAR_CROSS + " " + testName + ": Código de Servicio no encontrado."); return false; }
+    var container = findANSContainerPackage(csPkg);
+    if (!container) { Session.Output("  " + CHAR_CROSS + " " + testName + ": el Código de Servicio no tiene carpeta '" + ANS + "'."); return false; }
+
+    var snapshot = testSnapshotANSNames(container);
+
+    // ACCIÓN
+    var renamed = renameANSPackagesToCurrentHierarchy(csPkg);
+
+    if (mode === TEST_MODE_MANUAL) {
+        Session.Output("  [MANUAL] " + testName + " ejecutado. " + renamed + " carpeta(s) renombrada(s) en '" + container.Name + "'.");
+        return true;
+    }
+
+    // ASERCIÓN: toda carpeta ANS-<n> quedó con la jerarquía actual y su diagrama con el mismo nombre
+    var hierarchy = getANSHierarchyNames(csPkg);
+    var expectedSegment = "-" + hierarchy.epicName + "-" + hierarchy.phaseName + "-" + hierarchy.serviceCodeName + "-";
+    var passed = true;
+    container.Packages.Refresh();
+    for (var i = 0; i < container.Packages.Count; i++) {
+        var pkg = container.Packages.GetAt(i);
+        if (!REGEX_PAQUETE_ANS.test(pkg.Name)) continue;
+        if (pkg.Name.indexOf(expectedSegment) === -1) passed = false;
+        for (var d = 0; d < pkg.Diagrams.Count; d++) {
+            if (pkg.Diagrams.GetAt(d).Name !== pkg.Name) passed = false;
+        }
+    }
+
+    // ROLLBACK
+    testRestoreANSNames(snapshot);
+
+    if (passed) Session.Output("  " + CHAR_CHECK + " " + testName + " validado (" + renamed + " carpeta(s)). Nombres restaurados.");
+    else Session.Output("  " + CHAR_CROSS + " " + testName + " falló. Alguna carpeta de ANS no quedó con la jerarquía actual.");
+    return passed;
+}
+
+/**
+ * Prueba: syncANSPackageForElement
+ * Deja el ANS en su carpeta con el nombre estándar. En AUTO restaura nombres, ubicación y borra la carpeta si se creó.
+ * El ANS de prueba debe tener consecutivo (ANS-<n>) y estar dentro de la carpeta ANS de un código de servicio.
+ */
+function test_syncANSPackageForElement(mode /* : String */, ansElementGuid /* : String */) {
+    var testName = "test_syncANSPackageForElement";
+    var ansEl = Repository.GetElementByGuid(ansElementGuid);
+    if (!ansEl) { Session.Output("  " + CHAR_CROSS + " " + testName + ": Elemento ANS no encontrado."); return false; }
+
+    var csPkg = getServiceCodeAncestor(Repository.GetPackageByID(ansEl.PackageID));
+    var container = csPkg ? findANSContainerPackage(csPkg) : null;
+    if (!container) { Session.Output("  " + CHAR_CROSS + " " + testName + ": el ANS no está dentro de la carpeta ANS de un Código de Servicio."); return false; }
+
+    var originalPackageID = ansEl.PackageID;
+    var originalParentID = ansEl.ParentID;
+    var snapshot = testSnapshotANSNames(container);
+    var existingIds = {};
+    for (var s = 0; s < snapshot.length; s++) existingIds[snapshot[s].id] = true;
+
+    // ACCIÓN
+    var result = syncANSPackageForElement(ansEl);
+
+    if (mode === TEST_MODE_MANUAL) {
+        Session.Output("  [MANUAL] " + testName + " ejecutado. " + result.message);
+        return true;
+    }
+
+    // ASERCIÓN
+    var expectedName = buildANSPackageName(getANSNumberFromElementName(ansEl.Name), getANSHierarchyNames(csPkg), ansEl.Alias);
+    var moved = Repository.GetElementByID(ansEl.ElementID);
+    var passed = result.pkg != null && result.pkg.Name === expectedName && moved.PackageID === result.pkg.PackageID;
+
+    // ROLLBACK
+    if (moved.PackageID !== originalPackageID) {
+        Repository.Execute("UPDATE t_object SET ParentID = " + originalParentID + ", Package_ID = " + originalPackageID + " WHERE Object_ID = " + ansEl.ElementID);
+        Repository.Execute("UPDATE t_diagram SET Package_ID = " + originalPackageID + " WHERE ParentID = " + ansEl.ElementID);
+    }
+    if (result.pkg != null && !existingIds[result.pkg.PackageID]) {
+        testDeleteChildPackage(container, result.pkg.PackageID);
+    }
+    testRestoreANSNames(snapshot);
+
+    if (passed) Session.Output("  " + CHAR_CHECK + " " + testName + " validado. Cambios revertidos.");
+    else Session.Output("  " + CHAR_CROSS + " " + testName + " falló. " + result.message);
+    return passed;
+}

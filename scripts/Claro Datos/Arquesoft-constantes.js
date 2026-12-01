@@ -417,6 +417,14 @@ var MIN_CARACTERES_DESCRIPCION                = 50;   // RN-012
 var REGEX_NOMBRE_CODIGO_SERVICIO              = /^\d{4}_[^_\s]+_.+$/;   // EX-005 / RN-005: XXXX_DOMINIO_TEMA
 var REGEX_NOMBRE_JOB                          = /^J[HP]_.+$/;           // RN-004: JH_ (hijo) / JP_ (padre)
 var REGEX_NOMBRE_ANS                          = /^ANS-\d+$/;            // FN-061
+// Nombrado del subpaquete de cada ANS (su nombre es el del documento PDF que se genera con F8)
+// Formato: ANS-<número>-<Épica>-<Fase>-<Código de servicio>-<Nombre del ANS (Alias)>
+var ANS_PREFIJO_PAQUETE                       = "ANS-";
+var ANS_NUMERO_PENDIENTE                      = "XXX";          // Se reemplaza al asignar el consecutivo
+var ANS_NOMBRE_PENDIENTE                      = "NOMBRE_ANS";   // Se reemplaza por el Alias del ANS
+var REGEX_PAQUETE_ANS                         = /^ANS-(\d+|XXX)(-|$)/;
+var REGEX_CARACTERES_INVALIDOS_ARCHIVO        = /[\\\/:*?"<>|]/;     // No permitidos en nombres de archivo de Windows
+var TIPO_DIAGRAMA_CAPA_DE_DATOS               = "Diagramas Claro::Diagrama Capa de Datos";
 var REGEX_NOMBRE_VERSION_MFD                  = /^\d+(\.\d+)*$/;        // FN-012
 var REGEX_CORREO                              = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // FN-051
 var REGEX_NOMBRE_OBJETO_BD                    = /^[^\s\.]+$/;           // RN-011: sin puntos ni espacios

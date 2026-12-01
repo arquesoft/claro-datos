@@ -75,6 +75,11 @@ function main() {
         Session.Output("  Ajustando referencias en los Model Documents...");
         adjustModelDocumentReferences(newCsPkg);
 
+        // 6.3.1 Crear la carpeta del primer ANS con el nombre estándar (plantilla vacía)
+        Session.Output("  Creando la carpeta del primer ANS con el formato estándar...");
+        var ansPlaceholderPkg = createANSPlaceholderStructure(newCsPkg);
+        Session.Output("    Carpeta creada: '" + ansPlaceholderPkg.Name + "'.");
+
         // 6.4 Cambiar el estado del código de servicio a "Creado"
         Session.Output("  Actualizando el estado del código de servicio a '" + ESTADO_CREADO + "'...");
         changeServiceCodeStatus(newCsPkg, ESTADO_CREADO, NOMBRE_TAG_T_CREADO, NOMBRE_TAG_U_CREADO, NOMBRE_TAG_C_CREADO);
