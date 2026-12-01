@@ -77,7 +77,7 @@
  },
  "hash_mode": "utf16le",
  "last_pull": "2026-11-11T21:51:52",
- "last_push": "2026-12-01T21:11:09",
+ "last_push": "2026-12-01T22:23:22",
  "scripts": {
   "{0233F2FB-FAD5-4736-ABEA-8F92769458A0}": {
    "group": "{AD7D06DA-C908-489f-8652-403FE8CC5F37}",
@@ -495,12 +495,12 @@
   },
   "{91BDA0EC-3816-4470-9A6D-92A9A4A2F5C6}": {
    "group": "{C447E3BD-0FAF-4d14-BE22-6045F04C28CC}",
-   "hash": "F94F5DFA942BD7297D876A4B1DE3AB6832EDA080306DCF92EB56BFF292AF15A4",
+   "hash": "D557E6229A0A679E6AC67C47DF4F23E036BB2CB2BCAC6AC879DEC9C2EA2311E6",
    "lang": "JScript",
    "name": "DAT_LiderTecnico Solicitar Revisión Presentación a Líder Claro",
    "notes": "<Script Name=\"DAT_LiderTecnico Solicitar Revisión Presentación a Líder Claro\" Type=\"Internal\" Language=\"JScript\"/>",
    "path": "Claro Datos - Project Browser/DAT_LiderTecnico Solicitar Revisión Presentación a Líder Claro.js",
-   "sha": "EE7A1A11CDDD43E513F340407D73DBDA3FC25C16A3B73DF17EA729AC0D2BF1C5"
+   "sha": "8312711F33B60467465D8656B66CF44519FDCBEF4FC54038E113208A1C68C4F2"
   },
   "{91DEC5DC-8CBA-46aa-A534-C43DED8C104C}": {
    "group": "{1CB36A82-3F93-471c-AAC7-F0BE82F5E207}",

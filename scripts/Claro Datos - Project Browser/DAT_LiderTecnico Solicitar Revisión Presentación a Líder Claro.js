@@ -9,6 +9,9 @@
  * Empresa: Arquesoft
  * Descripción: Permite al Líder Técnico enviar el Código de Servicio a revisión
  * por parte del Líder Claro, cambiando su estado y activando el trigger de notificación.
+ * Si la presentación ya fue aprobada antes por el Líder Claro (contador
+ * "En revisión Arquitectura" >= 1), se omite el Líder Claro y se envía directamente
+ * a los Revisores de Presentación, igual que si el Líder Claro la hubiera aprobado.
  */
 
 function main() {
@@ -67,30 +70,65 @@ function main() {
         return;
     }
 
-    // 7. Ejecución (Start Script)
+    // 7. ¿Ya fue aprobada antes por el Líder Claro? (contador "En revisión Arquitectura" >= 1)
+    var countRevArq = parseInt(getElementTagValue(csPkg.Element, NOMBRE_TAG_C_EN_REVISION_ARQUITECTURA), 10);
+    var alreadyApprovedByLC = !isNaN(countRevArq) && countRevArq >= 1;
+
+    // 8. Ejecución (Start Script)
     startScript("DAT_LT Solicitar Rev Líder Claro");
-    Session.Output("Procesando solicitud de revisión al Líder Claro '" + lcName + "' para el CS: " + csPkg.Name + "...");
 
     try {
-        // 7.1 Cambiar estado del Código de Servicio a "En Revisión Líder Claro"
-        Session.Output("  Actualizando estado a '" + ESTADO_EN_REVISION_LIDER_CLARO + "'...");
-        changeServiceCodeStatus(
-            csPkg, 
-            ESTADO_EN_REVISION_LIDER_CLARO, 
-            NOMBRE_TAG_T_EN_REVISION_LIDER_CLARO, 
-            NOMBRE_TAG_U_EN_REVISION_LIDER_CLARO,
-            NOMBRE_TAG_C_EN_REVISION_LIDER_CLARO
-        );
+        if (alreadyApprovedByLC) {
+            // 8A. Segunda revisión: se omite el Líder Claro y se envía directo a los Revisores de Presentación
+            Session.Output("La presentación del CS " + csPkg.Name + " ya fue aprobada por el Líder Claro (" + countRevArq + " vez/veces en revisión de Arquitectura). Se envía directamente a los Revisores de Presentación...");
 
-        // 7.2 Guardar Trigger de Notificación
-        // Nota: Asegúrate de tener mapeadas las constantes NOMBRE_TRIGGER_SOLICITAR_REV_LIDER_CLARO y VALOR_TRIGGER_SOLICITAR_REV_LIDER_CLARO en tu archivo de constantes
-        Session.Output("  Registrando trigger de notificación: " + NOMBRE_TRIGGER_SOLICITAR_REVISION_LIDER_CLARO + "...");
-        updateTag(csPkg.Element, NOMBRE_TRIGGER_SOLICITAR_REVISION_LIDER_CLARO, VALOR_TRIGGER_SOLICITAR_REVISION_LIDER_CLARO, "");
+            // 8A.1 Asegurar que los Revisores de Presentación estén en el grupo del CS
+            var groupName = getGroupNameForServiceCode(csPkg);
+            Session.Output("  Agregando usuarios de '" + GRUPO_REVISOR_PRESENTACION + "' al grupo '" + groupName + "'...");
+            addUsersByGroupNameToGroup(GRUPO_REVISOR_PRESENTACION, groupName);
 
-        Session.Output("  " + CHAR_CHECK + " Proceso completado exitosamente.");
-        endScript();
+            // 8A.2 Cambiar estado del Código de Servicio a "En revisión Arquitectura"
+            Session.Output("  Actualizando estado a '" + ESTADO_EN_REVISION_ARQUITECTURA + "'...");
+            changeServiceCodeStatus(
+                csPkg,
+                ESTADO_EN_REVISION_ARQUITECTURA,
+                NOMBRE_TAG_T_EN_REVISION_ARQUITECTURA,
+                NOMBRE_TAG_U_EN_REVISION_ARQUITECTURA,
+                NOMBRE_TAG_C_EN_REVISION_ARQUITECTURA
+            );
 
-        Session.Prompt("La solicitud de revisión se ha enviado con éxito. El estado cambió a '" + ESTADO_EN_REVISION_LIDER_CLARO + "' y se notificará al Líder Claro.", promptOK);
+            // 8A.3 Guardar Trigger de Notificación a los Revisores (el mismo que activa la aprobación del Líder Claro)
+            Session.Output("  Registrando trigger de notificación: " + NOMBRE_TRIGGER_NOTIFICAR_APROB_PRES_LIDER + "...");
+            updateTag(csPkg.Element, NOMBRE_TRIGGER_NOTIFICAR_APROB_PRES_LIDER, VALOR_TRIGGER_NOTIFICAR_APROB_PRES_LIDER, "");
+
+            Session.Output("  " + CHAR_CHECK + " Proceso completado exitosamente.");
+            endScript();
+
+            Session.Prompt("Esta presentación ya había sido aprobada por el Líder Claro, así que se envió directamente a los Revisores de Presentación. El estado cambió a '" + ESTADO_EN_REVISION_ARQUITECTURA + "'.", promptOK);
+
+        } else {
+            // 8B. Primera revisión: se envía al Líder Claro
+            Session.Output("Procesando solicitud de revisión al Líder Claro '" + lcName + "' para el CS: " + csPkg.Name + "...");
+
+            // 8B.1 Cambiar estado del Código de Servicio a "En Revisión Líder Claro"
+            Session.Output("  Actualizando estado a '" + ESTADO_EN_REVISION_LIDER_CLARO + "'...");
+            changeServiceCodeStatus(
+                csPkg, 
+                ESTADO_EN_REVISION_LIDER_CLARO, 
+                NOMBRE_TAG_T_EN_REVISION_LIDER_CLARO, 
+                NOMBRE_TAG_U_EN_REVISION_LIDER_CLARO,
+                NOMBRE_TAG_C_EN_REVISION_LIDER_CLARO
+            );
+
+            // 8B.2 Guardar Trigger de Notificación
+            Session.Output("  Registrando trigger de notificación: " + NOMBRE_TRIGGER_SOLICITAR_REVISION_LIDER_CLARO + "...");
+            updateTag(csPkg.Element, NOMBRE_TRIGGER_SOLICITAR_REVISION_LIDER_CLARO, VALOR_TRIGGER_SOLICITAR_REVISION_LIDER_CLARO, "");
+
+            Session.Output("  " + CHAR_CHECK + " Proceso completado exitosamente.");
+            endScript();
+
+            Session.Prompt("La solicitud de revisión se ha enviado con éxito. El estado cambió a '" + ESTADO_EN_REVISION_LIDER_CLARO + "' y se notificará al Líder Claro.", promptOK);
+        }
 
     } catch (e) {
         Session.Output("  " + CHAR_CROSS + " Error: " + e.message);
